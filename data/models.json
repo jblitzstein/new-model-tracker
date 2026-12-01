@@ -203054,5 +203054,590 @@
       "inferencerlabs/Mistral-Large-4-1T-A52B-MLX-Q3i"
     ],
     "family": "Mistral-Large-4-1T-A-MLX-Q3i"
+  },
+  {
+    "id": "openrouter:~google/gemini-hydrogen-latest",
+    "name": "Google: Gemini Hydrogen Latest",
+    "provider": "~google",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T22:02:37+00:00",
+    "context_length": 1048576,
+    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+    "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 1.5,
+      "completion_per_million": 7.5
+    },
+    "first_seen": "2026-12-01T06:29:06.384053+00:00",
+    "source_ids": [
+      "~google/gemini-hydrogen-latest"
+    ],
+    "family": "Gemini Hydrogen Latest"
+  },
+  {
+    "id": "openrouter:~google/gemini-carbon-latest",
+    "name": "Google: Gemini Carbon Latest",
+    "provider": "~google",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T22:02:36+00:00",
+    "context_length": 1048576,
+    "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+    "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 2.0,
+      "completion_per_million": 10.0
+    },
+    "first_seen": "2026-12-01T06:29:06.385082+00:00",
+    "source_ids": [
+      "~google/gemini-carbon-latest"
+    ],
+    "family": "Gemini Carbon Latest"
+  },
+  {
+    "id": "openrouter:~google/gemini-neon-latest",
+    "name": "Google: Gemini Neon Latest",
+    "provider": "~google",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T21:52:59+00:00",
+    "context_length": 1048576,
+    "description": "This model always redirects to the latest model in the Gemini Neon family.",
+    "url": "https://openrouter.ai/~google/gemini-neon-latest",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 3.0,
+      "completion_per_million": 15.0
+    },
+    "first_seen": "2026-12-01T06:29:06.385125+00:00",
+    "source_ids": [
+      "~google/gemini-neon-latest"
+    ],
+    "family": "Gemini Neon Latest"
+  },
+  {
+    "id": "openrouter:stepfun/step-5",
+    "name": "StepFun: Step 5",
+    "provider": "StepFun",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T06:15:25+00:00",
+    "context_length": 1000000,
+    "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+    "url": "https://openrouter.ai/stepfun/step-5",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 1.0,
+      "completion_per_million": 2.7
+    },
+    "first_seen": "2026-12-01T06:29:06.385186+00:00",
+    "source_ids": [
+      "stepfun/step-5"
+    ],
+    "family": "Step 5"
+  },
+  {
+    "id": "openrouter:inclusionai/ling-3.2-air",
+    "name": "inclusionAI: Ling 3.2 Air",
+    "provider": "inclusionai",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-25T06:52:40+00:00",
+    "context_length": 262144,
+    "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+    "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.5,
+      "completion_per_million": 1.0
+    },
+    "first_seen": "2026-12-01T06:29:06.385244+00:00",
+    "source_ids": [
+      "inclusionai/ling-3.2-air"
+    ],
+    "family": "Ling 3.2 Air"
+  },
+  {
+    "id": "huggingface:ornith-ai/Ornith-1.5-397B-NVFP4",
+    "name": "Ornith-1.5-397B-NVFP4",
+    "provider": "ornith-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-18T06:45:24.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B-NVFP4",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen3_5_moe",
+      "image-text-to-text",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.460293+00:00",
+    "source_ids": [
+      "ornith-ai/Ornith-1.5-397B-NVFP4"
+    ],
+    "family": "Ornith-1.5-NVFP4"
+  },
+  {
+    "id": "huggingface:ornith-ai/Ornith-1.5-397B-FP8",
+    "name": "Ornith-1.5-397B-FP8",
+    "provider": "ornith-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-18T06:42:55.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B-FP8",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen3_5_moe",
+      "image-text-to-text",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.460349+00:00",
+    "source_ids": [
+      "ornith-ai/Ornith-1.5-397B-FP8"
+    ],
+    "family": "Ornith-1.5-FP8"
+  },
+  {
+    "id": "huggingface:ornith-ai/Ornith-1.5-397B-GGUF",
+    "name": "Ornith-1.5-397B-GGUF",
+    "provider": "ornith-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-18T06:38:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "gguf",
+      "text-generation",
+      "license:mit",
+      "endpoints_compatible"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.460416+00:00",
+    "source_ids": [
+      "ornith-ai/Ornith-1.5-397B-GGUF"
+    ],
+    "family": "Ornith-1.5"
+  },
+  {
+    "id": "huggingface:ornith-ai/Ornith-1.5-397B",
+    "name": "Ornith-1.5-397B",
+    "provider": "ornith-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-18T06:34:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen3_5_moe",
+      "image-text-to-text",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.460465+00:00",
+    "source_ids": [
+      "ornith-ai/Ornith-1.5-397B"
+    ],
+    "family": "Ornith-1.5"
+  },
+  {
+    "id": "huggingface:mradermacher/CIG-27B-IPR-i1-GGUF",
+    "name": "CIG-27B-IPR-i1-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-11-27T16:29:33.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/CIG-27B-IPR-i1-GGUF",
+    "tags": [
+      "text-to-image",
+      "transformers",
+      "gguf",
+      "code-based-image-generation",
+      "text-to-image",
+      "javascript"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.513113+00:00",
+    "source_ids": [
+      "mradermacher/CIG-27B-IPR-i1-GGUF"
+    ],
+    "family": "CIG-IPR-i1"
+  },
+  {
+    "id": "huggingface:RedHatAI/whisper-small-quantized.w8a8",
+    "name": "whisper-small-quantized.w8a8",
+    "provider": "RedHatAI",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-04-01T18:35:21.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/RedHatAI/whisper-small-quantized.w8a8",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers",
+      "safetensors",
+      "whisper",
+      "automatic-speech-recognition",
+      "w8a8"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.749158+00:00",
+    "source_ids": [
+      "RedHatAI/whisper-small-quantized.w8a8"
+    ],
+    "family": "whisper-small-quantized.w8a8"
+  },
+  {
+    "id": "huggingface:KORMo-VL/KORMo-Web-4B",
+    "name": "KORMo-Web-4B",
+    "provider": "KORMo-VL",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-14T11:22:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/KORMo-VL/KORMo-Web-4B",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "qwen3_5",
+      "image-text-to-text",
+      "gui-agent"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.804504+00:00",
+    "source_ids": [
+      "KORMo-VL/KORMo-Web-4B"
+    ],
+    "family": "KORMo-Web"
+  },
+  {
+    "id": "huggingface:KORMo-VL/KORMo-Web-11B",
+    "name": "KORMo-Web-11B",
+    "provider": "KORMo-VL",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-14T11:23:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/KORMo-VL/KORMo-Web-11B",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "llava_onevision",
+      "image-text-to-text",
+      "gui-agent"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.804575+00:00",
+    "source_ids": [
+      "KORMo-VL/KORMo-Web-11B"
+    ],
+    "family": "KORMo-Web"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen3.8-Flash-Next-125B-A6B-Abliterated-Unslop-v3-GGUF",
+    "name": "Tenet-Qwen3.8-Flash-Next-125B-A6B-Abliterated-Unslop-v3-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T05:55:12.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen3.8-Flash-Next-125B-A6B-Abliterated-Unslop-v3-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.804621+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen3.8-Flash-Next-125B-A6B-Abliterated-Unslop-v3-GGUF"
+    ],
+    "family": "Tenet-Qwen3.8-Flash-Next-Abliterated-Unslop-v3"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-GGUF",
+    "name": "Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T21:47:04.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.804691+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-GGUF"
+    ],
+    "family": "Tenet-Inkling-2-Mini-Abliterated-Unslop-v3"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Mistral-Small-3.1-24B-Abliterated-Unslop-v2-GGUF",
+    "name": "Tenet-Mistral-Small-3.1-24B-Abliterated-Unslop-v2-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-25T22:22:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Mistral-Small-3.1-24B-Abliterated-Unslop-v2-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.804805+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Mistral-Small-3.1-24B-Abliterated-Unslop-v2-GGUF"
+    ],
+    "family": "Tenet-Mistral-Small-3.1-Abliterated-Unslop-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF",
+    "name": "Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-25T22:10:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-01T06:29:06.804859+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF"
+    ],
+    "family": "Tenet-gemma-4-it-Abliterated-Unslop-v2"
   }
 ]
