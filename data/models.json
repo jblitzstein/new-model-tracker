@@ -204916,5 +204916,372 @@
       "Hiep3215/HiepOCR"
     ],
     "family": "HiepOCR"
+  },
+  {
+    "id": "openrouter:minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "provider": "MiniMax",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-03T15:24:49+00:00",
+    "context_length": 1000000,
+    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+    "url": "https://openrouter.ai/minimax/minimax-m4",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.8,
+      "completion_per_million": 3.1
+    },
+    "first_seen": "2026-12-04T07:33:07.705085+00:00",
+    "source_ids": [
+      "minimax/minimax-m4"
+    ],
+    "family": "MiniMax M4"
+  },
+  {
+    "id": "huggingface:inferencerlabs/Ergo-MLX-Q3i",
+    "name": "Ergo-MLX-Q3i",
+    "provider": "inferencerlabs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-02T13:11:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/inferencerlabs/Ergo-MLX-Q3i",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "ergo",
+      "quantized",
+      "text-generation",
+      "conversational"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.855979+00:00",
+    "source_ids": [
+      "inferencerlabs/Ergo-MLX-Q3i"
+    ],
+    "family": "Ergo-MLX-Q3i"
+  },
+  {
+    "id": "huggingface:MagistrTheOne/NULLXES-KLAREN-4E",
+    "name": "NULLXES-KLAREN-4E",
+    "provider": "MagistrTheOne",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T21:17:04.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/MagistrTheOne/NULLXES-KLAREN-4E",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gpt_oss",
+      "text-generation",
+      "multimodal"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856112+00:00",
+    "source_ids": [
+      "MagistrTheOne/NULLXES-KLAREN-4E"
+    ],
+    "family": "NULLXES-KLAREN-4E"
+  },
+  {
+    "id": "huggingface:Aisaieve/Ternary-Bonsai-2.5-24B-GGUF",
+    "name": "Ternary-Bonsai-2.5-24B-GGUF",
+    "provider": "Aisaieve",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T05:44:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Aisaieve/Ternary-Bonsai-2.5-24B-GGUF",
+    "tags": [
+      "text-generation",
+      "llama.cpp",
+      "gguf",
+      "ternary",
+      "1.75-bit",
+      "layer-pruning"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856144+00:00",
+    "source_ids": [
+      "Aisaieve/Ternary-Bonsai-2.5-24B-GGUF"
+    ],
+    "family": "Ternary-Bonsai-2.5"
+  },
+  {
+    "id": "huggingface:Eureka-COM/MistralMosaic-24B-v2-GGUF",
+    "name": "MistralMosaic-24B-v2-GGUF",
+    "provider": "Eureka-COM",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T03:02:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Eureka-COM/MistralMosaic-24B-v2-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "memory-mosaics",
+      "llama.cpp",
+      "research",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856208+00:00",
+    "source_ids": [
+      "Eureka-COM/MistralMosaic-24B-v2-GGUF"
+    ],
+    "family": "MistralMosaic-v2"
+  },
+  {
+    "id": "huggingface:icelord-rus/arrakis",
+    "name": "arrakis",
+    "provider": "icelord-rus",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T08:29:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/icelord-rus/arrakis",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "logs",
+      "journald",
+      "turbojedi"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856260+00:00",
+    "source_ids": [
+      "icelord-rus/arrakis"
+    ],
+    "family": "arrakis"
+  },
+  {
+    "id": "huggingface:tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+    "name": "Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+    "provider": "tablinum",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T09:25:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "tablinum",
+      "moon-beam",
+      "moon-beam-2",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856289+00:00",
+    "source_ids": [
+      "tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview"
+    ],
+    "family": "Moon-Beam-2-NVFP4-Research"
+  },
+  {
+    "id": "huggingface:andraskelborn/LTX-2.5-uncensored-v1.1-FP8",
+    "name": "LTX-2.5-uncensored-v1.1-FP8",
+    "provider": "andraskelborn",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-12-02T06:28:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/andraskelborn/LTX-2.5-uncensored-v1.1-FP8",
+    "tags": [
+      "text-to-video",
+      "gguf",
+      "not-for-all-audiences",
+      "text-to-video",
+      "image-to-video",
+      "video-to-video"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.188293+00:00",
+    "source_ids": [
+      "andraskelborn/LTX-2.5-uncensored-v1.1-FP8"
+    ],
+    "family": "LTX-2.5-uncensored-v1.1-FP8"
+  },
+  {
+    "id": "huggingface:goldhub/YuE2-RS-FTW-4.6B",
+    "name": "YuE2-RS-FTW-4.6B",
+    "provider": "goldhub",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-11-26T21:56:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B",
+    "tags": [
+      "text-to-audio",
+      "safetensors",
+      "gguf",
+      "yue2",
+      "audio",
+      "music"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.298665+00:00",
+    "source_ids": [
+      "goldhub/YuE2-RS-FTW-4.6B"
+    ],
+    "family": "YuE2-RS-FTW"
+  },
+  {
+    "id": "huggingface:Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8",
+    "name": "Irodori-TTS-v4.1-Small-MF-ONNX-int8",
+    "provider": "Ryoppi",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-10-20T01:01:16.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8",
+    "tags": [
+      "text-to-speech",
+      "onnx",
+      "android",
+      "on-device",
+      "irodori-tts",
+      "int8"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.415757+00:00",
+    "source_ids": [
+      "Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8"
+    ],
+    "family": "Irodori-TTS-v4.1-Small-MF-ONNX-int8"
+  },
+  {
+    "id": "huggingface:Hirecentive-D3l/Whisper-Hindi2Hinglish-Swift-ONNX",
+    "name": "Whisper-Hindi2Hinglish-Swift-ONNX",
+    "provider": "Hirecentive-D3l",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-07-09T12:57:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Hirecentive-D3l/Whisper-Hindi2Hinglish-Swift-ONNX",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers.js",
+      "onnx",
+      "whisper",
+      "automatic-speech-recognition",
+      "hinglish"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.535303+00:00",
+    "source_ids": [
+      "Hirecentive-D3l/Whisper-Hindi2Hinglish-Swift-ONNX"
+    ],
+    "family": "Whisper-Hindi2Hinglish-Swift-ONNX"
   }
 ]

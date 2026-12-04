@@ -1,5 +1,38 @@
 [
   {
+    "id": "openrouter:minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "provider": "MiniMax",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-03T15:24:49+00:00",
+    "context_length": 1000000,
+    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+    "url": "https://openrouter.ai/minimax/minimax-m4",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.8,
+      "completion_per_million": 3.1
+    },
+    "first_seen": "2026-12-04T07:33:07.705085+00:00",
+    "source_ids": [
+      "minimax/minimax-m4"
+    ],
+    "family": "MiniMax M4"
+  },
+  {
     "id": "openrouter:~recursive/flint-latest:free",
     "name": "Recursive: Flint Latest (free)",
     "provider": "~recursive",
@@ -50,6 +83,73 @@
       "recursive/flint-v1.1:free"
     ],
     "family": "Flint 1.1"
+  },
+  {
+    "id": "huggingface:inferencerlabs/Ergo-MLX-Q3i",
+    "name": "Ergo-MLX-Q3i",
+    "provider": "inferencerlabs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-02T13:11:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/inferencerlabs/Ergo-MLX-Q3i",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "ergo",
+      "quantized",
+      "text-generation",
+      "conversational"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.855979+00:00",
+    "source_ids": [
+      "inferencerlabs/Ergo-MLX-Q3i"
+    ],
+    "family": "Ergo-MLX-Q3i"
+  },
+  {
+    "id": "huggingface:andraskelborn/LTX-2.5-uncensored-v1.1-FP8",
+    "name": "LTX-2.5-uncensored-v1.1-FP8",
+    "provider": "andraskelborn",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-12-02T06:28:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/andraskelborn/LTX-2.5-uncensored-v1.1-FP8",
+    "tags": [
+      "text-to-video",
+      "gguf",
+      "not-for-all-audiences",
+      "text-to-video",
+      "image-to-video",
+      "video-to-video"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.188293+00:00",
+    "source_ids": [
+      "andraskelborn/LTX-2.5-uncensored-v1.1-FP8"
+    ],
+    "family": "LTX-2.5-uncensored-v1.1-FP8"
   },
   {
     "id": "openrouter:z-ai/glm-5.4",
@@ -138,6 +238,39 @@
       "scaledown/toolcall:free"
     ],
     "family": "Toolcall"
+  },
+  {
+    "id": "huggingface:Aisaieve/Ternary-Bonsai-2.5-24B-GGUF",
+    "name": "Ternary-Bonsai-2.5-24B-GGUF",
+    "provider": "Aisaieve",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T05:44:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Aisaieve/Ternary-Bonsai-2.5-24B-GGUF",
+    "tags": [
+      "text-generation",
+      "llama.cpp",
+      "gguf",
+      "ternary",
+      "1.75-bit",
+      "layer-pruning"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856144+00:00",
+    "source_ids": [
+      "Aisaieve/Ternary-Bonsai-2.5-24B-GGUF"
+    ],
+    "family": "Ternary-Bonsai-2.5"
   },
   {
     "id": "openrouter:~google/gemini-hydrogen-latest",
@@ -352,6 +485,39 @@
     "family": "Kimi Pro Latest"
   },
   {
+    "id": "huggingface:icelord-rus/arrakis",
+    "name": "arrakis",
+    "provider": "icelord-rus",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T08:29:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/icelord-rus/arrakis",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "logs",
+      "journald",
+      "turbojedi"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856260+00:00",
+    "source_ids": [
+      "icelord-rus/arrakis"
+    ],
+    "family": "arrakis"
+  },
+  {
     "id": "openrouter:stepfun/step-5",
     "name": "StepFun: Step 5",
     "provider": "StepFun",
@@ -486,6 +652,39 @@
       "SimpleTuner/hdit-plus-512px-edit"
     ],
     "family": "hdit-plus-512px-edit"
+  },
+  {
+    "id": "huggingface:tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+    "name": "Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+    "provider": "tablinum",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T09:25:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "tablinum",
+      "moon-beam",
+      "moon-beam-2",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856289+00:00",
+    "source_ids": [
+      "tablinum/Moon-Beam-2-8B-A1B-NVFP4-Research-Preview"
+    ],
+    "family": "Moon-Beam-2-NVFP4-Research"
   },
   {
     "id": "huggingface:jaykwok/MOSS-Transcribe-Diarize-JA-NSFW-GGUF",
@@ -725,6 +924,39 @@
       "timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU"
     ],
     "family": "LTX-Video-0.9.8-distilled-LiteRT-NPU"
+  },
+  {
+    "id": "huggingface:Eureka-COM/MistralMosaic-24B-v2-GGUF",
+    "name": "MistralMosaic-24B-v2-GGUF",
+    "provider": "Eureka-COM",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T03:02:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Eureka-COM/MistralMosaic-24B-v2-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "memory-mosaics",
+      "llama.cpp",
+      "research",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:07.856208+00:00",
+    "source_ids": [
+      "Eureka-COM/MistralMosaic-24B-v2-GGUF"
+    ],
+    "family": "MistralMosaic-v2"
   },
   {
     "id": "huggingface:ponzles/Agentic-Harness-3D-Coder-GGUF",
@@ -1000,6 +1232,40 @@
       "DeepNarra/Hiraya"
     ],
     "family": "Hiraya"
+  },
+  {
+    "id": "huggingface:goldhub/YuE2-RS-FTW-4.6B",
+    "name": "YuE2-RS-FTW-4.6B",
+    "provider": "goldhub",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-11-26T21:56:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B",
+    "tags": [
+      "text-to-audio",
+      "safetensors",
+      "gguf",
+      "yue2",
+      "audio",
+      "music"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.298665+00:00",
+    "source_ids": [
+      "goldhub/YuE2-RS-FTW-4.6B"
+    ],
+    "family": "YuE2-RS-FTW"
   },
   {
     "id": "huggingface:Xylolabs/gpt-oss-20b-GGUF",
@@ -10022,40 +10288,6 @@
     "family": "MiniMax-H3-Image"
   },
   {
-    "id": "openrouter:stealth/crouton-alpha",
-    "name": "Crouton Alpha",
-    "provider": "stealth",
-    "source": "openrouter",
-    "modality": [
-      "audio",
-      "file",
-      "image",
-      "text",
-      "video"
-    ],
-    "input_modalities": [
-      "text",
-      "image",
-      "video",
-      "file",
-      "audio"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-03T01:38:50+00:00",
-    "context_length": 1048576,
-    "description": "Crouton Alpha is a lightweight model built for scalable coding, agentic, and multimodal workflows. It's ideal for executing agentic sub-tasks, tool use, and document analysis in high-volume, repeated work. Developers...",
-    "url": "https://openrouter.ai/stealth/crouton-alpha",
-    "tags": [],
-    "pricing": null,
-    "first_seen": "2026-11-04T00:24:28.617187+00:00",
-    "source_ids": [
-      "stealth/crouton-alpha"
-    ],
-    "family": "Crouton Alpha"
-  },
-  {
     "id": "openrouter:motif-technologies/motif-3",
     "name": "Motif Technologies: Motif 3",
     "provider": "motif-technologies",
@@ -11198,9 +11430,9 @@
     "family": "Llama-3.1--MetaSecAlign"
   },
   {
-    "id": "huggingface:SentinelHub/R-08",
-    "name": "R-08",
-    "provider": "SentinelHub",
+    "id": "huggingface:MagistrTheOne/NULLXES-KLAREN-4E",
+    "name": "NULLXES-KLAREN-4E",
+    "provider": "MagistrTheOne",
     "source": "huggingface",
     "modality": [
       "text"
@@ -11211,24 +11443,24 @@
     "output_modalities": [
       "text"
     ],
-    "release_date": "2026-10-29T16:02:58.000Z",
+    "release_date": "2026-10-29T21:17:04.000Z",
     "context_length": null,
     "description": "",
-    "url": "https://huggingface.co/SentinelHub/R-08",
+    "url": "https://huggingface.co/MagistrTheOne/NULLXES-KLAREN-4E",
     "tags": [
       "text-generation",
+      "transformers",
       "safetensors",
-      "geodesic_mesh_pyramid",
-      "pytorch",
-      "causal-lm",
-      "geodesic-neural-network"
+      "gpt_oss",
+      "text-generation",
+      "multimodal"
     ],
     "pricing": null,
-    "first_seen": "2026-11-03T19:08:55.917828+00:00",
+    "first_seen": "2026-12-04T07:33:07.856112+00:00",
     "source_ids": [
-      "SentinelHub/R-08"
+      "MagistrTheOne/NULLXES-KLAREN-4E"
     ],
-    "family": "R-08"
+    "family": "NULLXES-KLAREN-4E"
   },
   {
     "id": "huggingface:0ppxnhximxr/snapref-v1a",
@@ -12070,40 +12302,6 @@
     "family": "kotodama-tsumugi"
   },
   {
-    "id": "huggingface:maya-research/maya2-native",
-    "name": "maya2-native",
-    "provider": "maya-research",
-    "source": "huggingface",
-    "modality": [
-      "audio",
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "audio"
-    ],
-    "release_date": "2026-10-26T02:58:10.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/maya-research/maya2-native",
-    "tags": [
-      "text-to-speech",
-      "safetensors",
-      "maya3",
-      "text-to-speech",
-      "tts",
-      "indic"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-03T11:39:24.330233+00:00",
-    "source_ids": [
-      "maya-research/maya2-native"
-    ],
-    "family": "maya2-native"
-  },
-  {
     "id": "huggingface:marketingdelplata94/caconi-loras",
     "name": "caconi-loras",
     "provider": "marketingdelplata94",
@@ -12275,39 +12473,6 @@
       "openbmb/MiniCPM-OCR-1.0-GPTQ"
     ],
     "family": "MiniCPM-OCR-1.0"
-  },
-  {
-    "id": "huggingface:DarkKitsune/Qwen3.6-Candid-Coder-35B-A3B",
-    "name": "Qwen3.6-Candid-Coder-35B-A3B",
-    "provider": "DarkKitsune",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-24T22:43:21.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/DarkKitsune/Qwen3.6-Candid-Coder-35B-A3B",
-    "tags": [
-      "text-generation",
-      "transformers",
-      "safetensors",
-      "gguf",
-      "qwen3_5_moe",
-      "image-text-to-text"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-03T11:39:23.782236+00:00",
-    "source_ids": [
-      "DarkKitsune/Qwen3.6-Candid-Coder-35B-A3B"
-    ],
-    "family": "Qwen3.6-Candid-Coder"
   },
   {
     "id": "huggingface:lavendercomputing/Holo4-35B-A3B-Heretic-GSQ-RCO-GGUF",
@@ -13055,39 +13220,6 @@
     "family": "Qwen3-ASR-ExecuTorch"
   },
   {
-    "id": "huggingface:francesca9805/nld-latn-100mb-after-ppt-mp-struct-bcc-100mb-ckpt500_seed455",
-    "name": "nld-latn-100mb-after-ppt-mp-struct-bcc-100mb-ckpt500_seed455",
-    "provider": "francesca9805",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-20T19:45:32.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/francesca9805/nld-latn-100mb-after-ppt-mp-struct-bcc-100mb-ckpt500_seed455",
-    "tags": [
-      "text-generation",
-      "transformers",
-      "safetensors",
-      "gpt2",
-      "text-generation",
-      "generated_from_trainer"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-04T00:24:28.758628+00:00",
-    "source_ids": [
-      "francesca9805/nld-latn-100mb-after-ppt-mp-struct-bcc-100mb-ckpt500_seed455"
-    ],
-    "family": "nld-latn-100mb-after-ppt-mp-struct-bcc-100mb-ckpt500_seed455"
-  },
-  {
     "id": "huggingface:Baekpica/Beam-1.0-501B-A23B-VQ-GGUF",
     "name": "Beam-1.0-501B-A23B-VQ-GGUF",
     "provider": "Baekpica",
@@ -13289,6 +13421,40 @@
       "BricksDisplay/OuteTTS-1.0-0.6B-GGUF"
     ],
     "family": "OuteTTS-1.0"
+  },
+  {
+    "id": "huggingface:Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8",
+    "name": "Irodori-TTS-v4.1-Small-MF-ONNX-int8",
+    "provider": "Ryoppi",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-10-20T01:01:16.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8",
+    "tags": [
+      "text-to-speech",
+      "onnx",
+      "android",
+      "on-device",
+      "irodori-tts",
+      "int8"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.415757+00:00",
+    "source_ids": [
+      "Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8"
+    ],
+    "family": "Irodori-TTS-v4.1-Small-MF-ONNX-int8"
   },
   {
     "id": "huggingface:Harsha001/Drama-3-ROCmFPX-GGUF",
@@ -14202,39 +14368,6 @@
     "family": "GLM-5.3-8GB-SuperExpert"
   },
   {
-    "id": "huggingface:netsrik/frisky-90m",
-    "name": "frisky-90m",
-    "provider": "netsrik",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-16T22:48:24.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/netsrik/frisky-90m",
-    "tags": [
-      "text-generation",
-      "deepj",
-      "deepj-prism",
-      "text-generation",
-      "en",
-      "license:mit"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-04T00:24:28.758514+00:00",
-    "source_ids": [
-      "netsrik/frisky-90m"
-    ],
-    "family": "frisky-90m"
-  },
-  {
     "id": "huggingface:goldhub/YuE2-3B-Ruach_Studio-IRA-Merge",
     "name": "YuE2-3B-Ruach_Studio-IRA-Merge",
     "provider": "goldhub",
@@ -14267,39 +14400,6 @@
       "goldhub/YuE2-3B-Ruach_Studio-IRA-Merge"
     ],
     "family": "YuE2-Ruach_Studio-IRA-Merge"
-  },
-  {
-    "id": "huggingface:shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB",
-    "name": "GLM-5.3-SuperExpert-v2-9.2GB",
-    "provider": "shashanth-27xA9",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-16T16:36:40.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB",
-    "tags": [
-      "text-generation",
-      "safetensors",
-      "gguf",
-      "glm_superexpert",
-      "glm",
-      "glm4"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-03T11:39:23.782206+00:00",
-    "source_ids": [
-      "shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB"
-    ],
-    "family": "GLM-5.3-SuperExpert-v2-9.2GB"
   },
   {
     "id": "huggingface:trl-internal-testing/tiny-BeamForCausalLM",
@@ -15175,40 +15275,6 @@
     "family": "Mellum2.1--CMF"
   },
   {
-    "id": "huggingface:coolthor/Kandinsky-6.0-Pro-distill-5s-NVFP4",
-    "name": "Kandinsky-6.0-Pro-distill-5s-NVFP4",
-    "provider": "coolthor",
-    "source": "huggingface",
-    "modality": [
-      "text",
-      "video"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "video"
-    ],
-    "release_date": "2026-10-07T19:05:16.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/coolthor/Kandinsky-6.0-Pro-distill-5s-NVFP4",
-    "tags": [
-      "text-to-video",
-      "diffusion-single-file",
-      "text-to-video",
-      "image-to-video",
-      "text-to-audio-video",
-      "lip-sync"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-03T11:39:24.126786+00:00",
-    "source_ids": [
-      "coolthor/Kandinsky-6.0-Pro-distill-5s-NVFP4"
-    ],
-    "family": "Kandinsky-6.0-Pro-distill-5s-NVFP4"
-  },
-  {
     "id": "huggingface:mradermacher/Qwen3.5-9B-CyberOps-GGUF",
     "name": "Qwen3.5-9B-CyberOps-GGUF",
     "provider": "mradermacher",
@@ -15991,39 +16057,6 @@
     "family": "Ternary-Bonsai-2"
   },
   {
-    "id": "openrouter:x-ai/grok-4.7:batch",
-    "name": "SpaceXAI: Grok 4.7 (batch)",
-    "provider": "xAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text",
-      "image",
-      "file"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-09-21T16:19:01+00:00",
-    "context_length": 500000,
-    "description": "Grok 4.7 is SpaceXAI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, verifying its own work, and...",
-    "url": "https://openrouter.ai/x-ai/grok-4.7:batch",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 1.6,
-      "completion_per_million": 4.8
-    },
-    "first_seen": "2026-11-03T19:08:55.752861+00:00",
-    "source_ids": [
-      "x-ai/grok-4.7:batch"
-    ],
-    "family": "Grok 4.7 (batch)"
-  },
-  {
     "id": "huggingface:leejet/Qwen-Image-2.1-GGUF",
     "name": "Qwen-Image-2.1-GGUF",
     "provider": "leejet",
@@ -16056,39 +16089,6 @@
       "leejet/Qwen-Image-2.1-GGUF"
     ],
     "family": "Qwen-Image-2.1"
-  },
-  {
-    "id": "huggingface:netsrik/deepj-tinystories",
-    "name": "deepj-tinystories",
-    "provider": "netsrik",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-09-18T22:49:27.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/netsrik/deepj-tinystories",
-    "tags": [
-      "text-generation",
-      "deepj",
-      "deepj-prism",
-      "text-generation",
-      "en",
-      "license:mit"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-04T00:24:28.758455+00:00",
-    "source_ids": [
-      "netsrik/deepj-tinystories"
-    ],
-    "family": "deepj-tinystories"
   },
   {
     "id": "huggingface:BennyDaBall/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-ULTRA-HERETIC-Uncensored-NVFP4",
@@ -16124,41 +16124,6 @@
       "BennyDaBall/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-ULTRA-HERETIC-Uncensored-NVFP4"
     ],
     "family": "Qwen3.8-TWIN-TURBO-Fable-Cold-Fusion-709-ULTRA-HERETIC-Uncensored-NVFP4"
-  },
-  {
-    "id": "huggingface:NovaeonStudio/Qwen3.8-35B-A3B-Distill-oQ8-fp16-mtp",
-    "name": "Qwen3.8-35B-A3B-Distill-oQ8-fp16-mtp",
-    "provider": "NovaeonStudio",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-09-17T18:32:07.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/NovaeonStudio/Qwen3.8-35B-A3B-Distill-oQ8-fp16-mtp",
-    "tags": [
-      "image-text-to-text",
-      "mlx",
-      "safetensors",
-      "qwen3_5_moe",
-      "apple-silicon",
-      "oMLX"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-03T11:39:24.539351+00:00",
-    "source_ids": [
-      "NovaeonStudio/Qwen3.8-35B-A3B-Distill-oQ8-fp16-mtp"
-    ],
-    "family": "Qwen3.8-Distill-oQ8-fp16-mtp"
   },
   {
     "id": "huggingface:RX5950XT/silicon-based-girlfriend-v2-GGUF",
@@ -17514,39 +17479,6 @@
     "family": "Muse-Glimmer-Abliterated-MM-bf16"
   },
   {
-    "id": "openrouter:x-ai/grok-4.6:batch",
-    "name": "SpaceXAI: Grok 4.6 (batch)",
-    "provider": "xAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text",
-      "image",
-      "file"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-08-12T15:35:57+00:00",
-    "context_length": 500000,
-    "description": "Grok 4.6 is a model from SpaceXAI with frontier performance on coding, knowledge work, and STEM. It is succeeded by [Grok 4.7](/x-ai/grok-4.7).",
-    "url": "https://openrouter.ai/x-ai/grok-4.6:batch",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 1.6,
-      "completion_per_million": 4.8
-    },
-    "first_seen": "2026-11-03T19:08:55.753894+00:00",
-    "source_ids": [
-      "x-ai/grok-4.6:batch"
-    ],
-    "family": "Grok 4.6 (batch)"
-  },
-  {
     "id": "huggingface:RedHatAI/Muse-Glimmer-30B",
     "name": "Muse-Glimmer-30B",
     "provider": "RedHatAI",
@@ -18412,6 +18344,40 @@
     "family": "CENO-80M-A30M"
   },
   {
+    "id": "huggingface:Hirecentive-D3l/Whisper-Hindi2Hinglish-Swift-ONNX",
+    "name": "Whisper-Hindi2Hinglish-Swift-ONNX",
+    "provider": "Hirecentive-D3l",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-07-09T12:57:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Hirecentive-D3l/Whisper-Hindi2Hinglish-Swift-ONNX",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers.js",
+      "onnx",
+      "whisper",
+      "automatic-speech-recognition",
+      "hinglish"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-04T07:33:08.535303+00:00",
+    "source_ids": [
+      "Hirecentive-D3l/Whisper-Hindi2Hinglish-Swift-ONNX"
+    ],
+    "family": "Whisper-Hindi2Hinglish-Swift-ONNX"
+  },
+  {
     "id": "huggingface:software-mansion/supertonic-ExecuTorch",
     "name": "supertonic-ExecuTorch",
     "provider": "software-mansion",
@@ -18713,40 +18679,6 @@
       "cstr/parler-tts-mini-v1.1-GGUF"
     ],
     "family": "parler-tts-mini-v1.1"
-  },
-  {
-    "id": "huggingface:coolthor/Sulphur-2-distilled-NVFP4",
-    "name": "Sulphur-2-distilled-NVFP4",
-    "provider": "coolthor",
-    "source": "huggingface",
-    "modality": [
-      "text",
-      "video"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "video"
-    ],
-    "release_date": "2026-06-01T12:23:44.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/coolthor/Sulphur-2-distilled-NVFP4",
-    "tags": [
-      "text-to-video",
-      "diffusers",
-      "text-to-video",
-      "image-to-video",
-      "text-to-audio-video",
-      "ltx-2"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-03T11:39:24.126860+00:00",
-    "source_ids": [
-      "coolthor/Sulphur-2-distilled-NVFP4"
-    ],
-    "family": "Sulphur-2-distilled-NVFP4"
   },
   {
     "id": "huggingface:TheStageAI/gemma-4-E2B-it",
