@@ -205448,5 +205448,618 @@
       "SU-IKA/Qwen3.8-JP-9B-Distill-1125"
     ],
     "family": "Qwen3.8-JP-Distill-1125"
+  },
+  {
+    "id": "openrouter:stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "provider": "stealth",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "file",
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T02:40:12+00:00",
+    "context_length": 1048576,
+    "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+    "url": "https://openrouter.ai/stealth/tinsel-alpha",
+    "tags": [],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.277712+00:00",
+    "source_ids": [
+      "stealth/tinsel-alpha"
+    ],
+    "family": "Tinsel Alpha"
+  },
+  {
+    "id": "openrouter:anthropic/claude-mythos-5.2",
+    "name": "Anthropic: Claude Mythos 5.2",
+    "provider": "Anthropic",
+    "source": "openrouter",
+    "modality": [
+      "file",
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "file"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-09T01:56:55+00:00",
+    "context_length": 1000000,
+    "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 8.0,
+      "completion_per_million": 40.0
+    },
+    "first_seen": "2026-12-05T02:16:46.279197+00:00",
+    "source_ids": [
+      "anthropic/claude-mythos-5.2"
+    ],
+    "family": "Claude Mythos 5.2"
+  },
+  {
+    "id": "openrouter:openai/gpt-5.6-cyber",
+    "name": "OpenAI: GPT-5.6 Cyber",
+    "provider": "OpenAI",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T15:20:56+00:00",
+    "context_length": 400000,
+    "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
+    "url": "https://openrouter.ai/openai/gpt-5.6-cyber",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 12.5,
+      "completion_per_million": 75.0
+    },
+    "first_seen": "2026-12-05T02:16:46.279367+00:00",
+    "source_ids": [
+      "openai/gpt-5.6-cyber"
+    ],
+    "family": "GPT-5.6 Cyber"
+  },
+  {
+    "id": "openrouter:anthropic/claude-mythos-5",
+    "name": "Anthropic: Claude Mythos 5",
+    "provider": "Anthropic",
+    "source": "openrouter",
+    "modality": [
+      "file",
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "file"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T15:20:54+00:00",
+    "context_length": 1000000,
+    "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 10.0,
+      "completion_per_million": 50.0
+    },
+    "first_seen": "2026-12-05T02:16:46.279384+00:00",
+    "source_ids": [
+      "anthropic/claude-mythos-5"
+    ],
+    "family": "Claude Mythos 5"
+  },
+  {
+    "id": "openrouter:anthropic/claude-mythos-5.1",
+    "name": "Anthropic: Claude Mythos 5.1",
+    "provider": "Anthropic",
+    "source": "openrouter",
+    "modality": [
+      "file",
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "file"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T15:20:52+00:00",
+    "context_length": 1000000,
+    "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 10.0,
+      "completion_per_million": 50.0
+    },
+    "first_seen": "2026-12-05T02:16:46.279410+00:00",
+    "source_ids": [
+      "anthropic/claude-mythos-5.1"
+    ],
+    "family": "Claude Mythos 5.1"
+  },
+  {
+    "id": "huggingface:youshinh/syki-decision",
+    "name": "syki-decision",
+    "provider": "youshinh",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T09:06:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/youshinh/syki-decision",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "text-generation",
+      "intent-routing",
+      "function-calling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.381472+00:00",
+    "source_ids": [
+      "youshinh/syki-decision"
+    ],
+    "family": "syki-decision"
+  },
+  {
+    "id": "huggingface:SimpleTuner/hdit-plus-512px",
+    "name": "hdit-plus-512px",
+    "provider": "SimpleTuner",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-11-27T17:55:15.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/SimpleTuner/hdit-plus-512px",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "safetensors",
+      "hdit_plus",
+      "hdit_plus-diffusers",
+      "text-to-image"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.436300+00:00",
+    "source_ids": [
+      "SimpleTuner/hdit-plus-512px"
+    ],
+    "family": "hdit-plus-512px"
+  },
+  {
+    "id": "huggingface:mradermacher/Qwen2-VL-2B-Abliterated-Caption-it-GGUF",
+    "name": "Qwen2-VL-2B-Abliterated-Caption-it-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-09-16T08:05:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/Qwen2-VL-2B-Abliterated-Caption-it-GGUF",
+    "tags": [
+      "image-to-text",
+      "transformers",
+      "gguf",
+      "text-generation-inference",
+      "uncensored",
+      "image-captioning"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.486147+00:00",
+    "source_ids": [
+      "mradermacher/Qwen2-VL-2B-Abliterated-Caption-it-GGUF"
+    ],
+    "family": "Qwen2-VL-Abliterated-Caption-it"
+  },
+  {
+    "id": "huggingface:Senatorakin/LTX-2.5-uncensored-v1.1-FPpower",
+    "name": "LTX-2.5-uncensored-v1.1-FPpower",
+    "provider": "Senatorakin",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-12-04T11:22:06.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Senatorakin/LTX-2.5-uncensored-v1.1-FPpower",
+    "tags": [
+      "text-to-video",
+      "gguf",
+      "not-for-all-audiences",
+      "text-to-video",
+      "image-to-video",
+      "video-to-video"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.537014+00:00",
+    "source_ids": [
+      "Senatorakin/LTX-2.5-uncensored-v1.1-FPpower"
+    ],
+    "family": "LTX-2.5-uncensored-v1.1-FPpower"
+  },
+  {
+    "id": "huggingface:mixmate/ace-step-1.5-gguf",
+    "name": "ace-step-1.5-gguf",
+    "provider": "mixmate",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-03T22:22:22.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mixmate/ace-step-1.5-gguf",
+    "tags": [
+      "text-to-audio",
+      "gguf",
+      "ace-step",
+      "music-generation",
+      "acestep.cpp",
+      "text-to-audio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.586050+00:00",
+    "source_ids": [
+      "mixmate/ace-step-1.5-gguf"
+    ],
+    "family": "ace-step-1.5"
+  },
+  {
+    "id": "huggingface:beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-2.7bpw",
+    "name": "DeepSeek-V4.1-Flash-1017-Sushi-STQ-2.7bpw",
+    "provider": "beamster",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-23T09:15:15.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-2.7bpw",
+    "tags": [
+      "image-text-to-text",
+      "safetensors",
+      "deepseek_v41",
+      "sushi",
+      "stq",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766554+00:00",
+    "source_ids": [
+      "beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-2.7bpw"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1017-Sushi-STQ-2.7bpw"
+  },
+  {
+    "id": "huggingface:beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw",
+    "name": "DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw",
+    "provider": "beamster",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-25T08:18:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw",
+    "tags": [
+      "image-text-to-text",
+      "safetensors",
+      "deepseek_v41",
+      "sushi",
+      "stq",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766586+00:00",
+    "source_ids": [
+      "beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw"
+  },
+  {
+    "id": "huggingface:IsValorum/Qwen4-35B-A3B-VAL-Abliterated-BF16-GGUF",
+    "name": "Qwen4-35B-A3B-VAL-Abliterated-BF16-GGUF",
+    "provider": "IsValorum",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T03:52:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-Abliterated-BF16-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "apex",
+      "val-apex"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766666+00:00",
+    "source_ids": [
+      "IsValorum/Qwen4-35B-A3B-VAL-Abliterated-BF16-GGUF"
+    ],
+    "family": "Qwen4-VAL-Abliterated-BF16"
+  },
+  {
+    "id": "huggingface:IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
+    "name": "Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
+    "provider": "IsValorum",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T04:22:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "apex",
+      "val-apex"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766693+00:00",
+    "source_ids": [
+      "IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF"
+    ],
+    "family": "Qwen4-VAL-APEX-NanoPlus-V3-Abliterated"
+  },
+  {
+    "id": "huggingface:IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+    "name": "Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+    "provider": "IsValorum",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T04:13:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "apex",
+      "val-apex"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766718+00:00",
+    "source_ids": [
+      "IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF"
+    ],
+    "family": "Qwen4-VAL-APEX-MiniPlus-V3-Abliterated"
+  },
+  {
+    "id": "huggingface:IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF",
+    "name": "Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF",
+    "provider": "IsValorum",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T02:58:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "apex",
+      "val-apex"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766744+00:00",
+    "source_ids": [
+      "IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF"
+    ],
+    "family": "Qwen4-VAL-APEX-NanoPlus-V3"
+  },
+  {
+    "id": "huggingface:IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF",
+    "name": "Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF",
+    "provider": "IsValorum",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T02:49:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "apex",
+      "val-apex"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766765+00:00",
+    "source_ids": [
+      "IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF"
+    ],
+    "family": "Qwen4-VAL-APEX-MiniPlus-V3"
+  },
+  {
+    "id": "huggingface:Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF",
+    "name": "Qwen4-35B-A3B-abliterated-GGUF",
+    "provider": "Quat3rnion",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T07:32:38.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "abliterated",
+      "uncensored",
+      "llama.cpp",
+      "qwen4_moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-05T02:16:46.766804+00:00",
+    "source_ids": [
+      "Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF"
+    ],
+    "family": "Qwen4-abliterated"
   }
 ]
