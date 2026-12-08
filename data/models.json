@@ -209641,5 +209641,1042 @@
       "TRACCERR/gemma-4-E4B-it-FT-GGUF"
     ],
     "family": "gemma-4-E-it-FT"
+  },
+  {
+    "id": "openrouter:google/gemini-nano-banana-3",
+    "name": "Google: Nano Banana 3",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "image",
+      "text"
+    ],
+    "release_date": "2026-12-08T17:02:46+00:00",
+    "context_length": 131072,
+    "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 1.5,
+      "completion_per_million": 7.5
+    },
+    "first_seen": "2026-12-08T20:02:52.234410+00:00",
+    "source_ids": [
+      "google/gemini-nano-banana-3"
+    ],
+    "family": "Nano Banana 3"
+  },
+  {
+    "id": "openrouter:meta/muse-ember-1.1:free",
+    "name": "Meta: Muse Ember 1.1 (free)",
+    "provider": "Meta",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "file",
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T14:53:55+00:00",
+    "context_length": 1048576,
+    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+    "tags": [],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.235102+00:00",
+    "source_ids": [
+      "meta/muse-ember-1.1:free"
+    ],
+    "family": "Muse Ember 1.1"
+  },
+  {
+    "id": "openrouter:amazon/ergo-1.0:tee",
+    "name": "Amazon Ergo (TEE)",
+    "provider": "Amazon",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T17:50:13+00:00",
+    "context_length": 1048576,
+    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+    "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.765,
+      "completion_per_million": 2.385
+    },
+    "first_seen": "2026-12-08T20:02:52.235262+00:00",
+    "source_ids": [
+      "amazon/ergo-1.0:tee"
+    ],
+    "family": "Amazon Ergo (TEE)"
+  },
+  {
+    "id": "openrouter:google/gemini-nano-banana-2.1:batch",
+    "name": "Google: Nano Banana 2.1 (batch)",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "image",
+      "text"
+    ],
+    "release_date": "2026-10-06T15:33:45+00:00",
+    "context_length": 65536,
+    "description": "Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editing model on the Flash tier, succeeding Nano Banana 2 and Nano Banana Pro. It improves product recontextualization,...",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-2.1:batch",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.75,
+      "completion_per_million": 3.75
+    },
+    "first_seen": "2026-12-08T20:02:52.236763+00:00",
+    "source_ids": [
+      "google/gemini-nano-banana-2.1:batch"
+    ],
+    "family": "Nano Banana 2.1 (batch)"
+  },
+  {
+    "id": "openrouter:qwen/qwen3.8-27b:tee",
+    "name": "Qwen: Qwen3.8 27B (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-14T15:55:10+00:00",
+    "context_length": 262144,
+    "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+    "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.034,
+      "completion_per_million": 1.25
+    },
+    "first_seen": "2026-12-08T20:02:52.239539+00:00",
+    "source_ids": [
+      "qwen/qwen3.8-27b:tee"
+    ],
+    "family": "Qwen3.8 (TEE)"
+  },
+  {
+    "id": "openrouter:google/gemini-3.1-flash-lite-image:batch",
+    "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "image",
+      "text"
+    ],
+    "release_date": "2026-06-30T16:33:45+00:00",
+    "context_length": 65536,
+    "description": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) is Google's fastest, most cost-efficient Gemini image model, built for high-velocity developer pipelines and rapid-fire visual exploration. It delivers text-to-image generation...",
+    "url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image:batch",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.125,
+      "completion_per_million": 0.75
+    },
+    "first_seen": "2026-12-08T20:02:52.240508+00:00",
+    "source_ids": [
+      "google/gemini-3.1-flash-lite-image:batch"
+    ],
+    "family": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)"
+  },
+  {
+    "id": "openrouter:qwen/qwen3.6-27b:tee",
+    "name": "Qwen: Qwen3.6 27B (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-27T01:57:44+00:00",
+    "context_length": 262144,
+    "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+    "url": "https://openrouter.ai/qwen/qwen3.6-27b:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.249,
+      "completion_per_million": 2.43
+    },
+    "first_seen": "2026-12-08T20:02:52.241247+00:00",
+    "source_ids": [
+      "qwen/qwen3.6-27b:tee"
+    ],
+    "family": "Qwen3.6 (TEE)"
+  },
+  {
+    "id": "openrouter:google/gemma-4-31b-it:tee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-02T16:48:06+00:00",
+    "context_length": 131072,
+    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+    "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.096,
+      "completion_per_million": 0.296
+    },
+    "first_seen": "2026-12-08T20:02:52.241592+00:00",
+    "source_ids": [
+      "google/gemma-4-31b-it:tee"
+    ],
+    "family": "Gemma 4 (TEE)"
+  },
+  {
+    "id": "openrouter:qwen/qwen3.5-27b:tee",
+    "name": "Qwen: Qwen3.5-27B (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-02-25T21:10:10+00:00",
+    "context_length": 262144,
+    "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+    "url": "https://openrouter.ai/qwen/qwen3.5-27b:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.18,
+      "completion_per_million": 1.5
+    },
+    "first_seen": "2026-12-08T20:02:52.242082+00:00",
+    "source_ids": [
+      "qwen/qwen3.5-27b:tee"
+    ],
+    "family": "Qwen3.5 (TEE)"
+  },
+  {
+    "id": "huggingface:Vxtzq/Crowd-v1.6",
+    "name": "Crowd-v1.6",
+    "provider": "Vxtzq",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T21:01:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Vxtzq/Crowd-v1.6",
+    "tags": [
+      "text-generation",
+      "crowd",
+      "text-generation",
+      "conversational",
+      "custom_code",
+      "ia"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417668+00:00",
+    "source_ids": [
+      "Vxtzq/Crowd-v1.6"
+    ],
+    "family": "Crowd-v1.6"
+  },
+  {
+    "id": "huggingface:hamzah0asadullah/Schauspieler-1B",
+    "name": "Schauspieler-1B",
+    "provider": "hamzah0asadullah",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-18T12:12:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/hamzah0asadullah/Schauspieler-1B",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen3_5_text",
+      "text-generation",
+      "roleplay"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417730+00:00",
+    "source_ids": [
+      "hamzah0asadullah/Schauspieler-1B"
+    ],
+    "family": "Schauspieler"
+  },
+  {
+    "id": "huggingface:staccs/Qwen2.5-72B-Instruct-lecore-GGUF",
+    "name": "Qwen2.5-72B-Instruct-lecore-GGUF",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-15T12:53:06.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Qwen2.5-72B-Instruct-lecore-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417753+00:00",
+    "source_ids": [
+      "staccs/Qwen2.5-72B-Instruct-lecore-GGUF"
+    ],
+    "family": "Qwen2.5--lecore"
+  },
+  {
+    "id": "huggingface:staccs/QwQ-32B-lecore-GGUF",
+    "name": "QwQ-32B-lecore-GGUF",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-15T12:31:38.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/QwQ-32B-lecore-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417778+00:00",
+    "source_ids": [
+      "staccs/QwQ-32B-lecore-GGUF"
+    ],
+    "family": "QwQ-lecore"
+  },
+  {
+    "id": "huggingface:staccs/Qwen3.5-0.8B-qwencoin",
+    "name": "Qwen3.5-0.8B-qwencoin",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-13T06:40:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Qwen3.5-0.8B-qwencoin",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen3_5_text",
+      "text-generation",
+      "qwencoin"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417798+00:00",
+    "source_ids": [
+      "staccs/Qwen3.5-0.8B-qwencoin"
+    ],
+    "family": "Qwen3.5-qwencoin"
+  },
+  {
+    "id": "huggingface:staccs/DeepSeek-V4.1-Flash-1017-abliterated-dealignai-lecore-vq11cal-GGUF",
+    "name": "DeepSeek-V4.1-Flash-1017-abliterated-dealignai-lecore-vq11cal-GGUF",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-24T02:22:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/DeepSeek-V4.1-Flash-1017-abliterated-dealignai-lecore-vq11cal-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "quantized",
+      "vector-quantization",
+      "deepseek",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417818+00:00",
+    "source_ids": [
+      "staccs/DeepSeek-V4.1-Flash-1017-abliterated-dealignai-lecore-vq11cal-GGUF"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1017-abliterated-dealignai-lecore-vq11cal"
+  },
+  {
+    "id": "huggingface:Hoedhud/GNNM_bumblecore_300m",
+    "name": "GNNM_bumblecore_300m",
+    "provider": "Hoedhud",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-27T21:18:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Hoedhud/GNNM_bumblecore_300m",
+    "tags": [
+      "text-generation",
+      "gajahmada-gnnm",
+      "safetensors",
+      "gajahmada",
+      "bumblecore",
+      "custom-transformer"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417858+00:00",
+    "source_ids": [
+      "Hoedhud/GNNM_bumblecore_300m"
+    ],
+    "family": "GNNM_bumblecore_300m"
+  },
+  {
+    "id": "huggingface:staccs/Muse-Glimmer-30B-lecore-GGUF",
+    "name": "Muse-Glimmer-30B-lecore-GGUF",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-15T19:43:21.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Muse-Glimmer-30B-lecore-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417916+00:00",
+    "source_ids": [
+      "staccs/Muse-Glimmer-30B-lecore-GGUF"
+    ],
+    "family": "Muse-Glimmer-lecore"
+  },
+  {
+    "id": "huggingface:staccs/Qwen3-4B-Instruct-2507-Qwencoin",
+    "name": "Qwen3-4B-Instruct-2507-Qwencoin",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T20:16:33.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Qwen3-4B-Instruct-2507-Qwencoin",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.417937+00:00",
+    "source_ids": [
+      "staccs/Qwen3-4B-Instruct-2507-Qwencoin"
+    ],
+    "family": "Qwen3--2507-Qwencoin"
+  },
+  {
+    "id": "huggingface:metrika-labs/PP-OCRv6_tiny_rec_cyrillic_onnx",
+    "name": "PP-OCRv6_tiny_rec_cyrillic_onnx",
+    "provider": "metrika-labs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-01T07:35:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/metrika-labs/PP-OCRv6_tiny_rec_cyrillic_onnx",
+    "tags": [
+      "image-to-text",
+      "PaddleOCR",
+      "onnx",
+      "image-to-text",
+      "ru",
+      "kk"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.686111+00:00",
+    "source_ids": [
+      "metrika-labs/PP-OCRv6_tiny_rec_cyrillic_onnx"
+    ],
+    "family": "PP-OCRv6_tiny_rec_cyrillic_onnx"
+  },
+  {
+    "id": "huggingface:lrq3000/Magenta-RealTime-2-GGUF-quantized",
+    "name": "Magenta-RealTime-2-GGUF-quantized",
+    "provider": "lrq3000",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-07T02:26:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/lrq3000/Magenta-RealTime-2-GGUF-quantized",
+    "tags": [
+      "text-to-audio",
+      "gguf",
+      "audio.cpp",
+      "music-generation",
+      "quantization",
+      "text-to-audio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:52.932057+00:00",
+    "source_ids": [
+      "lrq3000/Magenta-RealTime-2-GGUF-quantized"
+    ],
+    "family": "Magenta-RealTime-2--quantized"
+  },
+  {
+    "id": "huggingface:cstr/rumble-2-flash-GGUF",
+    "name": "rumble-2-flash-GGUF",
+    "provider": "cstr",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-19T09:17:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cstr/rumble-2-flash-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "ggml",
+      "gguf",
+      "audio",
+      "speech-recognition",
+      "crispasr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.219247+00:00",
+    "source_ids": [
+      "cstr/rumble-2-flash-GGUF"
+    ],
+    "family": "rumble-2-flash"
+  },
+  {
+    "id": "huggingface:cstr/musci-asr-qwen-1019-GGUF",
+    "name": "musci-asr-qwen-1019-GGUF",
+    "provider": "cstr",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-19T21:00:55.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cstr/musci-asr-qwen-1019-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "ggml",
+      "gguf",
+      "audio",
+      "speech-recognition",
+      "crispasr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.219342+00:00",
+    "source_ids": [
+      "cstr/musci-asr-qwen-1019-GGUF"
+    ],
+    "family": "musci-asr-qwen-1019"
+  },
+  {
+    "id": "huggingface:cstr/mega-asr-GGUF",
+    "name": "mega-asr-GGUF",
+    "provider": "cstr",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-05-22T12:40:24.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cstr/mega-asr-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "ggml",
+      "gguf",
+      "audio",
+      "speech-recognition",
+      "transcription"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.219362+00:00",
+    "source_ids": [
+      "cstr/mega-asr-GGUF"
+    ],
+    "family": "mega-asr"
+  },
+  {
+    "id": "huggingface:cstr/confucius4-r2t2-GGUF",
+    "name": "confucius4-r2t2-GGUF",
+    "provider": "cstr",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-09-23T04:39:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cstr/confucius4-r2t2-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "ggml",
+      "gguf",
+      "audio",
+      "speech-recognition",
+      "streaming"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.219379+00:00",
+    "source_ids": [
+      "cstr/confucius4-r2t2-GGUF"
+    ],
+    "family": "confucius4-r2t2"
+  },
+  {
+    "id": "huggingface:staccs/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF-Qwencoin",
+    "name": "Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF-Qwencoin",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T18:56:50.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF-Qwencoin",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.364809+00:00",
+    "source_ids": [
+      "staccs/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF-Qwencoin"
+    ],
+    "family": "Tenet-Qwen4-Abliterated-Unslop-v3--Qwencoin"
+  },
+  {
+    "id": "huggingface:master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF",
+    "name": "Qwen4-35B-A3B-RP-Uncensored-GGUF",
+    "provider": "master-is-six",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T03:24:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "imatrix",
+      "qwen4",
+      "qwen4_moe",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.364872+00:00",
+    "source_ids": [
+      "master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF"
+    ],
+    "family": "Qwen4-RP-Uncensored"
+  },
+  {
+    "id": "huggingface:mudler/Qwen4-35B-A3B-APEX-GGUF",
+    "name": "Qwen4-35B-A3B-APEX-GGUF",
+    "provider": "mudler",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T13:17:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mudler/Qwen4-35B-A3B-APEX-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "apex",
+      "moe",
+      "mixture-of-experts"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.364911+00:00",
+    "source_ids": [
+      "mudler/Qwen4-35B-A3B-APEX-GGUF"
+    ],
+    "family": "Qwen4-APEX"
+  },
+  {
+    "id": "huggingface:staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
+    "name": "Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T19:03:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama-cpp",
+      "abliterated",
+      "uncensored",
+      "quantization"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.364974+00:00",
+    "source_ids": [
+      "staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin"
+    ],
+    "family": "Qwen4-abliterated-UD--Qwencoin"
+  },
+  {
+    "id": "huggingface:staccs/Qwen4-35B-A3B-Uncensored-GGUF-Qwencoin",
+    "name": "Qwen4-35B-A3B-Uncensored-GGUF-Qwencoin",
+    "provider": "staccs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T18:57:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/staccs/Qwen4-35B-A3B-Uncensored-GGUF-Qwencoin",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "qwen4",
+      "uncensored",
+      "abliteration"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.365019+00:00",
+    "source_ids": [
+      "staccs/Qwen4-35B-A3B-Uncensored-GGUF-Qwencoin"
+    ],
+    "family": "Qwen4-Uncensored--Qwencoin"
+  },
+  {
+    "id": "huggingface:stealth-model/Qwen4-35B-A3B-GGUF",
+    "name": "Qwen4-35B-A3B-GGUF",
+    "provider": "stealth-model",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T02:32:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/stealth-model/Qwen4-35B-A3B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "qwen4",
+      "qwen-4",
+      "qwen4-35b-a3b"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.365088+00:00",
+    "source_ids": [
+      "stealth-model/Qwen4-35B-A3B-GGUF"
+    ],
+    "family": "Qwen4"
+  },
+  {
+    "id": "huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
+    "name": "Qwen4-35B-A3B-UD-Q4_K_XL-loom",
+    "provider": "loom-fun",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T23:28:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
+    "tags": [
+      "image-text-to-text",
+      "loom",
+      "loom-serve",
+      "gguf",
+      "strix-halo",
+      "speculative-decoding"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T20:02:53.365170+00:00",
+    "source_ids": [
+      "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom"
+    ],
+    "family": "Qwen4-UD-Q4_K_XL-loom"
   }
 ]
