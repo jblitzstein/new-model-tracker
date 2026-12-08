@@ -209211,5 +209211,435 @@
       "mradermacher/RadarMind-3B-GGUF"
     ],
     "family": "RadarMind"
+  },
+  {
+    "id": "openrouter:qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T02:21:08+00:00",
+    "context_length": 1048576,
+    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.039,
+      "completion_per_million": 0.29
+    },
+    "first_seen": "2026-12-08T04:49:24.512017+00:00",
+    "source_ids": [
+      "qwen/qwen4-35b-a3b:tee"
+    ],
+    "family": "Qwen4 (TEE)"
+  },
+  {
+    "id": "openrouter:thinkingmachines/inkling-2-mini:tee",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "provider": "thinkingmachines",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-21T02:19:45+00:00",
+    "context_length": 262144,
+    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+    "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.025,
+      "completion_per_million": 0.1
+    },
+    "first_seen": "2026-12-08T04:49:24.512257+00:00",
+    "source_ids": [
+      "thinkingmachines/inkling-2-mini:tee"
+    ],
+    "family": "Inkling 2 Mini (TEE)"
+  },
+  {
+    "id": "openrouter:z-ai/glm-5.2:tee",
+    "name": "Z.ai: GLM 5.2 (TEE)",
+    "provider": "Zhipu AI",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-06-16T17:45:30+00:00",
+    "context_length": 1048576,
+    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+    "url": "https://openrouter.ai/z-ai/glm-5.2:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.55,
+      "completion_per_million": 1.75
+    },
+    "first_seen": "2026-12-08T04:49:24.516044+00:00",
+    "source_ids": [
+      "z-ai/glm-5.2:tee"
+    ],
+    "family": "GLM 5.2 (TEE)"
+  },
+  {
+    "id": "openrouter:z-ai/glm-5.1:tee",
+    "name": "Z.ai: GLM 5.1 (TEE)",
+    "provider": "Zhipu AI",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-07T16:07:05+00:00",
+    "context_length": 202752,
+    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+    "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.85,
+      "completion_per_million": 2.75
+    },
+    "first_seen": "2026-12-08T04:49:24.516643+00:00",
+    "source_ids": [
+      "z-ai/glm-5.1:tee"
+    ],
+    "family": "GLM 5.1 (TEE)"
+  },
+  {
+    "id": "openrouter:google/gemma-4-26b-a4b-it:tee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-03T14:53:09+00:00",
+    "context_length": 262144,
+    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+    "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.045,
+      "completion_per_million": 0.165
+    },
+    "first_seen": "2026-12-08T04:49:24.516677+00:00",
+    "source_ids": [
+      "google/gemma-4-26b-a4b-it:tee"
+    ],
+    "family": "Gemma 4  (TEE)"
+  },
+  {
+    "id": "huggingface:AiRukua/Kilat2.0-150M-MoE-Base",
+    "name": "Kilat2.0-150M-MoE-Base",
+    "provider": "AiRukua",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-15T06:07:11.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AiRukua/Kilat2.0-150M-MoE-Base",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "kilat",
+      "text-generation",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:24.706822+00:00",
+    "source_ids": [
+      "AiRukua/Kilat2.0-150M-MoE-Base"
+    ],
+    "family": "Kilat2.0-150M-MoE"
+  },
+  {
+    "id": "huggingface:Xylolabs/InternVL3.5-8B-GGUF",
+    "name": "InternVL3.5-8B-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-03T15:50:24.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/InternVL3.5-8B-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "text-generation",
+      "base_model:OpenGVLab/InternVL3_5-8B"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:24.706938+00:00",
+    "source_ids": [
+      "Xylolabs/InternVL3.5-8B-GGUF"
+    ],
+    "family": "InternVL3.5"
+  },
+  {
+    "id": "huggingface:llamaindex/OCRia-nano",
+    "name": "OCRia-nano",
+    "provider": "llamaindex",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-03T21:44:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/llamaindex/OCRia-nano",
+    "tags": [
+      "image-to-text",
+      "liteparse",
+      "onnx",
+      "ocr",
+      "pdf",
+      "markdown"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:24.992515+00:00",
+    "source_ids": [
+      "llamaindex/OCRia-nano"
+    ],
+    "family": "OCRia-nano"
+  },
+  {
+    "id": "huggingface:DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+    "name": "Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+    "provider": "DavidAU",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T05:56:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "Mixture of Experts",
+      "MOE",
+      "Qwen4",
+      "qwen4_moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:25.666956+00:00",
+    "source_ids": [
+      "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF"
+    ],
+    "family": "Qwen4-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO"
+  },
+  {
+    "id": "huggingface:cmod/HiveOS",
+    "name": "HiveOS",
+    "provider": "cmod",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T02:56:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cmod/HiveOS",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "hiveos",
+      "abliterated",
+      "unbound",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:25.666999+00:00",
+    "source_ids": [
+      "cmod/HiveOS"
+    ],
+    "family": "HiveOS"
+  },
+  {
+    "id": "huggingface:TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v4",
+    "name": "Qwen3-VL-8B-Instruct-Cuneiform-v4",
+    "provider": "TRACCERR",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-24T22:07:32.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v4",
+    "tags": [
+      "image-text-to-text",
+      "safetensors",
+      "gguf",
+      "cuneiform",
+      "sumerian",
+      "assyriology"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:25.667054+00:00",
+    "source_ids": [
+      "TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v4"
+    ],
+    "family": "Qwen3-VL--Cuneiform-v4"
+  },
+  {
+    "id": "huggingface:TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v3",
+    "name": "Qwen3-VL-8B-Instruct-Cuneiform-v3",
+    "provider": "TRACCERR",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-22T14:22:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v3",
+    "tags": [
+      "image-text-to-text",
+      "peft",
+      "safetensors",
+      "gguf",
+      "cuneiform",
+      "sumerian"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:25.667070+00:00",
+    "source_ids": [
+      "TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v3"
+    ],
+    "family": "Qwen3-VL--Cuneiform-v3"
+  },
+  {
+    "id": "huggingface:TRACCERR/gemma-4-E4B-it-FT-GGUF",
+    "name": "gemma-4-E4B-it-FT-GGUF",
+    "provider": "TRACCERR",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-08T13:58:15.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/TRACCERR/gemma-4-E4B-it-FT-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "gemma4",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-08T04:49:25.667090+00:00",
+    "source_ids": [
+      "TRACCERR/gemma-4-E4B-it-FT-GGUF"
+    ],
+    "family": "gemma-4-E-it-FT"
   }
 ]
