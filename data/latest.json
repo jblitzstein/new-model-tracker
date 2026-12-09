@@ -1,5 +1,40 @@
 [
   {
+    "id": "huggingface:tencent/WePocketModel1.0-2B-MLX-4bit",
+    "name": "WePocketModel1.0-2B-MLX-4bit",
+    "provider": "Tencent",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T09:34:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "qwen3_5",
+      "wepocketmodel",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423162+00:00",
+    "source_ids": [
+      "tencent/WePocketModel1.0-2B-MLX-4bit"
+    ],
+    "family": "WePocketModel1.0-MLX-4bit"
+  },
+  {
     "id": "openrouter:google/gemini-nano-banana-3",
     "name": "Google: Nano Banana 3",
     "provider": "Google",
@@ -64,6 +99,74 @@
       "meta/muse-ember-1.1:free"
     ],
     "family": "Muse Ember 1.1"
+  },
+  {
+    "id": "huggingface:cstr/cohere-transcribe-2.0-nano-GGUF",
+    "name": "cohere-transcribe-2.0-nano-GGUF",
+    "provider": "cstr",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-07T14:00:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cstr/cohere-transcribe-2.0-nano-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "audio",
+      "speech-recognition",
+      "transcription",
+      "word-timestamps"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.280785+00:00",
+    "source_ids": [
+      "cstr/cohere-transcribe-2.0-nano-GGUF"
+    ],
+    "family": "cohere-transcribe-2.0-nano"
+  },
+  {
+    "id": "huggingface:mradermacher/Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF",
+    "name": "Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-07T09:28:05.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF",
+    "tags": [
+      "text-to-image",
+      "transformers",
+      "gguf",
+      "qwen4",
+      "qwen4_moe",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.612518+00:00",
+    "source_ids": [
+      "mradermacher/Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF"
+    ],
+    "family": "Prompt-Omni-Qwen4-Uncensored"
   },
   {
     "id": "huggingface:lrq3000/Magenta-RealTime-2-GGUF-quantized",
@@ -271,6 +374,41 @@
     "family": "Tenet-Qwen4-Abliterated-Unslop-v3--Qwencoin"
   },
   {
+    "id": "huggingface:IcPick/Qwen4-35B-A3B-Direct-MTP-DFlash2-NVFP4-GGUF",
+    "name": "Qwen4-35B-A3B-Direct-MTP-DFlash2-NVFP4-GGUF",
+    "provider": "IcPick",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T12:00:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IcPick/Qwen4-35B-A3B-Direct-MTP-DFlash2-NVFP4-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "nvfp4",
+      "qwen4",
+      "direct",
+      "concise-thinking"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423601+00:00",
+    "source_ids": [
+      "IcPick/Qwen4-35B-A3B-Direct-MTP-DFlash2-NVFP4-GGUF"
+    ],
+    "family": "Qwen4-Direct-MTP-DFlash2-NVFP4"
+  },
+  {
     "id": "huggingface:SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "name": "Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "provider": "SC117",
@@ -302,6 +440,41 @@
       "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
     ],
     "family": "Qwen4-abliterated-GSQ-RCO"
+  },
+  {
+    "id": "huggingface:tenet-lab/Tenet-Qwen3.6-16B-A3B-Compact-Terse-Unslop-v4-GGUF",
+    "name": "Tenet-Qwen3.6-16B-A3B-Compact-Terse-Unslop-v4-GGUF",
+    "provider": "tenet-lab",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T07:38:09.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tenet-lab/Tenet-Qwen3.6-16B-A3B-Compact-Terse-Unslop-v4-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423481+00:00",
+    "source_ids": [
+      "tenet-lab/Tenet-Qwen3.6-16B-A3B-Compact-Terse-Unslop-v4-GGUF"
+    ],
+    "family": "Tenet-Qwen3.6-Compact-Terse-Unslop-v4"
   },
   {
     "id": "huggingface:master-is-six/Prompt-Omni-Qwen3.5-9B-Uncensored-GGUF",
@@ -404,6 +577,41 @@
       "barozp/Qwen4-33B-A3B-Pruned-GGUF"
     ],
     "family": "Qwen4-Pruned"
+  },
+  {
+    "id": "huggingface:antirez/qwen4-35b-a3b-gguf",
+    "name": "qwen4-35b-a3b-gguf",
+    "provider": "antirez",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T14:42:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/antirez/qwen4-35b-a3b-gguf",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "image-text-to-text",
+      "base_model:Qwen/Qwen4-35B-A3B",
+      "base_model:quantized:Qwen/Qwen4-35B-A3B",
+      "license:apache-2.0"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423526+00:00",
+    "source_ids": [
+      "antirez/qwen4-35b-a3b-gguf"
+    ],
+    "family": "qwen4"
   },
   {
     "id": "huggingface:centillex/Qwen4-35B-A3B-TH-GGUF",
@@ -577,6 +785,76 @@
       "master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF"
     ],
     "family": "Qwen4-RP-Uncensored"
+  },
+  {
+    "id": "huggingface:mudler/Qwen4-35B-A3B-Uncensored-APEX-GGUF",
+    "name": "Qwen4-35B-A3B-Uncensored-APEX-GGUF",
+    "provider": "mudler",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T03:05:22.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mudler/Qwen4-35B-A3B-Uncensored-APEX-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "apex",
+      "moe",
+      "mixture-of-experts"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423101+00:00",
+    "source_ids": [
+      "mudler/Qwen4-35B-A3B-Uncensored-APEX-GGUF"
+    ],
+    "family": "Qwen4-Uncensored-APEX"
+  },
+  {
+    "id": "huggingface:master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF",
+    "name": "Web-Qwen4-35B-A3B-Uncensored-GGUF",
+    "provider": "master-is-six",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T01:59:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "imatrix",
+      "qwen4",
+      "qwen4_moe",
+      "qwen4exp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423563+00:00",
+    "source_ids": [
+      "master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF"
+    ],
+    "family": "Web-Qwen4-Uncensored"
   },
   {
     "id": "huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
@@ -1573,6 +1851,74 @@
       "IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF"
     ],
     "family": "Qwen4-VAL-APEX-MiniPlus-V3-Abliterated"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF",
+    "name": "Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T03:56:32.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423250+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF"
+    ],
+    "family": "Tenet-Qwen4-Abliterated-Unslop-v3"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3",
+    "name": "Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T03:56:31.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen4_moe",
+      "image-text-to-text",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.445870+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3"
+    ],
+    "family": "Tenet-Qwen4-Abliterated-Unslop-v3"
   },
   {
     "id": "huggingface:IsValorum/Qwen4-35B-A3B-VAL-Abliterated-BF16-GGUF",
@@ -3206,6 +3552,107 @@
     "family": "CanWrite"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-MLX-4bit",
+    "name": "Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-MLX-4bit",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T22:57:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-MLX-4bit",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "inkling2_loop",
+      "apple-silicon",
+      "lmstudio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.423204+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-MLX-4bit"
+    ],
+    "family": "Tenet-Inkling-2-Mini-Abliterated-Unslop-v3-MLX-4bit"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen2.5-32B-Instruct-Abliterated-Unslop-v1-GGUF",
+    "name": "Tenet-Qwen2.5-32B-Instruct-Abliterated-Unslop-v1-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T22:19:28.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen2.5-32B-Instruct-Abliterated-Unslop-v1-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446699+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen2.5-32B-Instruct-Abliterated-Unslop-v1-GGUF"
+    ],
+    "family": "Tenet-Qwen2.5--Abliterated-Unslop-v1"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Mistral-Nemo-Instruct-2407-Abliterated-Unslop-v1-GGUF",
+    "name": "Tenet-Mistral-Nemo-Instruct-2407-Abliterated-Unslop-v1-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T22:07:45.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Mistral-Nemo-Instruct-2407-Abliterated-Unslop-v1-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446741+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Mistral-Nemo-Instruct-2407-Abliterated-Unslop-v1-GGUF"
+    ],
+    "family": "Tenet-Mistral-Nemo--2407-Abliterated-Unslop-v1"
+  },
+  {
     "id": "huggingface:SimpleTuner/hdit-plus-512px-edit",
     "name": "hdit-plus-512px-edit",
     "provider": "SimpleTuner",
@@ -3474,6 +3921,39 @@
     "family": "PhoneAgent-350M"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF",
+    "name": "Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T22:28:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446463+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF"
+    ],
+    "family": "Tenet-GLM-4.5-Air-Abliterated-Unslop-v3"
+  },
+  {
     "id": "huggingface:mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-GGUF",
     "name": "Tenet-Inkling-2-Mini-26B-A3B-Abliterated-Unslop-v3-GGUF",
     "provider": "mr-andrey-isachenko",
@@ -3644,6 +4124,39 @@
     "family": "LTX-Video-0.9.8-distilled-LiteRT-NPU"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-125B-A6B-Qwen3.8-Unslop-v3",
+    "name": "Tenet-125B-A6B-Qwen3.8-Unslop-v3",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T09:08:43.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-125B-A6B-Qwen3.8-Unslop-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen4_exp",
+      "image-text-to-text",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446395+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-125B-A6B-Qwen3.8-Unslop-v3"
+    ],
+    "family": "Tenet-Qwen3.8-Unslop-v3"
+  },
+  {
     "id": "huggingface:Xylolabs/Sophon-Realtime-4B-Flash-GGUF",
     "name": "Sophon-Realtime-4B-Flash-GGUF",
     "provider": "Xylolabs",
@@ -3708,6 +4221,39 @@
       "Eureka-COM/MistralMosaic-24B-v2-GGUF"
     ],
     "family": "MistralMosaic-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-106B-A12B-GLM4.5-Unslop-v3",
+    "name": "Tenet-106B-A12B-GLM4.5-Unslop-v3",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T00:41:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-106B-A12B-GLM4.5-Unslop-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "glm4_moe",
+      "text-generation",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446428+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-106B-A12B-GLM4.5-Unslop-v3"
+    ],
+    "family": "Tenet-GLM4.5-Unslop-v3"
   },
   {
     "id": "huggingface:Hoedhud/GNNM_bumblecore_300m",
@@ -4318,6 +4864,39 @@
     "family": "LingSante 3.1 Air VL"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF",
+    "name": "Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T11:59:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446505+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF"
+    ],
+    "family": "Tenet-GLM-4.7-Flash-Abliterated-Unslop-v3"
+  },
+  {
     "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-GGUF",
     "name": "Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-GGUF",
     "provider": "mr-andrey-isachenko",
@@ -4349,6 +4928,39 @@
       "mr-andrey-isachenko/Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-GGUF"
     ],
     "family": "Tenet-Qwen3.6-Abliterated-Unslop-v3"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-26B-A3B-Inkling2-Unslop-v3",
+    "name": "Tenet-26B-A3B-Inkling2-Unslop-v3",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T10:55:05.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-26B-A3B-Inkling2-Unslop-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "inkling2_loop",
+      "image-text-to-text",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446237+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-26B-A3B-Inkling2-Unslop-v3"
+    ],
+    "family": "Tenet-Inkling2-Unslop-v3"
   },
   {
     "id": "huggingface:openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF",
@@ -4452,6 +5064,171 @@
     "family": "RadarMind"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen3-32B-Abliterated-Unslop-v2-GGUF",
+    "name": "Tenet-Qwen3-32B-Abliterated-Unslop-v2-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T05:49:45.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen3-32B-Abliterated-Unslop-v2-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446549+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen3-32B-Abliterated-Unslop-v2-GGUF"
+    ],
+    "family": "Tenet-Qwen3-Abliterated-Unslop-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen3-14B-Abliterated-Unslop-v2-GGUF",
+    "name": "Tenet-Qwen3-14B-Abliterated-Unslop-v2-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T05:37:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen3-14B-Abliterated-Unslop-v2-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446587+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen3-14B-Abliterated-Unslop-v2-GGUF"
+    ],
+    "family": "Tenet-Qwen3-Abliterated-Unslop-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen3-8B-Abliterated-Unslop-v2-GGUF",
+    "name": "Tenet-Qwen3-8B-Abliterated-Unslop-v2-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T05:30:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen3-8B-Abliterated-Unslop-v2-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446625+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen3-8B-Abliterated-Unslop-v2-GGUF"
+    ],
+    "family": "Tenet-Qwen3-Abliterated-Unslop-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-Qwen3-4B-Abliterated-Unslop-v2-GGUF",
+    "name": "Tenet-Qwen3-4B-Abliterated-Unslop-v2-GGUF",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T05:25:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen3-4B-Abliterated-Unslop-v2-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "ollama",
+      "lmstudio",
+      "jan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446662+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-Qwen3-4B-Abliterated-Unslop-v2-GGUF"
+    ],
+    "family": "Tenet-Qwen3-Abliterated-Unslop-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-35B-A3B-Qwen3.6-Unslop-v3",
+    "name": "Tenet-35B-A3B-Qwen3.6-Unslop-v3",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T04:59:42.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-35B-A3B-Qwen3.6-Unslop-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen3_5_moe",
+      "image-text-to-text",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446050+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-35B-A3B-Qwen3.6-Unslop-v3"
+    ],
+    "family": "Tenet-Qwen3.6-Unslop-v3"
+  },
+  {
     "id": "huggingface:SZLHOLDINGS/A11OY-MINI",
     "name": "A11OY-MINI",
     "provider": "SZLHOLDINGS",
@@ -4518,6 +5295,39 @@
       "mradermacher/RadarMind-3B-GGUF"
     ],
     "family": "RadarMind"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-30B-A3B-GLM4.7-Unslop-v3",
+    "name": "Tenet-30B-A3B-GLM4.7-Unslop-v3",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T02:03:45.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-30B-A3B-GLM4.7-Unslop-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "glm4_moe_lite",
+      "text-generation",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446172+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-30B-A3B-GLM4.7-Unslop-v3"
+    ],
+    "family": "Tenet-GLM4.7-Unslop-v3"
   },
   {
     "id": "huggingface:thiagovelsa/Inkling-2-Mini-Unbound-Fast-AntiOverthink-GGUF",
@@ -5285,6 +6095,72 @@
       "ND911/DaisyRose-27B-Heretic-v2-MTP-GGUF"
     ],
     "family": "DaisyRose-Heretic-v2-MTP"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-24B-Mistral3.1-Unslop-v2",
+    "name": "Tenet-24B-Mistral3.1-Unslop-v2",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-23T19:18:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-24B-Mistral3.1-Unslop-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "mistral3",
+      "image-text-to-text",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446269+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-24B-Mistral3.1-Unslop-v2"
+    ],
+    "family": "Tenet-Mistral3.1-Unslop-v2"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-26B-A4B-Gemma4-Unslop-v2",
+    "name": "Tenet-26B-A4B-Gemma4-Unslop-v2",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-23T19:14:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-26B-A4B-Gemma4-Unslop-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gemma4",
+      "image-text-to-text",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446205+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-26B-A4B-Gemma4-Unslop-v2"
+    ],
+    "family": "Tenet-Gemma4-Unslop-v2"
   },
   {
     "id": "huggingface:Xylolabs/Surogate3.7-35B-A3B-GGUF",
@@ -6357,6 +7233,39 @@
     "family": "Inkling-2-Mini-UD-Q8_K_XL-NInfer-v3"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-32B-Qwen3-Unslop-v2",
+    "name": "Tenet-32B-Qwen3-Unslop-v2",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-21T11:41:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-32B-Qwen3-Unslop-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446083+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-32B-Qwen3-Unslop-v2"
+    ],
+    "family": "Tenet-Qwen3-Unslop-v2"
+  },
+  {
     "id": "huggingface:netprojects/Qwen3.8-27B-super-adapter-GGUF",
     "name": "Qwen3.8-27B-super-adapter-GGUF",
     "provider": "netprojects",
@@ -6866,6 +7775,39 @@
     "family": "DaisyRose"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-14B-Qwen3-Unslop-v2",
+    "name": "Tenet-14B-Qwen3-Unslop-v2",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-21T00:01:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-14B-Qwen3-Unslop-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446332+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-14B-Qwen3-Unslop-v2"
+    ],
+    "family": "Tenet-Qwen3-Unslop-v2"
+  },
+  {
     "id": "huggingface:oruk/oruk-fourier-2b",
     "name": "oruk-fourier-2b",
     "provider": "oruk",
@@ -7108,6 +8050,39 @@
     "family": "CCORE-Web-Coder"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-8B-Qwen3-Unslop-v2",
+    "name": "Tenet-8B-Qwen3-Unslop-v2",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-20T16:04:16.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-8B-Qwen3-Unslop-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.445916+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-8B-Qwen3-Unslop-v2"
+    ],
+    "family": "Tenet-Qwen3-Unslop-v2"
+  },
+  {
     "id": "huggingface:unsloth/Inkling-2-Mini-GGUF",
     "name": "Inkling-2-Mini-GGUF",
     "provider": "unsloth",
@@ -7141,6 +8116,39 @@
       "unsloth/Inkling-2-Mini-GGUF"
     ],
     "family": "Inkling-2-Mini"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-4B-Qwen3-Unslop-v2",
+    "name": "Tenet-4B-Qwen3-Unslop-v2",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-20T11:53:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-4B-Qwen3-Unslop-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.445985+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-4B-Qwen3-Unslop-v2"
+    ],
+    "family": "Tenet-Qwen3-Unslop-v2"
   },
   {
     "id": "huggingface:Xylolabs/Hy4-GGUF",
@@ -7935,6 +8943,39 @@
     "family": "TML-d24-varloop-research"
   },
   {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-32B-Qwen2.5-Unslop-v1",
+    "name": "Tenet-32B-Qwen2.5-Unslop-v1",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-18T20:14:53.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-32B-Qwen2.5-Unslop-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "tenet"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446136+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-32B-Qwen2.5-Unslop-v1"
+    ],
+    "family": "Tenet-Qwen2.5-Unslop-v1"
+  },
+  {
     "id": "huggingface:mrfakename/GLM-5.3-Flash-abliterated",
     "name": "GLM-5.3-Flash-abliterated",
     "provider": "mrfakename",
@@ -8555,6 +9596,105 @@
       "agentionai/Signal-2-Flash-Next-Gyro-GGUF"
     ],
     "family": "Signal-2-Flash-Next-Gyro"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-12B-Nemo-Unslop-v1",
+    "name": "Tenet-12B-Nemo-Unslop-v1",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-17T22:58:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-12B-Nemo-Unslop-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "mistral",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446364+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-12B-Nemo-Unslop-v1"
+    ],
+    "family": "Tenet-Nemo-Unslop-v1"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-8B-Llama3.1-Unslop-v1",
+    "name": "Tenet-8B-Llama3.1-Unslop-v1",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-17T22:58:23.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-8B-Llama3.1-Unslop-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "llama",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.445951+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-8B-Llama3.1-Unslop-v1"
+    ],
+    "family": "Tenet-Llama3.1-Unslop-v1"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-3B-Qwen2.5-Unslop-v1",
+    "name": "Tenet-3B-Qwen2.5-Unslop-v1",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-17T22:58:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-3B-Qwen2.5-Unslop-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen2",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446017+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-3B-Qwen2.5-Unslop-v1"
+    ],
+    "family": "Tenet-Qwen2.5-Unslop-v1"
   },
   {
     "id": "huggingface:izagami/Shikigami-594B-A17B-GGUF",
@@ -9550,6 +10690,39 @@
       "david-thrower/HelixLM-53.9M-20261116-br72-d512-h8-nl3-s2048-5.0BT-wsd"
     ],
     "family": "HelixLM-53.9M-20261116-br72-d512-h8-nl3-s2048-5.0BT-wsd"
+  },
+  {
+    "id": "huggingface:mr-andrey-isachenko/Tenet-16K-Nano-Lab-v1",
+    "name": "Tenet-16K-Nano-Lab-v1",
+    "provider": "mr-andrey-isachenko",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-16T20:32:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mr-andrey-isachenko/Tenet-16K-Nano-Lab-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "small-language-models"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:18.446302+00:00",
+    "source_ids": [
+      "mr-andrey-isachenko/Tenet-16K-Nano-Lab-v1"
+    ],
+    "family": "Tenet-16K-Nano-Lab-v1"
   },
   {
     "id": "huggingface:Vxtzq/Crowd-v1.5",
@@ -14071,39 +15244,6 @@
     "family": "lazibook"
   },
   {
-    "id": "huggingface:brbrainerd/vox-mens-qwen3-4b",
-    "name": "vox-mens-qwen3-4b",
-    "provider": "brbrainerd",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-01T14:55:26.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/brbrainerd/vox-mens-qwen3-4b",
-    "tags": [
-      "text-generation",
-      "vox",
-      "qwen3",
-      "vox-mens",
-      "qlora",
-      "candle"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-08T20:13:24.861015+00:00",
-    "source_ids": [
-      "brbrainerd/vox-mens-qwen3-4b"
-    ],
-    "family": "vox-mens-qwen3"
-  },
-  {
     "id": "huggingface:brbrainerd/vox-mens-qwen3-1.7b",
     "name": "vox-mens-qwen3-1.7b",
     "provider": "brbrainerd",
@@ -14968,40 +16108,6 @@
       "Harsha001/Maya2-Native-GGUF"
     ],
     "family": "Maya2-Native"
-  },
-  {
-    "id": "huggingface:danielrosehill/Fritter",
-    "name": "Fritter",
-    "provider": "danielrosehill",
-    "source": "huggingface",
-    "modality": [
-      "audio",
-      "text"
-    ],
-    "input_modalities": [
-      "audio"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-27T14:01:30.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/danielrosehill/Fritter",
-    "tags": [
-      "automatic-speech-recognition",
-      "nemo",
-      "onnx",
-      "gguf",
-      "parakeet",
-      "tdt"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-08T20:13:25.669671+00:00",
-    "source_ids": [
-      "danielrosehill/Fritter"
-    ],
-    "family": "Fritter"
   },
   {
     "id": "huggingface:PrunaAI/P-Image-OSS",
@@ -18558,39 +19664,6 @@
     "family": "DeepSeek-V4.1-Flash-1017"
   },
   {
-    "id": "huggingface:litert-community/Ternary-Bonsai-1.7B",
-    "name": "Ternary-Bonsai-1.7B",
-    "provider": "litert-community",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-09-10T20:58:42.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/litert-community/Ternary-Bonsai-1.7B",
-    "tags": [
-      "text-generation",
-      "litert-lm",
-      "litertlm",
-      "bonsai",
-      "ternary",
-      "int2"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-08T20:13:24.861064+00:00",
-    "source_ids": [
-      "litert-community/Ternary-Bonsai-1.7B"
-    ],
-    "family": "Ternary-Bonsai"
-  },
-  {
     "id": "huggingface:mehdi-hf/Homo-GE2PE-Persian-HF",
     "name": "Homo-GE2PE-Persian-HF",
     "provider": "mehdi-hf",
@@ -21105,41 +22178,6 @@
     "family": "Gemma 4 (TEE)"
   },
   {
-    "id": "huggingface:DavidAU/Qwen3.5-4B-Deckard-HERETIC-UNCENSORED-Thinking",
-    "name": "Qwen3.5-4B-Deckard-HERETIC-UNCENSORED-Thinking",
-    "provider": "DavidAU",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-03-27T04:49:21.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/DavidAU/Qwen3.5-4B-Deckard-HERETIC-UNCENSORED-Thinking",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "qwen3_5",
-      "image-text-to-text",
-      "unsloth"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-09T04:55:29.772391+00:00",
-    "source_ids": [
-      "DavidAU/Qwen3.5-4B-Deckard-HERETIC-UNCENSORED-Thinking"
-    ],
-    "family": "Qwen3.5-Deckard-HERETIC-UNCENSORED"
-  },
-  {
     "id": "huggingface:Kansallisarkisto/cyrillic-large-handwritten",
     "name": "cyrillic-large-handwritten",
     "provider": "Kansallisarkisto",
@@ -21172,41 +22210,6 @@
       "Kansallisarkisto/cyrillic-large-handwritten"
     ],
     "family": "cyrillic-large-handwritten"
-  },
-  {
-    "id": "huggingface:DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-INSTRUCT-HERETIC-UNCENSORED",
-    "name": "Qwen3.5-9B-Claude-4.6-HighIQ-INSTRUCT-HERETIC-UNCENSORED",
-    "provider": "DavidAU",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-03-04T02:19:08.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-INSTRUCT-HERETIC-UNCENSORED",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "qwen3_5",
-      "image-text-to-text",
-      "fine tune"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-09T04:55:29.772526+00:00",
-    "source_ids": [
-      "DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-INSTRUCT-HERETIC-UNCENSORED"
-    ],
-    "family": "Qwen3.5-Claude-4.6-HighIQ--HERETIC-UNCENSORED"
   },
   {
     "id": "openrouter:qwen/qwen3.5-27b:tee",
@@ -21375,39 +22378,6 @@
       "mobilint/Qwen3-1.7B-aries-rb"
     ],
     "family": "Qwen3-aries-rb"
-  },
-  {
-    "id": "huggingface:DavidAU/GLM-4.7-Flash-NEO-CODE-Imatrix-MAX-GGUF",
-    "name": "GLM-4.7-Flash-NEO-CODE-Imatrix-MAX-GGUF",
-    "provider": "DavidAU",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-01-21T23:55:29.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/DavidAU/GLM-4.7-Flash-NEO-CODE-Imatrix-MAX-GGUF",
-    "tags": [
-      "text-generation",
-      "gguf",
-      "GLM 4.7 Flash",
-      "thinking",
-      "reasoning",
-      "NEO Imatrix"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-09T04:55:29.357265+00:00",
-    "source_ids": [
-      "DavidAU/GLM-4.7-Flash-NEO-CODE-Imatrix-MAX-GGUF"
-    ],
-    "family": "GLM-4.7-Flash-NEO-CODE-Imatrix-MAX"
   },
   {
     "id": "huggingface:HeartMuLa/HeartMuLaGen",
@@ -21611,39 +22581,6 @@
       "black-forest-labs/FLUX.1-dev-NVFP4"
     ],
     "family": "FLUX.1-dev-NVFP4"
-  },
-  {
-    "id": "huggingface:DavidAU/Qwen3-48B-A4B-Savant-Commander-GATED-12x-Closed-Open-Source-Distill-GGUF",
-    "name": "Qwen3-48B-A4B-Savant-Commander-GATED-12x-Closed-Open-Source-Distill-GGUF",
-    "provider": "DavidAU",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2025-12-16T02:34:49.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/DavidAU/Qwen3-48B-A4B-Savant-Commander-GATED-12x-Closed-Open-Source-Distill-GGUF",
-    "tags": [
-      "text-generation",
-      "gguf",
-      "256k context",
-      "Qwen3",
-      "Mixture of Experts",
-      "MOE"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-09T04:55:29.357108+00:00",
-    "source_ids": [
-      "DavidAU/Qwen3-48B-A4B-Savant-Commander-GATED-12x-Closed-Open-Source-Distill-GGUF"
-    ],
-    "family": "Qwen3-Savant-Commander-GATED-12x-Closed-Open-Source-Distill"
   },
   {
     "id": "huggingface:mobilint/Qwen2.5-3B-Instruct-aries-rb",
@@ -22556,5 +23493,39 @@
       "onnx-community/whisper-tiny.en"
     ],
     "family": "whisper-tiny.en"
+  },
+  {
+    "id": "huggingface:tarteel-ai/whisper-base-ar-quran",
+    "name": "whisper-base-ar-quran",
+    "provider": "tarteel-ai",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2022-12-08T21:04:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tarteel-ai/whisper-base-ar-quran",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers",
+      "pytorch",
+      "tensorboard",
+      "whisper",
+      "automatic-speech-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-09T09:58:19.280700+00:00",
+    "source_ids": [
+      "tarteel-ai/whisper-base-ar-quran"
+    ],
+    "family": "whisper--ar-quran"
   }
 ]
