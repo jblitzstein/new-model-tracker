@@ -213153,5 +213153,756 @@
       "master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF"
     ],
     "family": "Jumping-Omni-Qwen4-Uncensored"
+  },
+  {
+    "id": "openrouter:openai/gpt-6.3-astra",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "file",
+      "image",
+      "text",
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-11T13:42:30+00:00",
+    "context_length": 1050000,
+    "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+    "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 8.0,
+      "completion_per_million": 40.0
+    },
+    "first_seen": "2026-12-12T05:14:39.796701+00:00",
+    "source_ids": [
+      "openai/gpt-6.3-astra"
+    ],
+    "family": "GPT-6.3 Astra"
+  },
+  {
+    "id": "openrouter:openai/gpt-6.3-astra:batch",
+    "name": "OpenAI: GPT-6.3 Astra (batch)",
+    "provider": "OpenAI",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "file",
+      "image",
+      "text",
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-11T13:42:30+00:00",
+    "context_length": 1050000,
+    "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+    "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 4.0,
+      "completion_per_million": 20.0
+    },
+    "first_seen": "2026-12-12T05:14:39.797331+00:00",
+    "source_ids": [
+      "openai/gpt-6.3-astra:batch"
+    ],
+    "family": "GPT-6.3 Astra (batch)"
+  },
+  {
+    "id": "huggingface:shafire/Qwen4-35B-A3B-Uncensored-TALKTOAICODE",
+    "name": "Qwen4-35B-A3B-Uncensored-TALKTOAICODE",
+    "provider": "shafire",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T12:50:43.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/shafire/Qwen4-35B-A3B-Uncensored-TALKTOAICODE",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "qwen4",
+      "agent-zero",
+      "talktoai"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:39.968519+00:00",
+    "source_ids": [
+      "shafire/Qwen4-35B-A3B-Uncensored-TALKTOAICODE"
+    ],
+    "family": "Qwen4-Uncensored-TALKTOAICODE"
+  },
+  {
+    "id": "huggingface:shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
+    "name": "Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
+    "provider": "shafire",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T13:33:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "qwen4",
+      "talktoai",
+      "agent-zero"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:39.968544+00:00",
+    "source_ids": [
+      "shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF"
+    ],
+    "family": "Qwen4-TALKTOAICODE-Research"
+  },
+  {
+    "id": "huggingface:liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
+    "name": "Qwen4-35B-A3B-1M-Strata-Pack",
+    "provider": "liqdmetal",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T17:18:51.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "qwen4",
+      "moe",
+      "strata",
+      "long-context"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:39.968594+00:00",
+    "source_ids": [
+      "liqdmetal/Qwen4-35B-A3B-1M-Strata-Pack"
+    ],
+    "family": "Qwen4-1M-Strata-Pack"
+  },
+  {
+    "id": "huggingface:Lucifee/Krea2_MoodyRED_6-12step",
+    "name": "Krea2_MoodyRED_6-12step",
+    "provider": "Lucifee",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-02T16:51:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Lucifee/Krea2_MoodyRED_6-12step",
+    "tags": [
+      "text-to-image",
+      "gguf",
+      "imatrix",
+      "mobile-inference",
+      "krea2",
+      "diffusion"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.116148+00:00",
+    "source_ids": [
+      "Lucifee/Krea2_MoodyRED_6-12step"
+    ],
+    "family": "Krea2_MoodyRED_6-12step"
+  },
+  {
+    "id": "huggingface:iw4p/ketab-ocr",
+    "name": "ketab-ocr",
+    "provider": "iw4p",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T23:38:19.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/iw4p/ketab-ocr",
+    "tags": [
+      "image-to-text",
+      "onnx",
+      "coreml",
+      "ocr",
+      "persian",
+      "farsi"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.292000+00:00",
+    "source_ids": [
+      "iw4p/ketab-ocr"
+    ],
+    "family": "ketab-ocr"
+  },
+  {
+    "id": "huggingface:Remidesbois/poneglyph-trocr-large-fr",
+    "name": "poneglyph-trocr-large-fr",
+    "provider": "Remidesbois",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-02-27T10:52:23.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Remidesbois/poneglyph-trocr-large-fr",
+    "tags": [
+      "image-to-text",
+      "transformers",
+      "tensorboard",
+      "onnx",
+      "safetensors",
+      "vision-encoder-decoder"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.292060+00:00",
+    "source_ids": [
+      "Remidesbois/poneglyph-trocr-large-fr"
+    ],
+    "family": "poneglyph-trocr-large-fr"
+  },
+  {
+    "id": "huggingface:orz99/YuE2-RS-FTW-4.6B",
+    "name": "YuE2-RS-FTW-4.6B",
+    "provider": "orz99",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-09T16:53:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/orz99/YuE2-RS-FTW-4.6B",
+    "tags": [
+      "text-to-audio",
+      "safetensors",
+      "gguf",
+      "yue2",
+      "audio",
+      "music"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.539200+00:00",
+    "source_ids": [
+      "orz99/YuE2-RS-FTW-4.6B"
+    ],
+    "family": "YuE2-RS-FTW"
+  },
+  {
+    "id": "huggingface:istupakov/parakeet-tdt-0.6b-v3-onnx",
+    "name": "parakeet-tdt-0.6b-v3-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-08-16T21:00:05.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx-asr",
+      "onnx",
+      "nemo-conformer-tdt",
+      "automatic-speech-recognition",
+      "asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795299+00:00",
+    "source_ids": [
+      "istupakov/parakeet-tdt-0.6b-v3-onnx"
+    ],
+    "family": "parakeet-tdt-v3-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/parakeet-tdt-0.6b-v2-onnx",
+    "name": "parakeet-tdt-0.6b-v2-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-05-06T22:08:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v2-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx",
+      "nemo-conformer-tdt",
+      "automatic-speech-recognition",
+      "asr",
+      "onnx-asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795372+00:00",
+    "source_ids": [
+      "istupakov/parakeet-tdt-0.6b-v2-onnx"
+    ],
+    "family": "parakeet-tdt-v2-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/gigaam-v3-onnx",
+    "name": "gigaam-v3-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-11-21T23:12:45.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/gigaam-v3-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx",
+      "gigaam",
+      "automatic-speech-recognition",
+      "asr",
+      "onnx-asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795389+00:00",
+    "source_ids": [
+      "istupakov/gigaam-v3-onnx"
+    ],
+    "family": "gigaam-v3-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/canary-1b-v2-onnx",
+    "name": "canary-1b-v2-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-12-01T04:12:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/canary-1b-v2-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx",
+      "nemo-conformer-aed",
+      "automatic-speech-recognition",
+      "automatic-speech-translation",
+      "asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795404+00:00",
+    "source_ids": [
+      "istupakov/canary-1b-v2-onnx"
+    ],
+    "family": "canary-v2-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/gigaam-v2-onnx",
+    "name": "gigaam-v2-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-04-21T19:45:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/gigaam-v2-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx",
+      "gigaam",
+      "automatic-speech-recognition",
+      "asr",
+      "onnx-asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795426+00:00",
+    "source_ids": [
+      "istupakov/gigaam-v2-onnx"
+    ],
+    "family": "gigaam-v2-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/whisper-base-onnx",
+    "name": "whisper-base-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-04-22T14:51:21.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/whisper-base-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx",
+      "whisper-ort",
+      "automatic-speech-recognition",
+      "asr",
+      "onnx-asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795442+00:00",
+    "source_ids": [
+      "istupakov/whisper-base-onnx"
+    ],
+    "family": "whisper--onnx"
+  },
+  {
+    "id": "huggingface:ArifiLabs/Cohere-Transcribe-2.0-GGUF",
+    "name": "Cohere-Transcribe-2.0-GGUF",
+    "provider": "ArifiLabs",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-10T03:53:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ArifiLabs/Cohere-Transcribe-2.0-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "asr",
+      "stt",
+      "cohere-transcribe",
+      "diarization"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795467+00:00",
+    "source_ids": [
+      "ArifiLabs/Cohere-Transcribe-2.0-GGUF"
+    ],
+    "family": "Cohere-Transcribe-2.0"
+  },
+  {
+    "id": "huggingface:ArifiLabs/Cohere-Transcribe-2.0-Nano-GGUF",
+    "name": "Cohere-Transcribe-2.0-Nano-GGUF",
+    "provider": "ArifiLabs",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-10T03:53:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ArifiLabs/Cohere-Transcribe-2.0-Nano-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "asr",
+      "stt",
+      "cohere-transcribe",
+      "cohere-transcribe-nano"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795485+00:00",
+    "source_ids": [
+      "ArifiLabs/Cohere-Transcribe-2.0-Nano-GGUF"
+    ],
+    "family": "Cohere-Transcribe-2.0-Nano"
+  },
+  {
+    "id": "huggingface:obadx/muaalem-model-v3_2",
+    "name": "muaalem-model-v3_2",
+    "provider": "obadx",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-08-24T14:42:07.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/obadx/muaalem-model-v3_2",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers",
+      "safetensors",
+      "multi_level_ctc",
+      "quran",
+      "automatic-speech-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.795510+00:00",
+    "source_ids": [
+      "obadx/muaalem-model-v3_2"
+    ],
+    "family": "muaalem-model-v3_2"
+  },
+  {
+    "id": "huggingface:huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "provider": "huihui-ai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T08:05:01.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "gguf",
+      "abliterated",
+      "uncensored",
+      "huihui"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.934889+00:00",
+    "source_ids": [
+      "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+    ],
+    "family": "Huihui-Qwen4-abliterated"
+  },
+  {
+    "id": "huggingface:kindlingai/Qwen3.8-Flash-Next-exlr8",
+    "name": "Qwen3.8-Flash-Next-exlr8",
+    "provider": "kindlingai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-23T02:41:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kindlingai/Qwen3.8-Flash-Next-exlr8",
+    "tags": [
+      "image-text-to-text",
+      "trellis",
+      "qwen4_exp",
+      "quantized",
+      "exlr8",
+      "exl3"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.935011+00:00",
+    "source_ids": [
+      "kindlingai/Qwen3.8-Flash-Next-exlr8"
+    ],
+    "family": "Qwen3.8-Flash-Next-exlr8"
+  },
+  {
+    "id": "huggingface:master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF",
+    "name": "Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF",
+    "provider": "master-is-six",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T06:23:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "imatrix",
+      "gemma4",
+      "gemma-4-26b-a4b",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:40.935031+00:00",
+    "source_ids": [
+      "master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF"
+    ],
+    "family": "Jumping-Omni-Gemma-4-Uncensored"
+  },
+  {
+    "id": "huggingface:mradermacher/SAGE-4B-GGUF",
+    "name": "SAGE-4B-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T08:27:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/SAGE-4B-GGUF",
+    "tags": [
+      "visual-question-answering",
+      "transformers",
+      "gguf",
+      "multimodal",
+      "visual-question-answering",
+      "arxiv:2612.11154"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-12T05:14:41.048191+00:00",
+    "source_ids": [
+      "mradermacher/SAGE-4B-GGUF"
+    ],
+    "family": "SAGE"
   }
 ]
