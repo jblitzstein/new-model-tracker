@@ -215696,5 +215696,535 @@
       "Youssofal/Qwen3.6-27B-MTPLX-Optimized-Speed-V2"
     ],
     "family": "Qwen3.6-MTPLX-Optimized-Speed-V2"
+  },
+  {
+    "id": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "provider": "DeepSeek",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T12:23:00+00:00",
+    "context_length": 1048576,
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.15,
+      "completion_per_million": 0.6
+    },
+    "first_seen": "2026-12-14T20:27:46.480154+00:00",
+    "source_ids": [
+      "deepseek/deepseek-v4.1-flash-1214"
+    ],
+    "family": "DeepSeek V4.1 Flash"
+  },
+  {
+    "id": "openrouter:~z-ai/glm-latest:free",
+    "name": "Z.ai: GLM Latest (free)",
+    "provider": "~z-ai",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-19T14:50:53+00:00",
+    "context_length": 1048576,
+    "description": "This model always redirects to the latest GLM model from Z.ai.",
+    "url": "https://openrouter.ai/~z-ai/glm-latest:free",
+    "tags": [],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:46.484059+00:00",
+    "source_ids": [
+      "~z-ai/glm-latest:free"
+    ],
+    "family": "GLM Latest"
+  },
+  {
+    "id": "openrouter:z-ai/glm-5.3:free",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "provider": "Zhipu AI",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-18T20:57:35+00:00",
+    "context_length": 1048576,
+    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+    "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+    "tags": [],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:46.484134+00:00",
+    "source_ids": [
+      "z-ai/glm-5.3:free"
+    ],
+    "family": "GLM 5.3"
+  },
+  {
+    "id": "huggingface:mradermacher/KrynexAI-1.5-250M-Instruct-Mobile-GGUF",
+    "name": "KrynexAI-1.5-250M-Instruct-Mobile-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-03T12:48:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/KrynexAI-1.5-250M-Instruct-Mobile-GGUF",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "gguf",
+      "krynexlabs",
+      "slm",
+      "lh-tech"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:46.606928+00:00",
+    "source_ids": [
+      "mradermacher/KrynexAI-1.5-250M-Instruct-Mobile-GGUF"
+    ],
+    "family": "KrynexAI-1.5-250M--Mobile"
+  },
+  {
+    "id": "huggingface:IHaBiS/MiniMax-H3-FITQ",
+    "name": "MiniMax-H3-FITQ",
+    "provider": "IHaBiS",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-12-12T15:00:05.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/IHaBiS/MiniMax-H3-FITQ",
+    "tags": [
+      "text-to-video",
+      "minimax-h3",
+      "comfyui",
+      "quantization",
+      "fitq",
+      "int8-convrot"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:46.887284+00:00",
+    "source_ids": [
+      "IHaBiS/MiniMax-H3-FITQ"
+    ],
+    "family": "MiniMax-H3-FITQ"
+  },
+  {
+    "id": "huggingface:mradermacher/Stylus-4B-GGUF",
+    "name": "Stylus-4B-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-12T18:43:28.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/Stylus-4B-GGUF",
+    "tags": [
+      "text-to-audio",
+      "transformers",
+      "gguf",
+      "prompt-rewriter",
+      "gemma4",
+      "text-to-image"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:46.978883+00:00",
+    "source_ids": [
+      "mradermacher/Stylus-4B-GGUF"
+    ],
+    "family": "Stylus"
+  },
+  {
+    "id": "huggingface:Hippotes/ACE-Music-V1-Flash-ComfyUI",
+    "name": "ACE-Music-V1-Flash-ComfyUI",
+    "provider": "Hippotes",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-11T18:44:32.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Hippotes/ACE-Music-V1-Flash-ComfyUI",
+    "tags": [
+      "text-to-audio",
+      "diffusion-single-file",
+      "comfyui",
+      "text-to-audio",
+      "base_model:ACE-Music/ACE-Music-V1-Flash",
+      "base_model:finetune:ACE-Music/ACE-Music-V1-Flash"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:46.978960+00:00",
+    "source_ids": [
+      "Hippotes/ACE-Music-V1-Flash-ComfyUI"
+    ],
+    "family": "ACE-Music-V1-Flash-ComfyUI"
+  },
+  {
+    "id": "huggingface:beyoru/Qwen3-TTS-12Hz-1.7B-Vi",
+    "name": "Qwen3-TTS-12Hz-1.7B-Vi",
+    "provider": "beyoru",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-07-28T12:40:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi",
+    "tags": [
+      "text-to-speech",
+      "transformers",
+      "safetensors",
+      "qwen3_tts",
+      "text-generation",
+      "text-to-speech"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.090190+00:00",
+    "source_ids": [
+      "beyoru/Qwen3-TTS-12Hz-1.7B-Vi"
+    ],
+    "family": "Qwen3-TTS-12Hz-Vi"
+  },
+  {
+    "id": "huggingface:mradermacher/QVan-30B-GGUF",
+    "name": "QVan-30B-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-12T00:57:06.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/QVan-30B-GGUF",
+    "tags": [
+      "text-to-speech",
+      "transformers",
+      "gguf",
+      "vietnamese",
+      "chu-nom",
+      "han-nom"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.090244+00:00",
+    "source_ids": [
+      "mradermacher/QVan-30B-GGUF"
+    ],
+    "family": "QVan"
+  },
+  {
+    "id": "huggingface:Mikhailo/mova-tts",
+    "name": "mova-tts",
+    "provider": "Mikhailo",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-11-21T17:51:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Mikhailo/mova-tts",
+    "tags": [
+      "text-to-speech",
+      "mova-tts",
+      "safetensors",
+      "gguf",
+      "qwen2",
+      "ukrainian"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.090272+00:00",
+    "source_ids": [
+      "Mikhailo/mova-tts"
+    ],
+    "family": "mova-tts"
+  },
+  {
+    "id": "huggingface:tmiland/Qwen4-35B-A3B-REAP-GGUF",
+    "name": "Qwen4-35B-A3B-REAP-GGUF",
+    "provider": "tmiland",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-11T17:14:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tmiland/Qwen4-35B-A3B-REAP-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "unsloth",
+      "qwen",
+      "qwen4_moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.296236+00:00",
+    "source_ids": [
+      "tmiland/Qwen4-35B-A3B-REAP-GGUF"
+    ],
+    "family": "Qwen4-REAP"
+  },
+  {
+    "id": "huggingface:olnnn/Inkling-2-Mini-EMEANS",
+    "name": "Inkling-2-Mini-EMEANS",
+    "provider": "olnnn",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-25T10:29:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/olnnn/Inkling-2-Mini-EMEANS",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "inkling2_loop",
+      "quantized",
+      "moe",
+      "low-bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.296281+00:00",
+    "source_ids": [
+      "olnnn/Inkling-2-Mini-EMEANS"
+    ],
+    "family": "Inkling-2-Mini-EMEANS"
+  },
+  {
+    "id": "huggingface:divinetribe/MiMo-V2.6-9B-MLX-4bit",
+    "name": "MiMo-V2.6-9B-MLX-4bit",
+    "provider": "divinetribe",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-28T11:37:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/divinetribe/MiMo-V2.6-9B-MLX-4bit",
+    "tags": [
+      "image-text-to-text",
+      "mlx-vlm",
+      "safetensors",
+      "qwen3_5",
+      "mlx",
+      "vision"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.296319+00:00",
+    "source_ids": [
+      "divinetribe/MiMo-V2.6-9B-MLX-4bit"
+    ],
+    "family": "MiMo-V2.6-MLX-4bit"
+  },
+  {
+    "id": "huggingface:divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit",
+    "name": "Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit",
+    "provider": "divinetribe",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-13T20:44:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "NemotronH_Nano_Omni_Reasoning_V3",
+      "abliterated",
+      "multimodal"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.296359+00:00",
+    "source_ids": [
+      "divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit"
+    ],
+    "family": "Nemotron-3-Nano-Omni-Abliterated-MM-8bit"
+  },
+  {
+    "id": "huggingface:divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16",
+    "name": "Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16",
+    "provider": "divinetribe",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-13T16:50:29.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "NemotronH_Nano_Omni_Reasoning_V3",
+      "abliterated",
+      "multimodal"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.296379+00:00",
+    "source_ids": [
+      "divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16"
+    ],
+    "family": "Nemotron-3-Nano-Omni-Abliterated-MM-bf16"
+  },
+  {
+    "id": "huggingface:divinetribe/Huihui-Qwen3-VL-32B-Instruct-abliterated-4bit-mlx",
+    "name": "Huihui-Qwen3-VL-32B-Instruct-abliterated-4bit-mlx",
+    "provider": "divinetribe",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-05-22T06:24:44.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/divinetribe/Huihui-Qwen3-VL-32B-Instruct-abliterated-4bit-mlx",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "qwen3_vl",
+      "abliterated",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-14T20:27:47.296399+00:00",
+    "source_ids": [
+      "divinetribe/Huihui-Qwen3-VL-32B-Instruct-abliterated-4bit-mlx"
+    ],
+    "family": "Huihui-Qwen3-VL--abliterated-4bit-mlx"
   }
 ]
