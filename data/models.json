@@ -216836,5 +216836,569 @@
       "prithivMLmods/Qwen3.5-2B-MedVL-GGUF"
     ],
     "family": "Qwen3.5-MedVL"
+  },
+  {
+    "id": "openrouter:google/lyria-4",
+    "name": "Google: Lyria 4",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "audio"
+    ],
+    "output_modalities": [
+      "text",
+      "audio"
+    ],
+    "release_date": "2026-12-15T23:07:58+00:00",
+    "context_length": 1048576,
+    "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+    "url": "https://openrouter.ai/google/lyria-4",
+    "tags": [],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.204554+00:00",
+    "source_ids": [
+      "google/lyria-4"
+    ],
+    "family": "Lyria 4"
+  },
+  {
+    "id": "openrouter:juice/juice-1",
+    "name": "MagicPath: Juice 1",
+    "provider": "juice",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T21:00:14+00:00",
+    "context_length": 32000,
+    "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+    "url": "https://openrouter.ai/juice/juice-1",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 4.0,
+      "completion_per_million": 22.0
+    },
+    "first_seen": "2026-12-16T09:07:08.205477+00:00",
+    "source_ids": [
+      "juice/juice-1"
+    ],
+    "family": "Juice 1"
+  },
+  {
+    "id": "openrouter:qwen/qwen3.8-flash-next",
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T20:32:31+00:00",
+    "context_length": 262144,
+    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+    "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.15,
+      "completion_per_million": 0.5
+    },
+    "first_seen": "2026-12-16T09:07:08.205509+00:00",
+    "source_ids": [
+      "qwen/qwen3.8-flash-next"
+    ],
+    "family": "Qwen3.8 Flash Next"
+  },
+  {
+    "id": "openrouter:scaledown/toolcall-fast:free",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "provider": "scaledown",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T17:48:18+00:00",
+    "context_length": 100000,
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+    "tags": [],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.205537+00:00",
+    "source_ids": [
+      "scaledown/toolcall-fast:free"
+    ],
+    "family": "Toolcall Fast"
+  },
+  {
+    "id": "openrouter:meta/muse-ember-1.1",
+    "name": "Meta: Muse Ember 1.1",
+    "provider": "Meta",
+    "source": "openrouter",
+    "modality": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "file",
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T14:53:55+00:00",
+    "context_length": 1048576,
+    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.07,
+      "completion_per_million": 0.35
+    },
+    "first_seen": "2026-12-16T09:07:08.205696+00:00",
+    "source_ids": [
+      "meta/muse-ember-1.1"
+    ],
+    "family": "Muse Ember 1.1"
+  },
+  {
+    "id": "huggingface:Xylolabs/GigaChat4-37B-A4B-GGUF",
+    "name": "GigaChat4-37B-A4B-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-27T15:44:36.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/GigaChat4-37B-A4B-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "quantized",
+      "gigachat4",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.307305+00:00",
+    "source_ids": [
+      "Xylolabs/GigaChat4-37B-A4B-GGUF"
+    ],
+    "family": "GigaChat4"
+  },
+  {
+    "id": "huggingface:YTan2000/Qwen4.0-35B-A3B-TQ",
+    "name": "Qwen4.0-35B-A3B-TQ",
+    "provider": "YTan2000",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T17:58:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/YTan2000/Qwen4.0-35B-A3B-TQ",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "qwen",
+      "qwen4",
+      "qwen4exp",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.307339+00:00",
+    "source_ids": [
+      "YTan2000/Qwen4.0-35B-A3B-TQ"
+    ],
+    "family": "Qwen4.0-TQ"
+  },
+  {
+    "id": "huggingface:omko-ai/Qwen4-35B-A3B-AppleSilicon-24GB-MLX",
+    "name": "Qwen4-35B-A3B-AppleSilicon-24GB-MLX",
+    "provider": "omko-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-07T16:38:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/omko-ai/Qwen4-35B-A3B-AppleSilicon-24GB-MLX",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "safetensors",
+      "qwen4_moe",
+      "omlx",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.307413+00:00",
+    "source_ids": [
+      "omko-ai/Qwen4-35B-A3B-AppleSilicon-24GB-MLX"
+    ],
+    "family": "Qwen4-AppleSilicon-24GB-MLX"
+  },
+  {
+    "id": "huggingface:omko-ai/MiniCPM5-15B-A2.5B-llama_cpp-GGUF",
+    "name": "MiniCPM5-15B-A2.5B-llama_cpp-GGUF",
+    "provider": "omko-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T14:27:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/omko-ai/MiniCPM5-15B-A2.5B-llama_cpp-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "minicpm5",
+      "2-bit",
+      "3-bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.307446+00:00",
+    "source_ids": [
+      "omko-ai/MiniCPM5-15B-A2.5B-llama_cpp-GGUF"
+    ],
+    "family": "MiniCPM5-llama_cpp"
+  },
+  {
+    "id": "huggingface:Xylolabs/ERNIE-5.5-Flash-Preview-GGUF",
+    "name": "ERNIE-5.5-Flash-Preview-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-26T16:32:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/ERNIE-5.5-Flash-Preview-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "quantized",
+      "moe",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.307475+00:00",
+    "source_ids": [
+      "Xylolabs/ERNIE-5.5-Flash-Preview-GGUF"
+    ],
+    "family": "ERNIE-5.5-Flash"
+  },
+  {
+    "id": "huggingface:Harsha001/flux-3-image-klein-ROCmFPX",
+    "name": "flux-3-image-klein-ROCmFPX",
+    "provider": "Harsha001",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-10-19T07:45:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Harsha001/flux-3-image-klein-ROCmFPX",
+    "tags": [
+      "text-to-image",
+      "gguf",
+      "rocmfpx",
+      "rocmfp4",
+      "amd",
+      "rocm"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.372932+00:00",
+    "source_ids": [
+      "Harsha001/flux-3-image-klein-ROCmFPX"
+    ],
+    "family": "flux-3-image-klein-ROCmFPX"
+  },
+  {
+    "id": "huggingface:strangelab/Cohere-Transcribe-2.0-audio.cpp-GGUF-Q4",
+    "name": "Cohere-Transcribe-2.0-audio.cpp-GGUF-Q4",
+    "provider": "strangelab",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T16:09:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/strangelab/Cohere-Transcribe-2.0-audio.cpp-GGUF-Q4",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "audio.cpp",
+      "cohere-transcribe",
+      "speech-recognition",
+      "transcription"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.657578+00:00",
+    "source_ids": [
+      "strangelab/Cohere-Transcribe-2.0-audio.cpp-GGUF-Q4"
+    ],
+    "family": "Cohere-Transcribe-2.0-audio.cpp--Q4"
+  },
+  {
+    "id": "huggingface:omko-ai/Qwen3.8-27B-llama_cpp-GGUF",
+    "name": "Qwen3.8-27B-llama_cpp-GGUF",
+    "provider": "omko-ai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-21T15:57:12.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/omko-ai/Qwen3.8-27B-llama_cpp-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "qwen3.8",
+      "2-bit",
+      "4-bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.724928+00:00",
+    "source_ids": [
+      "omko-ai/Qwen3.8-27B-llama_cpp-GGUF"
+    ],
+    "family": "Qwen3.8-llama_cpp"
+  },
+  {
+    "id": "huggingface:omko-ai/Qwen4-35B-A3B-llama_cpp-GGUF",
+    "name": "Qwen4-35B-A3B-llama_cpp-GGUF",
+    "provider": "omko-ai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T10:24:22.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/omko-ai/Qwen4-35B-A3B-llama_cpp-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "qwen4",
+      "2-bit",
+      "4-bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.725000+00:00",
+    "source_ids": [
+      "omko-ai/Qwen4-35B-A3B-llama_cpp-GGUF"
+    ],
+    "family": "Qwen4-llama_cpp"
+  },
+  {
+    "id": "huggingface:Xylolabs/ETA0-preview-27B-1204-GGUF",
+    "name": "ETA0-preview-27B-1204-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T05:38:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/ETA0-preview-27B-1204-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "image-text-to-text",
+      "base_model:OpenMOSS-Team/ETA0-preview-27B-1204",
+      "base_model:quantized:OpenMOSS-Team/ETA0-preview-27B-1204"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.725040+00:00",
+    "source_ids": [
+      "Xylolabs/ETA0-preview-27B-1204-GGUF"
+    ],
+    "family": "ETA0--1204"
+  },
+  {
+    "id": "huggingface:Xylolabs/ETA0-27B-GGUF",
+    "name": "ETA0-27B-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-12T10:34:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/ETA0-27B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "image-text-to-text",
+      "base_model:OpenMOSS-Team/ETA0-27B",
+      "base_model:quantized:OpenMOSS-Team/ETA0-27B"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.725078+00:00",
+    "source_ids": [
+      "Xylolabs/ETA0-27B-GGUF"
+    ],
+    "family": "ETA0"
+  },
+  {
+    "id": "huggingface:Xylolabs/DeepSeek-V4.1-Flash-1214-GGUF",
+    "name": "DeepSeek-V4.1-Flash-1214-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T14:37:04.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "image-text-to-text",
+      "conversational",
+      "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-16T09:07:08.725133+00:00",
+    "source_ids": [
+      "Xylolabs/DeepSeek-V4.1-Flash-1214-GGUF"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1214"
   }
 ]
