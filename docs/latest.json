@@ -127,6 +127,41 @@
     "family": "LTX-2.3-uncensored-v1.4-FP8"
   },
   {
+    "id": "huggingface:Xylolabs/DeepSeek-V4.1-Flash-1214-Basalt",
+    "name": "DeepSeek-V4.1-Flash-1214-Basalt",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T19:41:01.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-Basalt",
+    "tags": [
+      "image-text-to-text",
+      "basalt",
+      "deepseek",
+      "deepseek_v41",
+      "stq",
+      "trellis"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.804686+00:00",
+    "source_ids": [
+      "Xylolabs/DeepSeek-V4.1-Flash-1214-Basalt"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1214-Basalt"
+  },
+  {
     "id": "openrouter:scaledown/toolcall-fast:free",
     "name": "ScaleDown: Toolcall Fast (free)",
     "provider": "scaledown",
@@ -185,6 +220,72 @@
       "cattworks/kiita-nano-gguf"
     ],
     "family": "kiita-nano"
+  },
+  {
+    "id": "huggingface:Walkowicz/kairos-archeion-1.0-moe-13b",
+    "name": "kairos-archeion-1.0-moe-13b",
+    "provider": "Walkowicz",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T00:08:24.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Walkowicz/kairos-archeion-1.0-moe-13b",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "ollama",
+      "moe",
+      "database"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:43.872070+00:00",
+    "source_ids": [
+      "Walkowicz/kairos-archeion-1.0-moe-13b"
+    ],
+    "family": "kairos-archeion-1.0-moe"
+  },
+  {
+    "id": "huggingface:Harsha001/DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo-GGUF",
+    "name": "DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo-GGUF",
+    "provider": "Harsha001",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T23:42:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Harsha001/DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "deepseek",
+      "moe",
+      "strix-halo",
+      "amd"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:43.872000+00:00",
+    "source_ids": [
+      "Harsha001/DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo-GGUF"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo"
   },
   {
     "id": "huggingface:magnitudedev/DeepSeek-V4.1-Flash-1214-GGUF",
@@ -859,6 +960,41 @@
       "Xylolabs/ETA0-27B-GGUF"
     ],
     "family": "ETA0"
+  },
+  {
+    "id": "huggingface:Xylolabs/Pine-1-Preview-GGUF",
+    "name": "Pine-1-Preview-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-12T06:02:33.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/Pine-1-Preview-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "pine-1-preview",
+      "pine-1"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.804610+00:00",
+    "source_ids": [
+      "Xylolabs/Pine-1-Preview-GGUF"
+    ],
+    "family": "Pine-1"
   },
   {
     "id": "huggingface:higa2515/ACE-Music-V1-Flash-v100-GGUF",
@@ -1644,6 +1780,40 @@
       "IVAdev/ace-step-1.5-gguf"
     ],
     "family": "ace-step-1.5"
+  },
+  {
+    "id": "huggingface:Jayl930/cohere-transcribe-2.0-transcribe2kr-GGUF",
+    "name": "cohere-transcribe-2.0-transcribe2kr-GGUF",
+    "provider": "Jayl930",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-10T16:18:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Jayl930/cohere-transcribe-2.0-transcribe2kr-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "ggml",
+      "transcribe2kr.cpp",
+      "korean",
+      "automatic-speech-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.648008+00:00",
+    "source_ids": [
+      "Jayl930/cohere-transcribe-2.0-transcribe2kr-GGUF"
+    ],
+    "family": "cohere-transcribe-2.0-transcribe2kr"
   },
   {
     "id": "huggingface:kefallrain/moss-turbo-z3",
@@ -6077,6 +6247,41 @@
     "family": "Sakura-MiniCPM5-Uncensored"
   },
   {
+    "id": "huggingface:Xylolabs/SingVL_S1_27B-GGUF",
+    "name": "SingVL_S1_27B-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T00:01:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/SingVL_S1_27B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama-cpp",
+      "qwen3_5",
+      "quantized",
+      "multimodal"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.804580+00:00",
+    "source_ids": [
+      "Xylolabs/SingVL_S1_27B-GGUF"
+    ],
+    "family": "SingVL_S1"
+  },
+  {
     "id": "huggingface:mixmate/ace-step-1.5-gguf",
     "name": "ace-step-1.5-gguf",
     "provider": "mixmate",
@@ -6664,6 +6869,41 @@
       "inferencerlabs/Ergo-MLX-Q3i"
     ],
     "family": "Ergo-MLX-Q3i"
+  },
+  {
+    "id": "huggingface:Xylolabs/granite-vision-5.0-4b-GGUF",
+    "name": "granite-vision-5.0-4b-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-02T07:16:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/granite-vision-5.0-4b-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama-cpp",
+      "granite-vision",
+      "image-text-to-text",
+      "arxiv:1911.10683"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.804461+00:00",
+    "source_ids": [
+      "Xylolabs/granite-vision-5.0-4b-GGUF"
+    ],
+    "family": "granite-vision-5.0"
   },
   {
     "id": "huggingface:andraskelborn/LTX-2.5-uncensored-v1.1-FP8",
@@ -8376,6 +8616,41 @@
       "timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU"
     ],
     "family": "LTX-Video-0.9.8-distilled-LiteRT-NPU"
+  },
+  {
+    "id": "huggingface:Xylolabs/Tess-4.5-26B-A3B-GGUF",
+    "name": "Tess-4.5-26B-A3B-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T13:10:53.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/Tess-4.5-26B-A3B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "tess",
+      "inkling2-loop",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.804548+00:00",
+    "source_ids": [
+      "Xylolabs/Tess-4.5-26B-A3B-GGUF"
+    ],
+    "family": "Tess-4.5"
   },
   {
     "id": "huggingface:mr-andrey-isachenko/Tenet-125B-A6B-Qwen3.8-Unslop-v3",
@@ -13184,6 +13459,39 @@
       "tencent/WeMM-Decision-27B"
     ],
     "family": "WeMM-Decision"
+  },
+  {
+    "id": "huggingface:Harsha001/Hy4-flash-ROCmFPX",
+    "name": "Hy4-flash-ROCmFPX",
+    "provider": "Harsha001",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-20T07:33:42.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Harsha001/Hy4-flash-ROCmFPX",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "rocmfpx",
+      "rocmiq",
+      "strix-halo",
+      "amd"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:43.871981+00:00",
+    "source_ids": [
+      "Harsha001/Hy4-flash-ROCmFPX"
+    ],
+    "family": "Hy4-flash-ROCmFPX"
   },
   {
     "id": "huggingface:Xylolabs/KORMo-Web-11B-GGUF",
@@ -18068,6 +18376,41 @@
       "Fritter-ASR/Fritter"
     ],
     "family": "Fritter"
+  },
+  {
+    "id": "huggingface:AXERA-TECH/Qwen3.6-35B-A3B-AX8860-llama.cpp",
+    "name": "Qwen3.6-35B-A3B-AX8860-llama.cpp",
+    "provider": "AXERA-TECH",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-09T07:45:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AXERA-TECH/Qwen3.6-35B-A3B-AX8860-llama.cpp",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "axera",
+      "ax8860",
+      "nvfp4"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.804395+00:00",
+    "source_ids": [
+      "AXERA-TECH/Qwen3.6-35B-A3B-AX8860-llama.cpp"
+    ],
+    "family": "Qwen3.6-AX8860-llama.cpp"
   },
   {
     "id": "openrouter:anthropic/claude-mythos-5.2",
@@ -24094,6 +24437,40 @@
       "istupakov/canary-1b-v2-onnx"
     ],
     "family": "canary-v2-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/canary-180m-flash-onnx",
+    "name": "canary-180m-flash-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-11-30T23:28:45.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/canary-180m-flash-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx-asr",
+      "onnx",
+      "nemo-conformer-aed",
+      "automatic-speech-recognition",
+      "automatic-speech-translation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T04:51:44.648099+00:00",
+    "source_ids": [
+      "istupakov/canary-180m-flash-onnx"
+    ],
+    "family": "canary-180m-flash-onnx"
   },
   {
     "id": "huggingface:istupakov/gigaam-v3-onnx",
