@@ -1,5 +1,102 @@
 [
   {
+    "id": "openrouter:mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "provider": "Mistral",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T15:51:29+00:00",
+    "context_length": 1048576,
+    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+    "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.105,
+      "completion_per_million": 0.3
+    },
+    "first_seen": "2026-12-17T20:19:05.724901+00:00",
+    "source_ids": [
+      "mistralai/mistral-5-flash"
+    ],
+    "family": "Mistral 5 Flash"
+  },
+  {
+    "id": "openrouter:mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "provider": "Mistral",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T15:51:29+00:00",
+    "context_length": 1048576,
+    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+    "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.0525,
+      "completion_per_million": 0.15
+    },
+    "first_seen": "2026-12-17T20:19:05.725514+00:00",
+    "source_ids": [
+      "mistralai/mistral-5-nano"
+    ],
+    "family": "Mistral 5 Nano"
+  },
+  {
+    "id": "huggingface:antonellof/Inkling-2-Mini-Cyber-GGUF",
+    "name": "Inkling-2-Mini-Cyber-GGUF",
+    "provider": "antonellof",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-16T19:59:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/antonellof/Inkling-2-Mini-Cyber-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "inkling2",
+      "inkling-2-mini",
+      "moe",
+      "cybersecurity"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549267+00:00",
+    "source_ids": [
+      "antonellof/Inkling-2-Mini-Cyber-GGUF"
+    ],
+    "family": "Inkling-2-Mini-Cyber"
+  },
+  {
     "id": "huggingface:strangelab/Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4",
     "name": "Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4",
     "provider": "strangelab",
@@ -32,6 +129,41 @@
       "strangelab/Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4"
     ],
     "family": "Cohere-Transcribe-2.0-llama.cpp--Q4"
+  },
+  {
+    "id": "huggingface:onicai/Julia-2-GGUF",
+    "name": "Julia-2-GGUF",
+    "provider": "onicai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-16T13:06:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/onicai/Julia-2-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "decision-model",
+      "qwen3_5",
+      "llama-cpp",
+      "image-classification"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549198+00:00",
+    "source_ids": [
+      "onicai/Julia-2-GGUF"
+    ],
+    "family": "Julia-2"
   },
   {
     "id": "huggingface:superbolt-labs/Qwen4-35B-A3B-GGUF",
@@ -831,6 +963,39 @@
     "family": "Qwen3.5-MedVL"
   },
   {
+    "id": "huggingface:HenryBingleton/Gemma-4-E4B-json-repair-V4-GGUF",
+    "name": "Gemma-4-E4B-json-repair-V4-GGUF",
+    "provider": "HenryBingleton",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T02:09:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/HenryBingleton/Gemma-4-E4B-json-repair-V4-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "json-repair",
+      "structured-output",
+      "function-calling",
+      "tool-calling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:05.876860+00:00",
+    "source_ids": [
+      "HenryBingleton/Gemma-4-E4B-json-repair-V4-GGUF"
+    ],
+    "family": "Gemma-4-E-json-repair-V4"
+  },
+  {
     "id": "huggingface:Frosty40/Sax-O-Matic",
     "name": "Sax-O-Matic",
     "provider": "Frosty40",
@@ -1541,6 +1706,41 @@
       "tmiland/Qwen4-35B-A3B-REAP-GGUF"
     ],
     "family": "Qwen4-REAP"
+  },
+  {
+    "id": "huggingface:getcodes/Qwen4-35B-A3B-GGUF",
+    "name": "Qwen4-35B-A3B-GGUF",
+    "provider": "getcodes",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-11T17:07:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/getcodes/Qwen4-35B-A3B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "Qwen",
+      "Qwen4",
+      "35B",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549359+00:00",
+    "source_ids": [
+      "getcodes/Qwen4-35B-A3B-GGUF"
+    ],
+    "family": "Qwen4"
   },
   {
     "id": "huggingface:seanswlan-io/Qwen4-35B-A3B-Uncensored-UD-GGUF",
@@ -11005,6 +11205,76 @@
     "family": "Phai-M1"
   },
   {
+    "id": "huggingface:WaveCut/Ternary-Bonsai-2.5-27B-PTQ1_0-NInfer-all",
+    "name": "Ternary-Bonsai-2.5-27B-PTQ1_0-NInfer-all",
+    "provider": "WaveCut",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-24T23:33:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/WaveCut/Ternary-Bonsai-2.5-27B-PTQ1_0-NInfer-all",
+    "tags": [
+      "image-text-to-text",
+      "ninfer",
+      "ternary",
+      "bonsai",
+      "qwen3.8",
+      "hadamard"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549485+00:00",
+    "source_ids": [
+      "WaveCut/Ternary-Bonsai-2.5-27B-PTQ1_0-NInfer-all"
+    ],
+    "family": "Ternary-Bonsai-2.5-PTQ1_0-NInfer-all"
+  },
+  {
+    "id": "huggingface:WaveCut/Ternary-Bonsai-2.5-27B-PQ2_0-NInfer-all",
+    "name": "Ternary-Bonsai-2.5-27B-PQ2_0-NInfer-all",
+    "provider": "WaveCut",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-24T23:33:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/WaveCut/Ternary-Bonsai-2.5-27B-PQ2_0-NInfer-all",
+    "tags": [
+      "image-text-to-text",
+      "ninfer",
+      "ternary",
+      "bonsai",
+      "qwen3.8",
+      "hadamard"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549539+00:00",
+    "source_ids": [
+      "WaveCut/Ternary-Bonsai-2.5-27B-PQ2_0-NInfer-all"
+    ],
+    "family": "Ternary-Bonsai-2.5-PQ2_0-NInfer-all"
+  },
+  {
     "id": "openrouter:upstage/solar-mini-4-5",
     "name": "Upstage: Solar Mini 4.5 (Preview)",
     "provider": "Upstage",
@@ -14347,6 +14617,41 @@
       "JackHsieh/TRIP.round-1.thinker.Qwen3-4B.40M.peS2o-humanities"
     ],
     "family": "TRIP.round-1.thinker.Qwen3.40M.peS2o-humanities"
+  },
+  {
+    "id": "huggingface:WaveCut/gemma-4-31B-it-QAT-Q4_0-MTP-NInfer-all",
+    "name": "gemma-4-31B-it-QAT-Q4_0-MTP-NInfer-all",
+    "provider": "WaveCut",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-19T03:16:38.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/WaveCut/gemma-4-31B-it-QAT-Q4_0-MTP-NInfer-all",
+    "tags": [
+      "image-text-to-text",
+      "ninfer",
+      "gguf",
+      "gemma4",
+      "qat",
+      "mtp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549401+00:00",
+    "source_ids": [
+      "WaveCut/gemma-4-31B-it-QAT-Q4_0-MTP-NInfer-all"
+    ],
+    "family": "gemma-4-it-QAT-Q4_0-MTP-NInfer-all"
   },
   {
     "id": "huggingface:mrfakename/Qwen3.8-27B-abliterated-GGUF",
@@ -21660,6 +21965,41 @@
     "family": "Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1"
   },
   {
+    "id": "huggingface:WaveCut/gemma-4-26B-A4B-it-QAT-Q4_0-MTP-NInfer-all",
+    "name": "gemma-4-26B-A4B-it-QAT-Q4_0-MTP-NInfer-all",
+    "provider": "WaveCut",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-11T10:47:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/WaveCut/gemma-4-26B-A4B-it-QAT-Q4_0-MTP-NInfer-all",
+    "tags": [
+      "image-text-to-text",
+      "ninfer",
+      "gguf",
+      "gemma4",
+      "qat",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549455+00:00",
+    "source_ids": [
+      "WaveCut/gemma-4-26B-A4B-it-QAT-Q4_0-MTP-NInfer-all"
+    ],
+    "family": "gemma-4-it-QAT-Q4_0-MTP-NInfer-all"
+  },
+  {
     "id": "huggingface:loom-ai-org/sanotts-loom",
     "name": "sanotts-loom",
     "provider": "loom-ai-org",
@@ -22168,6 +22508,41 @@
       "42ailab/Logics-Parsing-v2-GGUF"
     ],
     "family": "Logics-Parsing-v2"
+  },
+  {
+    "id": "huggingface:WaveCut/Ternary-Bonsai-2-27B-NInfer-all",
+    "name": "Ternary-Bonsai-2-27B-NInfer-all",
+    "provider": "WaveCut",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-09-22T08:42:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/WaveCut/Ternary-Bonsai-2-27B-NInfer-all",
+    "tags": [
+      "image-text-to-text",
+      "ninfer",
+      "ternary",
+      "bonsai",
+      "qwen3.8",
+      "hadamard"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:06.549513+00:00",
+    "source_ids": [
+      "WaveCut/Ternary-Bonsai-2-27B-NInfer-all"
+    ],
+    "family": "Ternary-Bonsai-2-NInfer-all"
   },
   {
     "id": "openrouter:~deepseek/deepseek-flash-latest:tee",
@@ -23233,6 +23608,74 @@
       "Trelis/tara"
     ],
     "family": "tara"
+  },
+  {
+    "id": "huggingface:kiel2/Kiel-2-Image-HD",
+    "name": "Kiel-2-Image-HD",
+    "provider": "kiel2",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-07-19T15:31:11.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kiel2/Kiel-2-Image-HD",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "tensorboard",
+      "gguf",
+      "stable-diffusion-xl",
+      "stable-diffusion-xl-diffusers"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:05.974240+00:00",
+    "source_ids": [
+      "kiel2/Kiel-2-Image-HD"
+    ],
+    "family": "Kiel-2-Image-HD"
+  },
+  {
+    "id": "huggingface:kiel2/Kiel-2-Image",
+    "name": "Kiel-2-Image",
+    "provider": "kiel2",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-07-16T02:50:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kiel2/Kiel-2-Image",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "tensorboard",
+      "safetensors",
+      "gguf",
+      "stable-diffusion-xl"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-17T20:19:05.974264+00:00",
+    "source_ids": [
+      "kiel2/Kiel-2-Image"
+    ],
+    "family": "Kiel-2-Image"
   },
   {
     "id": "huggingface:software-mansion/sdxs-512-dreamshaper-ExecuTorch",
