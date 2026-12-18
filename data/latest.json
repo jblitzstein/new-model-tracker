@@ -422,6 +422,39 @@
     "family": "Toolcall Fast"
   },
   {
+    "id": "huggingface:fazinahamed/Qwen4-35B-A3B-MSC-Unified",
+    "name": "Qwen4-35B-A3B-MSC-Unified",
+    "provider": "fazinahamed",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T12:26:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/fazinahamed/Qwen4-35B-A3B-MSC-Unified",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "gguf",
+      "mosaic",
+      "msc",
+      "qwen4"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.035135+00:00",
+    "source_ids": [
+      "fazinahamed/Qwen4-35B-A3B-MSC-Unified"
+    ],
+    "family": "Qwen4-MSC-Unified"
+  },
+  {
     "id": "huggingface:orca-zhang/SonicJev-4B",
     "name": "SonicJev-4B",
     "provider": "orca-zhang",
@@ -894,6 +927,37 @@
     "family": "DeepSeek V4.1 Flash 1214 (batch)"
   },
   {
+    "id": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "provider": "DeepSeek",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T12:23:00+00:00",
+    "context_length": 1048576,
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.6,
+      "completion_per_million": 1.45
+    },
+    "first_seen": "2026-12-18T04:11:20.868835+00:00",
+    "source_ids": [
+      "deepseek/deepseek-v4.1-flash-1214:tee"
+    ],
+    "family": "DeepSeek V4.1 Flash 1214 (TEE)"
+  },
+  {
     "id": "huggingface:Ziyaad30/sulphur-2-distilled-gguf",
     "name": "sulphur-2-distilled-gguf",
     "provider": "Ziyaad30",
@@ -1163,6 +1227,40 @@
       "supermind/ACE-Music-V1-Flash-BF16-comfyui"
     ],
     "family": "ACE-Music-V1-Flash-BF16-comfyui"
+  },
+  {
+    "id": "huggingface:kkcc-x/Alice-Live",
+    "name": "Alice-Live",
+    "provider": "kkcc-x",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-13T08:45:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kkcc-x/Alice-Live",
+    "tags": [
+      "text-to-speech",
+      "safetensors",
+      "text-to-speech",
+      "emotional-speech-generation",
+      "voice-cloning",
+      "fish-audio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.522244+00:00",
+    "source_ids": [
+      "kkcc-x/Alice-Live"
+    ],
+    "family": "Alice-Live"
   },
   {
     "id": "huggingface:zenlm/zen7-mini-35b-a3b-GGUF",
@@ -3286,6 +3384,41 @@
     "family": "ETA0--1204"
   },
   {
+    "id": "huggingface:sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+    "name": "Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+    "provider": "sunkencity",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T02:55:10.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen4",
+      "moe",
+      "abliterated",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.731327+00:00",
+    "source_ids": [
+      "sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF"
+    ],
+    "family": "Qwen4-OBLITERATED-MTP"
+  },
+  {
     "id": "huggingface:peterclift/Qwen4-35B-A3B-abliterated-Q6-Q8-vision-GGUF",
     "name": "Qwen4-35B-A3B-abliterated-Q6-Q8-vision-GGUF",
     "provider": "peterclift",
@@ -4555,6 +4688,40 @@
       "Sourry/LTX-2.5-uncensored-v1.1-FP8"
     ],
     "family": "LTX-2.5-uncensored-v1.1-FP8"
+  },
+  {
+    "id": "huggingface:strangelab/Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed",
+    "name": "Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed",
+    "provider": "strangelab",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T20:37:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/strangelab/Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed",
+    "tags": [
+      "automatic-speech-recognition",
+      "ggml",
+      "gguf",
+      "crispasr",
+      "japanese",
+      "haas"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.623842+00:00",
+    "source_ids": [
+      "strangelab/Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed"
+    ],
+    "family": "Haas-ja-v1.0-CrispASR--Q3-mixed"
   },
   {
     "id": "huggingface:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -9193,6 +9360,41 @@
       "Xylolabs/Tess-4.5-26B-A3B-GGUF"
     ],
     "family": "Tess-4.5"
+  },
+  {
+    "id": "huggingface:smolnikov/Ameli-4B-GGUF",
+    "name": "Ameli-4B-GGUF",
+    "provider": "smolnikov",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T11:56:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smolnikov/Ameli-4B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "agent",
+      "tool-use",
+      "russian",
+      "multimodal"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.731216+00:00",
+    "source_ids": [
+      "smolnikov/Ameli-4B-GGUF"
+    ],
+    "family": "Ameli"
   },
   {
     "id": "huggingface:mr-andrey-isachenko/Tenet-125B-A6B-Qwen3.8-Unslop-v3",
@@ -15004,6 +15206,40 @@
     "family": "Schauspieler"
   },
   {
+    "id": "huggingface:data-archetype/dflow_2b",
+    "name": "dflow_2b",
+    "provider": "data-archetype",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-11-18T12:09:36.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/data-archetype/dflow_2b",
+    "tags": [
+      "text-to-image",
+      "dflow",
+      "safetensors",
+      "text-to-image",
+      "flow-matching",
+      "pytorch"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.157127+00:00",
+    "source_ids": [
+      "data-archetype/dflow_2b"
+    ],
+    "family": "dflow"
+  },
+  {
     "id": "huggingface:nace-ai/Hy4-flash-GGUF",
     "name": "Hy4-flash-GGUF",
     "provider": "nace-ai",
@@ -15579,270 +15815,6 @@
       "drofn/SenseNova-Loop-9B-8GB-GGUF"
     ],
     "family": "SenseNova-Loop-8GB"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-astra-pro",
-    "name": "OpenAI: GPT-6.2 Astra Pro",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T18:00:32+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Astra Pro is the same underlying model as [GPT-6.2 Astra](https://openrouter.ai/openai/gpt-6.2-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 8.0,
-      "completion_per_million": 40.0
-    },
-    "first_seen": "2026-11-17T23:21:09.458253+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-astra-pro"
-    ],
-    "family": "GPT-6.2 Astra Pro"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-astra-pro:batch",
-    "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T18:00:32+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Astra Pro is the same underlying model as [GPT-6.2 Astra](https://openrouter.ai/openai/gpt-6.2-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-astra-pro:batch",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 4.0,
-      "completion_per_million": 20.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459205+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-astra-pro:batch"
-    ],
-    "family": "GPT-6.2 Astra Pro (batch)"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-astra",
-    "name": "OpenAI: GPT-6.2 Astra",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T18:00:23+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific research, with stronger...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-astra",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 8.0,
-      "completion_per_million": 40.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459249+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-astra"
-    ],
-    "family": "GPT-6.2 Astra"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-astra:batch",
-    "name": "OpenAI: GPT-6.2 Astra (batch)",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T18:00:23+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific research, with stronger...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-astra:batch",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 4.0,
-      "completion_per_million": 20.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459279+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-astra:batch"
-    ],
-    "family": "GPT-6.2 Astra (batch)"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-sol-pro",
-    "name": "OpenAI: GPT-6.2 Sol Pro",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T18:00:09+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 2.0,
-      "completion_per_million": 10.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459309+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-sol-pro"
-    ],
-    "family": "GPT-6.2 Sol Pro"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-sol-pro:batch",
-    "name": "OpenAI: GPT-6.2 Sol Pro (batch)",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T18:00:09+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-sol-pro:batch",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 1.0,
-      "completion_per_million": 5.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459336+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-sol-pro:batch"
-    ],
-    "family": "GPT-6.2 Sol Pro (batch)"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-sol",
-    "name": "OpenAI: GPT-6.2 Sol",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T17:59:31+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-sol",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 2.0,
-      "completion_per_million": 10.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459364+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-sol"
-    ],
-    "family": "GPT-6.2 Sol"
-  },
-  {
-    "id": "openrouter:openai/gpt-6.2-sol:batch",
-    "name": "OpenAI: GPT-6.2 Sol (batch)",
-    "provider": "OpenAI",
-    "source": "openrouter",
-    "modality": [
-      "file",
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "file",
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T17:59:31+00:00",
-    "context_length": 1050000,
-    "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited...",
-    "url": "https://openrouter.ai/openai/gpt-6.2-sol:batch",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 1.0,
-      "completion_per_million": 5.0
-    },
-    "first_seen": "2026-11-17T23:21:09.459388+00:00",
-    "source_ids": [
-      "openai/gpt-6.2-sol:batch"
-    ],
-    "family": "GPT-6.2 Sol (batch)"
   },
   {
     "id": "huggingface:sensenova/SenseNova-Loop-9B",
@@ -16502,74 +16474,6 @@
       "Vxtzq/Crowd-v1.5"
     ],
     "family": "Crowd-v1.5"
-  },
-  {
-    "id": "huggingface:apple/FastFrames-S",
-    "name": "FastFrames-S",
-    "provider": "Apple",
-    "source": "huggingface",
-    "modality": [
-      "text",
-      "video"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "video"
-    ],
-    "release_date": "2026-11-16T17:21:25.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/apple/FastFrames-S",
-    "tags": [
-      "text-to-video",
-      "text-to-video",
-      "base_model:Wan-AI/Wan2.1-T2V-1.3B",
-      "base_model:finetune:Wan-AI/Wan2.1-T2V-1.3B",
-      "license:apple-amlr",
-      "region:us"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-17T23:21:09.691209+00:00",
-    "source_ids": [
-      "apple/FastFrames-S"
-    ],
-    "family": "FastFrames-S"
-  },
-  {
-    "id": "huggingface:apple/FastFrames-L",
-    "name": "FastFrames-L",
-    "provider": "Apple",
-    "source": "huggingface",
-    "modality": [
-      "text",
-      "video"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "video"
-    ],
-    "release_date": "2026-11-16T17:21:04.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/apple/FastFrames-L",
-    "tags": [
-      "text-to-video",
-      "safetensors",
-      "text-to-video",
-      "base_model:Wan-AI/Wan2.1-T2V-14B",
-      "base_model:finetune:Wan-AI/Wan2.1-T2V-14B",
-      "license:apple-amlr"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-17T23:21:09.691174+00:00",
-    "source_ids": [
-      "apple/FastFrames-L"
-    ],
-    "family": "FastFrames-L"
   },
   {
     "id": "huggingface:Remtir/AksonOCR-Lite",
@@ -18687,6 +18591,40 @@
     "family": "tif1-LFM3"
   },
   {
+    "id": "huggingface:typhoon-ai/typhoon-asr-edge",
+    "name": "typhoon-asr-edge",
+    "provider": "typhoon-ai",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-10T02:20:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/typhoon-ai/typhoon-asr-edge",
+    "tags": [
+      "automatic-speech-recognition",
+      "nemo",
+      "thai",
+      "fastconformer",
+      "tdt",
+      "ctc"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.623721+00:00",
+    "source_ids": [
+      "typhoon-ai/typhoon-asr-edge"
+    ],
+    "family": "typhoon-asr-edge"
+  },
+  {
     "id": "huggingface:pmczip/MiniMaxH3_RefMod",
     "name": "MiniMaxH3_RefMod",
     "provider": "pmczip",
@@ -20611,40 +20549,6 @@
     "family": "TRIP.round-1.thinker.Qwen3.40M.statML-arxiv"
   },
   {
-    "id": "huggingface:marketingdelplata94/caconi-loras",
-    "name": "caconi-loras",
-    "provider": "marketingdelplata94",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "image"
-    ],
-    "release_date": "2026-10-26T02:29:04.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/marketingdelplata94/caconi-loras",
-    "tags": [
-      "text-to-image",
-      "diffusers",
-      "text-to-image",
-      "lora",
-      "template:diffusion-lora",
-      "base_model:rzgar/Wan2.2_I2V_LightX2V_2Step"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-17T23:21:09.606240+00:00",
-    "source_ids": [
-      "marketingdelplata94/caconi-loras"
-    ],
-    "family": "caconi-loras"
-  },
-  {
     "id": "huggingface:pmczip/MOSS_Image_LoRAs",
     "name": "MOSS_Image_LoRAs",
     "provider": "pmczip",
@@ -20747,39 +20651,6 @@
       "lavendercomputing/Holo4-35B-A3B-Heretic-GSQ-RCO-GGUF"
     ],
     "family": "Holo4-Heretic-GSQ-RCO"
-  },
-  {
-    "id": "huggingface:flaviodelgrosso/DeepSeek-V4.1-Flash-1017-GGUF",
-    "name": "DeepSeek-V4.1-Flash-1017-GGUF",
-    "provider": "flaviodelgrosso",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-24T19:48:10.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/flaviodelgrosso/DeepSeek-V4.1-Flash-1017-GGUF",
-    "tags": [
-      "text-generation",
-      "gguf",
-      "deepseek41",
-      "text-generation",
-      "speculative-decoding",
-      "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1017"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-17T23:21:09.554749+00:00",
-    "source_ids": [
-      "flaviodelgrosso/DeepSeek-V4.1-Flash-1017-GGUF"
-    ],
-    "family": "DeepSeek-V4.1-Flash-1017"
   },
   {
     "id": "huggingface:Lnypuuuu/txt2image",
@@ -24044,41 +23915,6 @@
       "OpenMOSS-Team/MOSS-TTS-v1.5"
     ],
     "family": "MOSS-TTS-v1.5"
-  },
-  {
-    "id": "huggingface:88plug/Gemma4-E2B-it-W4A16",
-    "name": "Gemma4-E2B-it-W4A16",
-    "provider": "88plug",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-05-24T05:32:09.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/88plug/Gemma4-E2B-it-W4A16",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "gemma4",
-      "image-text-to-text",
-      "gemma"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-17T23:21:09.885844+00:00",
-    "source_ids": [
-      "88plug/Gemma4-E2B-it-W4A16"
-    ],
-    "family": "Gemma4-E-it-W4A16"
   },
   {
     "id": "huggingface:trl-internal-testing/tiny-Qwen3_5ForConditionalGeneration-Think",

@@ -219651,5 +219651,275 @@
       "WaveCut/Ternary-Bonsai-2.5-27B-PQ2_0-NInfer-all"
     ],
     "family": "Ternary-Bonsai-2.5-PQ2_0-NInfer-all"
+  },
+  {
+    "id": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "provider": "DeepSeek",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T12:23:00+00:00",
+    "context_length": 1048576,
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.6,
+      "completion_per_million": 1.45
+    },
+    "first_seen": "2026-12-18T04:11:20.868835+00:00",
+    "source_ids": [
+      "deepseek/deepseek-v4.1-flash-1214:tee"
+    ],
+    "family": "DeepSeek V4.1 Flash 1214 (TEE)"
+  },
+  {
+    "id": "huggingface:fazinahamed/Qwen4-35B-A3B-MSC-Unified",
+    "name": "Qwen4-35B-A3B-MSC-Unified",
+    "provider": "fazinahamed",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T12:26:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/fazinahamed/Qwen4-35B-A3B-MSC-Unified",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "gguf",
+      "mosaic",
+      "msc",
+      "qwen4"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.035135+00:00",
+    "source_ids": [
+      "fazinahamed/Qwen4-35B-A3B-MSC-Unified"
+    ],
+    "family": "Qwen4-MSC-Unified"
+  },
+  {
+    "id": "huggingface:data-archetype/dflow_2b",
+    "name": "dflow_2b",
+    "provider": "data-archetype",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-11-18T12:09:36.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/data-archetype/dflow_2b",
+    "tags": [
+      "text-to-image",
+      "dflow",
+      "safetensors",
+      "text-to-image",
+      "flow-matching",
+      "pytorch"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.157127+00:00",
+    "source_ids": [
+      "data-archetype/dflow_2b"
+    ],
+    "family": "dflow"
+  },
+  {
+    "id": "huggingface:kkcc-x/Alice-Live",
+    "name": "Alice-Live",
+    "provider": "kkcc-x",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-13T08:45:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kkcc-x/Alice-Live",
+    "tags": [
+      "text-to-speech",
+      "safetensors",
+      "text-to-speech",
+      "emotional-speech-generation",
+      "voice-cloning",
+      "fish-audio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.522244+00:00",
+    "source_ids": [
+      "kkcc-x/Alice-Live"
+    ],
+    "family": "Alice-Live"
+  },
+  {
+    "id": "huggingface:typhoon-ai/typhoon-asr-edge",
+    "name": "typhoon-asr-edge",
+    "provider": "typhoon-ai",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-10T02:20:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/typhoon-ai/typhoon-asr-edge",
+    "tags": [
+      "automatic-speech-recognition",
+      "nemo",
+      "thai",
+      "fastconformer",
+      "tdt",
+      "ctc"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.623721+00:00",
+    "source_ids": [
+      "typhoon-ai/typhoon-asr-edge"
+    ],
+    "family": "typhoon-asr-edge"
+  },
+  {
+    "id": "huggingface:strangelab/Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed",
+    "name": "Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed",
+    "provider": "strangelab",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T20:37:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/strangelab/Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed",
+    "tags": [
+      "automatic-speech-recognition",
+      "ggml",
+      "gguf",
+      "crispasr",
+      "japanese",
+      "haas"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.623842+00:00",
+    "source_ids": [
+      "strangelab/Haas-ja-v1.0-CrispASR-GGUF-Q3-mixed"
+    ],
+    "family": "Haas-ja-v1.0-CrispASR--Q3-mixed"
+  },
+  {
+    "id": "huggingface:smolnikov/Ameli-4B-GGUF",
+    "name": "Ameli-4B-GGUF",
+    "provider": "smolnikov",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T11:56:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smolnikov/Ameli-4B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "agent",
+      "tool-use",
+      "russian",
+      "multimodal"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.731216+00:00",
+    "source_ids": [
+      "smolnikov/Ameli-4B-GGUF"
+    ],
+    "family": "Ameli"
+  },
+  {
+    "id": "huggingface:sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+    "name": "Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+    "provider": "sunkencity",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T02:55:10.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen4",
+      "moe",
+      "abliterated",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-18T04:11:21.731327+00:00",
+    "source_ids": [
+      "sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF"
+    ],
+    "family": "Qwen4-OBLITERATED-MTP"
   }
 ]
