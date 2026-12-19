@@ -221488,5 +221488,169 @@
       "infosave/DeepSeek-V4.1-Flash-1214-cmf"
     ],
     "family": "DeepSeek-V4.1-Flash-1214-cmf"
+  },
+  {
+    "id": "openrouter:amazon/ergo-1.0:batch",
+    "name": "Amazon Ergo (batch)",
+    "provider": "Amazon",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T17:50:13+00:00",
+    "context_length": 1048576,
+    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+    "url": "https://openrouter.ai/amazon/ergo-1.0:batch",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.5,
+      "completion_per_million": 1.5
+    },
+    "first_seen": "2026-12-19T04:05:56.928557+00:00",
+    "source_ids": [
+      "amazon/ergo-1.0:batch"
+    ],
+    "family": "Amazon Ergo (batch)"
+  },
+  {
+    "id": "openrouter:moonshotai/kimi-k3:tee",
+    "name": "MoonshotAI: Kimi K3 (TEE)",
+    "provider": "Moonshot AI",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-07-16T15:30:58+00:00",
+    "context_length": 1048576,
+    "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 1.85,
+      "completion_per_million": 9.5
+    },
+    "first_seen": "2026-12-19T04:05:56.932757+00:00",
+    "source_ids": [
+      "moonshotai/kimi-k3:tee"
+    ],
+    "family": "Kimi K3 (TEE)"
+  },
+  {
+    "id": "openrouter:~moonshotai/kimi-latest:tee",
+    "name": "MoonshotAI: Kimi Latest (TEE)",
+    "provider": "~moonshotai",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-27T19:33:48+00:00",
+    "context_length": 1048576,
+    "description": "This model always redirects to the latest model in the Kimi family.",
+    "url": "https://openrouter.ai/~moonshotai/kimi-latest:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 1.85,
+      "completion_per_million": 9.5
+    },
+    "first_seen": "2026-12-19T04:05:56.933610+00:00",
+    "source_ids": [
+      "~moonshotai/kimi-latest:tee"
+    ],
+    "family": "Kimi Latest (TEE)"
+  },
+  {
+    "id": "huggingface:ieasybooks-org/waraqa",
+    "name": "waraqa",
+    "provider": "ieasybooks-org",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-12T08:55:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ieasybooks-org/waraqa",
+    "tags": [
+      "image-to-text",
+      "onnx",
+      "ocr",
+      "arabic",
+      "turath",
+      "classical-arabic"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-19T04:05:57.366436+00:00",
+    "source_ids": [
+      "ieasybooks-org/waraqa"
+    ],
+    "family": "waraqa"
+  },
+  {
+    "id": "huggingface:Walkowicz/kairos-sotos-3.5-moe-26b",
+    "name": "kairos-sotos-3.5-moe-26b",
+    "provider": "Walkowicz",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T01:22:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Walkowicz/kairos-sotos-3.5-moe-26b",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "ollama",
+      "llama-cpp",
+      "moe",
+      "inkling2"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-19T04:05:57.983249+00:00",
+    "source_ids": [
+      "Walkowicz/kairos-sotos-3.5-moe-26b"
+    ],
+    "family": "kairos-sotos-3.5-moe"
   }
 ]
