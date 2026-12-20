@@ -974,6 +974,39 @@
     "family": "Qwen4-Uncensored"
   },
   {
+    "id": "huggingface:SLT-AI/SLT-0.8B-0.2B-MOE-GGUF",
+    "name": "SLT-0.8B-0.2B-MOE-GGUF",
+    "provider": "SLT-AI",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-16T21:36:22.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/SLT-AI/SLT-0.8B-0.2B-MOE-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "moe",
+      "phi-3.5",
+      "full-fine-tuning",
+      "russian"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-20T09:56:28.121839+00:00",
+    "source_ids": [
+      "SLT-AI/SLT-0.8B-0.2B-MOE-GGUF"
+    ],
+    "family": "SLT-MOE"
+  },
+  {
     "id": "huggingface:yousefrol/SAWWAH-4B",
     "name": "SAWWAH-4B",
     "provider": "yousefrol",
@@ -3333,6 +3366,40 @@
       "zenlm/zen7-mini-35b-a3b-GGUF"
     ],
     "family": "zen7-mini"
+  },
+  {
+    "id": "huggingface:Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix",
+    "name": "MiniMax-H3-Image-Tenstorrent-Tensix",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-12T22:39:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix",
+    "tags": [
+      "text-to-image",
+      "minimax-h3",
+      "safetensors",
+      "tenstorrent",
+      "tensix",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-20T09:56:28.257001+00:00",
+    "source_ids": [
+      "Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix"
+    ],
+    "family": "MiniMax-H3-Image-Tenstorrent-Tensix"
   },
   {
     "id": "huggingface:mradermacher/Stylus-4B-GGUF",
@@ -6232,6 +6299,41 @@
       "florian862-art/DeepSeek-V4.1-Flash-1017-STQ-Basalt"
     ],
     "family": "DeepSeek-V4.1-Flash-1017-STQ-Basalt"
+  },
+  {
+    "id": "huggingface:sirfyyn/Tess-Qwen4-35B-A3B-FLE-GGUF",
+    "name": "Tess-Qwen4-35B-A3B-FLE-GGUF",
+    "provider": "sirfyyn",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-07T12:06:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/sirfyyn/Tess-Qwen4-35B-A3B-FLE-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "imatrix",
+      "qwen4",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-20T09:56:29.048662+00:00",
+    "source_ids": [
+      "sirfyyn/Tess-Qwen4-35B-A3B-FLE-GGUF"
+    ],
+    "family": "Tess-Qwen4-FLE"
   },
   {
     "id": "huggingface:SC117/Qwen4-35B-A3B-abliterated-Basalt",
@@ -14581,6 +14683,40 @@
     "family": "Qwen3.5-DOT-Cuckoo"
   },
   {
+    "id": "huggingface:Thorsten-Voice/Piper-Thorsten-CC0",
+    "name": "Piper-Thorsten-CC0",
+    "provider": "Thorsten-Voice",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-11-24T21:43:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thorsten-Voice/Piper-Thorsten-CC0",
+    "tags": [
+      "text-to-speech",
+      "piper",
+      "tensorboard",
+      "onnx",
+      "text-to-speech",
+      "tts"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-20T09:56:28.776114+00:00",
+    "source_ids": [
+      "Thorsten-Voice/Piper-Thorsten-CC0"
+    ],
+    "family": "Piper-Thorsten-CC0"
+  },
+  {
     "id": "huggingface:aj9o9/Ling-3.2-air-GGUF",
     "name": "Ling-3.2-air-GGUF",
     "provider": "aj9o9",
@@ -17390,37 +17526,6 @@
     "family": "Qwen3.8-NariQ"
   },
   {
-    "id": "openrouter:mistralai/pixtral-large-2502",
-    "name": "Mistral: Pixtral Large 2502",
-    "provider": "Mistral",
-    "source": "openrouter",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text",
-      "image"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-20T00:51:05+00:00",
-    "context_length": 128000,
-    "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411). It accepts text and image input, including documents, charts, and natural images,...",
-    "url": "https://openrouter.ai/mistralai/pixtral-large-2502",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 2.0,
-      "completion_per_million": 6.0
-    },
-    "first_seen": "2026-11-20T05:57:43.009901+00:00",
-    "source_ids": [
-      "mistralai/pixtral-large-2502"
-    ],
-    "family": "Pixtral Large"
-  },
-  {
     "id": "huggingface:cstr/musci-asr-qwen-1019-GGUF",
     "name": "musci-asr-qwen-1019-GGUF",
     "provider": "cstr",
@@ -18683,391 +18788,6 @@
       "imagami/Shikigami-594B-A17B-GGUF"
     ],
     "family": "Shikigami"
-  },
-  {
-    "id": "huggingface:sensenova/SenseNova-Loop-9B",
-    "name": "SenseNova-Loop-9B",
-    "provider": "sensenova",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T10:16:41.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "sensenova_loop",
-      "text-generation",
-      "multimodal"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600214+00:00",
-    "source_ids": [
-      "sensenova/SenseNova-Loop-9B"
-    ],
-    "family": "SenseNova-Loop"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-4B-NVFP4",
-    "name": "WeMM-Video-4B-NVFP4",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:58:01.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-4B-NVFP4",
-    "tags": [
-      "image-text-to-text",
-      "safetensors",
-      "qwen3_5",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600662+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-4B-NVFP4"
-    ],
-    "family": "WeMM-Video-NVFP4"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-4B-GGUF",
-    "name": "WeMM-Video-4B-GGUF",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:57:49.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-4B-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "qwen3_5",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600745+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-4B-GGUF"
-    ],
-    "family": "WeMM-Video"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-4B",
-    "name": "WeMM-Video-4B",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:57:07.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-4B",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "qwen3_5",
-      "feature-extraction",
-      "wemm"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600710+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-4B"
-    ],
-    "family": "WeMM-Video"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-9B-NVFP4",
-    "name": "WeMM-Video-9B-NVFP4",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:56:52.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-9B-NVFP4",
-    "tags": [
-      "image-text-to-text",
-      "safetensors",
-      "qwen3_5",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600541+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-9B-NVFP4"
-    ],
-    "family": "WeMM-Video-NVFP4"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-9B-GGUF",
-    "name": "WeMM-Video-9B-GGUF",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:56:40.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-9B-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "qwen3_5",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600492+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-9B-GGUF"
-    ],
-    "family": "WeMM-Video"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-9B-AWQ",
-    "name": "WeMM-Video-9B-AWQ",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:56:26.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-9B-AWQ",
-    "tags": [
-      "image-text-to-text",
-      "safetensors",
-      "qwen3_5",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600620+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-9B-AWQ"
-    ],
-    "family": "WeMM-Video"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-9B-FP8",
-    "name": "WeMM-Video-9B-FP8",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:56:10.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-9B-FP8",
-    "tags": [
-      "image-text-to-text",
-      "safetensors",
-      "qwen3_5",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600443+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-9B-FP8"
-    ],
-    "family": "WeMM-Video-FP8"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-9B",
-    "name": "WeMM-Video-9B",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:55:54.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-9B",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "qwen3_5",
-      "feature-extraction",
-      "wemm"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600374+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-9B"
-    ],
-    "family": "WeMM-Video"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-35BA3B-AWQ",
-    "name": "WeMM-Video-35BA3B-AWQ",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:55:11.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B-AWQ",
-    "tags": [
-      "image-text-to-text",
-      "safetensors",
-      "wemm_qwen3_5_moe",
-      "wemm",
-      "multimodal",
-      "video"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600320+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-35BA3B-AWQ"
-    ],
-    "family": "WeMM-Video"
-  },
-  {
-    "id": "huggingface:tencent/WeMM-Video-35BA3B",
-    "name": "WeMM-Video-35BA3B",
-    "provider": "Tencent",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-17T08:53:50.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "wemm_qwen3_5_moe",
-      "feature-extraction",
-      "wemm"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.600787+00:00",
-    "source_ids": [
-      "tencent/WeMM-Video-35BA3B"
-    ],
-    "family": "WeMM-Video"
   },
   {
     "id": "huggingface:tencent/WePocketModel1.0-4B-GGUF",
@@ -23719,39 +23439,6 @@
     "family": "flux-3-image-klein-ROCmFPX"
   },
   {
-    "id": "huggingface:CMSManhattan/JiRackDeltaNet_70b",
-    "name": "JiRackDeltaNet_70b",
-    "provider": "CMSManhattan",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-18T17:34:21.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/CMSManhattan/JiRackDeltaNet_70b",
-    "tags": [
-      "text-generation",
-      "pytorch",
-      "safetensors",
-      "gguf",
-      "qwen3_5_text",
-      "text-generation"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.132246+00:00",
-    "source_ids": [
-      "CMSManhattan/JiRackDeltaNet_70b"
-    ],
-    "family": "JiRackDeltaNet"
-  },
-  {
     "id": "huggingface:sulabhkatiyar/indic-tiny-tts-hindi",
     "name": "indic-tiny-tts-hindi",
     "provider": "sulabhkatiyar",
@@ -25664,40 +25351,6 @@
       "MoziAier/MoziAier-35B-A3B-MOE"
     ],
     "family": "MoziAier-MOE"
-  },
-  {
-    "id": "huggingface:spybyscript/scyllasband",
-    "name": "scyllasband",
-    "provider": "spybyscript",
-    "source": "huggingface",
-    "modality": [
-      "audio",
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "audio"
-    ],
-    "release_date": "2026-08-05T17:50:26.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/spybyscript/scyllasband",
-    "tags": [
-      "text-to-speech",
-      "litert",
-      "tflite",
-      "onnx",
-      "text-to-speech",
-      "tts"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-20T05:57:43.455869+00:00",
-    "source_ids": [
-      "spybyscript/scyllasband"
-    ],
-    "family": "scyllasband"
   },
   {
     "id": "huggingface:ccharnkij/gemma-4-31B-it-Uncensored-GGUF",
