@@ -124,6 +124,41 @@
     "family": "INTELLECT-4"
   },
   {
+    "id": "huggingface:seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+    "name": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+    "provider": "seudonym",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T23:36:29.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "muse_glimmer",
+      "mlx-vlm",
+      "omlx"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:24.039675+00:00",
+    "source_ids": [
+      "seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit"
+    ],
+    "family": "Muse-Glimmer-1.5-QAD-INT4-MLX-4bit"
+  },
+  {
     "id": "huggingface:AtomicChat/Muse-Glimmer-1.5-30B-GGUF",
     "name": "Muse-Glimmer-1.5-30B-GGUF",
     "provider": "AtomicChat",
@@ -745,6 +780,40 @@
       "localdadmin/NemoChonk-Nano-95B-A7B-MIXED-GGUF"
     ],
     "family": "NemoChonk-Nano-MIXED"
+  },
+  {
+    "id": "huggingface:strangelab/Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4",
+    "name": "Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4",
+    "provider": "strangelab",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T02:20:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/strangelab/Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "llama.cpp",
+      "llama-server",
+      "cohere-transcribe",
+      "transcription"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:23.861813+00:00",
+    "source_ids": [
+      "strangelab/Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4"
+    ],
+    "family": "Cohere-Transcribe-2.0-Nano-llama.cpp--Q4"
   },
   {
     "id": "huggingface:Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GGUF",
@@ -2150,6 +2219,39 @@
     "family": "DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo"
   },
   {
+    "id": "huggingface:Beer-Gut-Boomer/Gemma-4-E4B-it-Pascal-sm61-GGUF",
+    "name": "Gemma-4-E4B-it-Pascal-sm61-GGUF",
+    "provider": "Beer-Gut-Boomer",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T22:17:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Beer-Gut-Boomer/Gemma-4-E4B-it-Pascal-sm61-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "pascal",
+      "sm61",
+      "dp4a",
+      "imatrix"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:22.801227+00:00",
+    "source_ids": [
+      "Beer-Gut-Boomer/Gemma-4-E4B-it-Pascal-sm61-GGUF"
+    ],
+    "family": "Gemma-4-E-it-Pascal-sm61"
+  },
+  {
     "id": "huggingface:infosave/DeepSeek-V4.1-Flash-1214-cmf",
     "name": "DeepSeek-V4.1-Flash-1214-cmf",
     "provider": "infosave",
@@ -2390,6 +2492,72 @@
     "family": "ACE-Music-V1-Flash"
   },
   {
+    "id": "huggingface:Beer-Gut-Boomer/Ornith-1.5-9B-Pascal-sm61-GGUF",
+    "name": "Ornith-1.5-9B-Pascal-sm61-GGUF",
+    "provider": "Beer-Gut-Boomer",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T13:26:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Beer-Gut-Boomer/Ornith-1.5-9B-Pascal-sm61-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "pascal",
+      "sm61",
+      "dp4a",
+      "imatrix"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:22.801307+00:00",
+    "source_ids": [
+      "Beer-Gut-Boomer/Ornith-1.5-9B-Pascal-sm61-GGUF"
+    ],
+    "family": "Ornith-1.5-Pascal-sm61"
+  },
+  {
+    "id": "huggingface:Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF",
+    "name": "Qwen3.5-9B-Pascal-sm61-GGUF",
+    "provider": "Beer-Gut-Boomer",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T12:27:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "pascal",
+      "sm61",
+      "dp4a",
+      "imatrix"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:22.801328+00:00",
+    "source_ids": [
+      "Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF"
+    ],
+    "family": "Qwen3.5-Pascal-sm61"
+  },
+  {
     "id": "openrouter:deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "provider": "DeepSeek",
@@ -2552,6 +2720,39 @@
     "family": "Qwen3.5-MedVL"
   },
   {
+    "id": "huggingface:Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF",
+    "name": "Qwen3.5-4B-Pascal-sm61-GGUF",
+    "provider": "Beer-Gut-Boomer",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T11:24:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "pascal",
+      "sm61",
+      "dp4a",
+      "imatrix"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:22.801251+00:00",
+    "source_ids": [
+      "Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF"
+    ],
+    "family": "Qwen3.5-Pascal-sm61"
+  },
+  {
     "id": "huggingface:mradermacher/QVan-30B-i1-GGUF",
     "name": "QVan-30B-i1-GGUF",
     "provider": "mradermacher",
@@ -2584,6 +2785,39 @@
       "mradermacher/QVan-30B-i1-GGUF"
     ],
     "family": "QVan-i1"
+  },
+  {
+    "id": "huggingface:Beer-Gut-Boomer/DR-Tulu2-4B-Pascal-sm61-GGUF",
+    "name": "DR-Tulu2-4B-Pascal-sm61-GGUF",
+    "provider": "Beer-Gut-Boomer",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T08:41:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Beer-Gut-Boomer/DR-Tulu2-4B-Pascal-sm61-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "pascal",
+      "sm61",
+      "dp4a",
+      "imatrix"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:22.801273+00:00",
+    "source_ids": [
+      "Beer-Gut-Boomer/DR-Tulu2-4B-Pascal-sm61-GGUF"
+    ],
+    "family": "DR-Tulu2-Pascal-sm61"
   },
   {
     "id": "huggingface:Maincode/Matilda-Quokka-1-40B-GGUF",
@@ -3842,6 +4076,41 @@
       "IHaBiS/MiniMax-H3-FITQ"
     ],
     "family": "MiniMax-H3-FITQ"
+  },
+  {
+    "id": "huggingface:MyEcoria/olala-VL-GGUF",
+    "name": "olala-VL-GGUF",
+    "provider": "MyEcoria",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-12T13:00:22.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/MyEcoria/olala-VL-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "imatrix",
+      "dynamic-quantization",
+      "vision-language"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:24.039622+00:00",
+    "source_ids": [
+      "MyEcoria/olala-VL-GGUF"
+    ],
+    "family": "olala-VL"
   },
   {
     "id": "huggingface:Xylolabs/ETA0-27B-GGUF",
@@ -5820,6 +6089,41 @@
       "master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF"
     ],
     "family": "Jumping-Omni-Gemma-4-Uncensored"
+  },
+  {
+    "id": "huggingface:disillusioned/Qwen4-35B-A3B-abliterated-Basalt",
+    "name": "Qwen4-35B-A3B-abliterated-Basalt",
+    "provider": "disillusioned",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T04:31:12.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/disillusioned/Qwen4-35B-A3B-abliterated-Basalt",
+    "tags": [
+      "image-text-to-text",
+      "basalt",
+      "qwen4",
+      "moe",
+      "abliterated",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:24.039708+00:00",
+    "source_ids": [
+      "disillusioned/Qwen4-35B-A3B-abliterated-Basalt"
+    ],
+    "family": "Qwen4-abliterated-Basalt"
   },
   {
     "id": "huggingface:master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF",
@@ -8904,6 +9208,41 @@
       "CohereLabs/cohere-transcribe-2.0"
     ],
     "family": "cohere-transcribe-2.0"
+  },
+  {
+    "id": "huggingface:prithivMLmods/microsoft-Sico-GUI-9B-GGUF",
+    "name": "microsoft-Sico-GUI-9B-GGUF",
+    "provider": "prithivMLmods",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T16:00:43.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/prithivMLmods/microsoft-Sico-GUI-9B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "gguf",
+      "mtp",
+      "text-generation-inference",
+      "llama-cpp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-21T04:16:24.039791+00:00",
+    "source_ids": [
+      "prithivMLmods/microsoft-Sico-GUI-9B-GGUF"
+    ],
+    "family": "microsoft-Sico-GUI"
   },
   {
     "id": "huggingface:hletrd/Qwen-Image-2.1-Uncensored-GGUF",
@@ -17250,37 +17589,6 @@
     "family": "Inkling-2-Mini-APEX-I-MiniPlus-V2.1"
   },
   {
-    "id": "openrouter:radixark/daisyrose-27b",
-    "name": "RadixArk: DaisyRose 27B",
-    "provider": "radixark",
-    "source": "openrouter",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text",
-      "image"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T00:49:48+00:00",
-    "context_length": 262144,
-    "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is...",
-    "url": "https://openrouter.ai/radixark/daisyrose-27b",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 0.15,
-      "completion_per_million": 1.875
-    },
-    "first_seen": "2026-11-21T01:06:21.976630+00:00",
-    "source_ids": [
-      "radixark/daisyrose-27b"
-    ],
-    "family": "DaisyRose"
-  },
-  {
     "id": "huggingface:mr-andrey-isachenko/Tenet-14B-Qwen3-Unslop-v2",
     "name": "Tenet-14B-Qwen3-Unslop-v2",
     "provider": "mr-andrey-isachenko",
@@ -18036,40 +18344,6 @@
       "cstr/musci-asr-qwen-1019-GGUF"
     ],
     "family": "musci-asr-qwen-1019"
-  },
-  {
-    "id": "huggingface:Nebsh/Seedreamstyle-H3-6K",
-    "name": "Seedreamstyle-H3-6K",
-    "provider": "Nebsh",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "image"
-    ],
-    "release_date": "2026-11-19T18:53:04.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/Nebsh/Seedreamstyle-H3-6K",
-    "tags": [
-      "text-to-image",
-      "minimax-h3",
-      "lora",
-      "comfyui",
-      "photography",
-      "cinematic"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-21T01:06:22.118951+00:00",
-    "source_ids": [
-      "Nebsh/Seedreamstyle-H3-6K"
-    ],
-    "family": "Seedreamstyle-H3-6K"
   },
   {
     "id": "huggingface:netprojects/Qwen3.8-27B-hermes-adapted-GGUF",
@@ -21420,6 +21694,37 @@
     "family": "MiniMaxH3_RefMod"
   },
   {
+    "id": "openrouter:thinkingmachines/inkling-2-small:tee",
+    "name": "Thinking Machines: Inkling 2 Small (TEE)",
+    "provider": "thinkingmachines",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-09T22:04:07+00:00",
+    "context_length": 524288,
+    "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+    "url": "https://openrouter.ai/thinkingmachines/inkling-2-small:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.3,
+      "completion_per_million": 1.0
+    },
+    "first_seen": "2026-12-21T04:16:22.576492+00:00",
+    "source_ids": [
+      "thinkingmachines/inkling-2-small:tee"
+    ],
+    "family": "Inkling 2 Small (TEE)"
+  },
+  {
     "id": "huggingface:shambhuraje/gemma-3-1b-it-human-like-GGUF",
     "name": "gemma-3-1b-it-human-like-GGUF",
     "provider": "shambhuraje",
@@ -21689,41 +21994,6 @@
     "family": "Ornith-1.5-IQ4_XS-24G64G"
   },
   {
-    "id": "huggingface:InterpreticAI/Qwen3.8-27B-Uncensored-v3-IQ3_XXS-GGUF",
-    "name": "Qwen3.8-27B-Uncensored-v3-IQ3_XXS-GGUF",
-    "provider": "InterpreticAI",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-08T05:32:55.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/InterpreticAI/Qwen3.8-27B-Uncensored-v3-IQ3_XXS-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "gguf",
-      "qwen3.8",
-      "uncensored",
-      "political-censorship"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-21T01:06:22.524392+00:00",
-    "source_ids": [
-      "InterpreticAI/Qwen3.8-27B-Uncensored-v3-IQ3_XXS-GGUF"
-    ],
-    "family": "Qwen3.8-Uncensored-v3-IQ3_XXS"
-  },
-  {
     "id": "huggingface:42ailab/Qwen3.5-9B-GGUF",
     "name": "Qwen3.5-9B-GGUF",
     "provider": "42ailab",
@@ -21959,39 +22229,6 @@
       "SynhalaAI/AehAI-Gemma4-E2B-Vision"
     ],
     "family": "AehAI-Gemma4-E-Vision"
-  },
-  {
-    "id": "huggingface:liftkkkk/ask-the-author-0.8b-gguf",
-    "name": "ask-the-author-0.8b-gguf",
-    "provider": "liftkkkk",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-06T06:42:00.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/liftkkkk/ask-the-author-0.8b-gguf",
-    "tags": [
-      "text-generation",
-      "gguf",
-      "llama.cpp",
-      "quantization",
-      "text-generation",
-      "zh"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-21T01:06:22.061386+00:00",
-    "source_ids": [
-      "liftkkkk/ask-the-author-0.8b-gguf"
-    ],
-    "family": "ask-the-author"
   },
   {
     "id": "huggingface:orcarouter/Ripple-65B-abliterated-GGUF",
