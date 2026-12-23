@@ -228828,5 +228828,811 @@
       "netprojects/Inkling-2-Mini-pi-adapted-GGUF"
     ],
     "family": "Inkling-2-Mini-pi-adapted"
+  },
+  {
+    "id": "openrouter:scaledown/toolcall-fast",
+    "name": "ScaleDown: Toolcall Fast",
+    "provider": "scaledown",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T17:48:18+00:00",
+    "context_length": 100000,
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "url": "https://openrouter.ai/scaledown/toolcall-fast",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.04,
+      "completion_per_million": 0.0
+    },
+    "first_seen": "2026-12-23T18:43:25.149845+00:00",
+    "source_ids": [
+      "scaledown/toolcall-fast"
+    ],
+    "family": "Toolcall Fast"
+  },
+  {
+    "id": "huggingface:litert-community/Gemma3-1B-IT-Tensor-NPU",
+    "name": "Gemma3-1B-IT-Tensor-NPU",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-09-19T14:34:29.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/Gemma3-1B-IT-Tensor-NPU",
+    "tags": [
+      "text-generation",
+      "litert-lm",
+      "litertlm",
+      "gemma3",
+      "chat",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285086+00:00",
+    "source_ids": [
+      "litert-community/Gemma3-1B-IT-Tensor-NPU"
+    ],
+    "family": "Gemma3-IT-Tensor-NPU"
+  },
+  {
+    "id": "huggingface:CrowdGPT/Crowd-v1.7",
+    "name": "Crowd-v1.7",
+    "provider": "CrowdGPT",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-16T21:50:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "crowd_v1_7",
+      "text-generation",
+      "crowdgpt",
+      "crowd-v1.7"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285152+00:00",
+    "source_ids": [
+      "CrowdGPT/Crowd-v1.7"
+    ],
+    "family": "Crowd-v1.7"
+  },
+  {
+    "id": "huggingface:Thox-ai/ThoxOS-Kernel-27B",
+    "name": "ThoxOS-Kernel-27B",
+    "provider": "Thox-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-30T10:06:44.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thox-ai/ThoxOS-Kernel-27B",
+    "tags": [
+      "text-generation",
+      "safetensors",
+      "gguf",
+      "qwen3_5",
+      "llama.cpp",
+      "ollama"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285193+00:00",
+    "source_ids": [
+      "Thox-ai/ThoxOS-Kernel-27B"
+    ],
+    "family": "ThoxOS-Kernel"
+  },
+  {
+    "id": "huggingface:StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+    "name": "edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+    "provider": "StudioYebisu-ship-it",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T09:03:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "ternary",
+      "q2_0",
+      "mxfp4",
+      "q4_0"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285226+00:00",
+    "source_ids": [
+      "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf"
+    ],
+    "family": "edama-petit-0.1-roleplay-ja"
+  },
+  {
+    "id": "huggingface:Thox-ai/ThoxOS-Kernel-4B",
+    "name": "ThoxOS-Kernel-4B",
+    "provider": "Thox-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-30T10:06:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thox-ai/ThoxOS-Kernel-4B",
+    "tags": [
+      "text-generation",
+      "safetensors",
+      "gguf",
+      "qwen3_5_text",
+      "llama.cpp",
+      "ollama"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285266+00:00",
+    "source_ids": [
+      "Thox-ai/ThoxOS-Kernel-4B"
+    ],
+    "family": "ThoxOS-Kernel"
+  },
+  {
+    "id": "huggingface:Thox-ai/ThoxOS-Kernel-0.8B",
+    "name": "ThoxOS-Kernel-0.8B",
+    "provider": "Thox-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-30T10:06:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thox-ai/ThoxOS-Kernel-0.8B",
+    "tags": [
+      "text-generation",
+      "safetensors",
+      "gguf",
+      "qwen3_5_text",
+      "llama.cpp",
+      "ollama"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285298+00:00",
+    "source_ids": [
+      "Thox-ai/ThoxOS-Kernel-0.8B"
+    ],
+    "family": "ThoxOS-Kernel"
+  },
+  {
+    "id": "huggingface:Thox-ai/ThoxQwen2.5-0.5B",
+    "name": "ThoxQwen2.5-0.5B",
+    "provider": "Thox-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T01:16:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thox-ai/ThoxQwen2.5-0.5B",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen2",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285329+00:00",
+    "source_ids": [
+      "Thox-ai/ThoxQwen2.5-0.5B"
+    ],
+    "family": "ThoxQwen2.5"
+  },
+  {
+    "id": "huggingface:Thox-ai/ThoxPhi-3.8B",
+    "name": "ThoxPhi-3.8B",
+    "provider": "Thox-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T01:16:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thox-ai/ThoxPhi-3.8B",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "phi3",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285357+00:00",
+    "source_ids": [
+      "Thox-ai/ThoxPhi-3.8B"
+    ],
+    "family": "ThoxPhi"
+  },
+  {
+    "id": "huggingface:Thox-ai/ThoxEdge-0.8B",
+    "name": "ThoxEdge-0.8B",
+    "provider": "Thox-ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-11T11:17:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Thox-ai/ThoxEdge-0.8B",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3_5_text",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285388+00:00",
+    "source_ids": [
+      "Thox-ai/ThoxEdge-0.8B"
+    ],
+    "family": "ThoxEdge"
+  },
+  {
+    "id": "huggingface:tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B-GGUF",
+    "name": "Pinn-Bilge-Kagan-Mogilyan-9B-GGUF",
+    "provider": "tolgaeskii",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-16T05:19:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B-GGUF",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "gguf",
+      "turkish",
+      "chat",
+      "tool-calling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285443+00:00",
+    "source_ids": [
+      "tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B-GGUF"
+    ],
+    "family": "Pinn-Bilge-Kagan-Mogilyan"
+  },
+  {
+    "id": "huggingface:meetpatel008/TinyLily-9B",
+    "name": "TinyLily-9B",
+    "provider": "meetpatel008",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T17:10:31.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/meetpatel008/TinyLily-9B",
+    "tags": [
+      "text-generation",
+      "safetensors",
+      "gguf",
+      "qwen3_5",
+      "tinylily",
+      "companion"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285483+00:00",
+    "source_ids": [
+      "meetpatel008/TinyLily-9B"
+    ],
+    "family": "TinyLily"
+  },
+  {
+    "id": "huggingface:goodmai/gemma-4-12b-it-PHOTON-16x-MLX",
+    "name": "gemma-4-12b-it-PHOTON-16x-MLX",
+    "provider": "goodmai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T01:21:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/goodmai/gemma-4-12b-it-PHOTON-16x-MLX",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "photon",
+      "text-generation",
+      "photon-16x"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285521+00:00",
+    "source_ids": [
+      "goodmai/gemma-4-12b-it-PHOTON-16x-MLX"
+    ],
+    "family": "gemma-4-it-PHOTON-16x-MLX"
+  },
+  {
+    "id": "huggingface:AjelixAI/prelude-9b-agent-GGUF",
+    "name": "prelude-9b-agent-GGUF",
+    "provider": "AjelixAI",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T17:38:19.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AjelixAI/prelude-9b-agent-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "prelude",
+      "qwen3",
+      "llama-cpp",
+      "agent"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.285572+00:00",
+    "source_ids": [
+      "AjelixAI/prelude-9b-agent-GGUF"
+    ],
+    "family": "prelude-agent"
+  },
+  {
+    "id": "huggingface:aivv73/Anima-Gem-3.8B",
+    "name": "Anima-Gem-3.8B",
+    "provider": "aivv73",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-21T21:13:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/aivv73/Anima-Gem-3.8B",
+    "tags": [
+      "text-to-image",
+      "diffusion-single-file",
+      "anime",
+      "pixiv",
+      "2d",
+      "anima"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.389633+00:00",
+    "source_ids": [
+      "aivv73/Anima-Gem-3.8B"
+    ],
+    "family": "Anima-Gem"
+  },
+  {
+    "id": "huggingface:skipday/YuE2-3B-GGUF",
+    "name": "YuE2-3B-GGUF",
+    "provider": "skipday",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-21T17:49:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/skipday/YuE2-3B-GGUF",
+    "tags": [
+      "text-to-audio",
+      "gguf",
+      "text-to-music",
+      "music-generation",
+      "audio",
+      "yue2"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.676426+00:00",
+    "source_ids": [
+      "skipday/YuE2-3B-GGUF"
+    ],
+    "family": "YuE2"
+  },
+  {
+    "id": "huggingface:nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
+    "name": "Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
+    "provider": "nerkyor",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T11:51:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "muse-glimmer",
+      "coder393"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.979553+00:00",
+    "source_ids": [
+      "nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink"
+    ],
+    "family": "Muse-Glimmer-1.5-Coder393-Efficient"
+  },
+  {
+    "id": "huggingface:nokkela-ai/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+    "provider": "nokkela-ai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T19:01:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/nokkela-ai/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "gsq",
+      "rco",
+      "quantization",
+      "mixed-precision"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.979698+00:00",
+    "source_ids": [
+      "nokkela-ai/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5-GSQ-RCO"
+  },
+  {
+    "id": "huggingface:S4MPL3BI4S/CogniCore-Gemma-4-E4B-GGUF",
+    "name": "CogniCore-Gemma-4-E4B-GGUF",
+    "provider": "S4MPL3BI4S",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T03:45:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/S4MPL3BI4S/CogniCore-Gemma-4-E4B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "gemma4",
+      "gemma-4",
+      "unsloth"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.979737+00:00",
+    "source_ids": [
+      "S4MPL3BI4S/CogniCore-Gemma-4-E4B-GGUF"
+    ],
+    "family": "CogniCore-Gemma-4-E"
+  },
+  {
+    "id": "huggingface:S4MPL3BI4S/CogniCore-Qwen3.5-4B-GGUF",
+    "name": "CogniCore-Qwen3.5-4B-GGUF",
+    "provider": "S4MPL3BI4S",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T07:36:12.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/S4MPL3BI4S/CogniCore-Qwen3.5-4B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "qwen3_5",
+      "qwen3.5",
+      "function-calling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:25.979800+00:00",
+    "source_ids": [
+      "S4MPL3BI4S/CogniCore-Qwen3.5-4B-GGUF"
+    ],
+    "family": "CogniCore-Qwen3.5"
+  },
+  {
+    "id": "huggingface:mradermacher/finerich_8B-i1-GGUF",
+    "name": "finerich_8B-i1-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T20:21:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/finerich_8B-i1-GGUF",
+    "tags": [
+      "visual-question-answering",
+      "transformers",
+      "gguf",
+      "finerich",
+      "document-understanding",
+      "optical-character-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:26.069274+00:00",
+    "source_ids": [
+      "mradermacher/finerich_8B-i1-GGUF"
+    ],
+    "family": "finerich_-i1"
+  },
+  {
+    "id": "huggingface:mradermacher/finerich_4B-i1-GGUF",
+    "name": "finerich_4B-i1-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T20:12:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/finerich_4B-i1-GGUF",
+    "tags": [
+      "visual-question-answering",
+      "transformers",
+      "gguf",
+      "finerich",
+      "document-understanding",
+      "optical-character-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:26.069336+00:00",
+    "source_ids": [
+      "mradermacher/finerich_4B-i1-GGUF"
+    ],
+    "family": "finerich_-i1"
+  },
+  {
+    "id": "huggingface:mradermacher/finerich_8B-GGUF",
+    "name": "finerich_8B-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T19:59:55.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/finerich_8B-GGUF",
+    "tags": [
+      "visual-question-answering",
+      "transformers",
+      "gguf",
+      "finerich",
+      "document-understanding",
+      "optical-character-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:26.069367+00:00",
+    "source_ids": [
+      "mradermacher/finerich_8B-GGUF"
+    ],
+    "family": "finerich"
+  },
+  {
+    "id": "huggingface:mradermacher/finerich_4B-GGUF",
+    "name": "finerich_4B-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T19:56:36.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/finerich_4B-GGUF",
+    "tags": [
+      "visual-question-answering",
+      "transformers",
+      "gguf",
+      "finerich",
+      "document-understanding",
+      "optical-character-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T18:43:26.069395+00:00",
+    "source_ids": [
+      "mradermacher/finerich_4B-GGUF"
+    ],
+    "family": "finerich"
   }
 ]
