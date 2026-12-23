@@ -228247,5 +228247,586 @@
       "meetara-lab/meetara-medgemma-2-e4b-it-gguf"
     ],
     "family": "meetara-medgemma-2-e-it"
+  },
+  {
+    "id": "openrouter:google/gemini-nano-banana-3:batch",
+    "name": "Google: Nano Banana 3 (batch)",
+    "provider": "Google",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "image",
+      "text"
+    ],
+    "release_date": "2026-12-08T17:02:46+00:00",
+    "context_length": 131072,
+    "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-3:batch",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.75,
+      "completion_per_million": 3.75
+    },
+    "first_seen": "2026-12-23T11:12:23.425189+00:00",
+    "source_ids": [
+      "google/gemini-nano-banana-3:batch"
+    ],
+    "family": "Nano Banana 3 (batch)"
+  },
+  {
+    "id": "huggingface:ExclusiveMoviesOfficial/stable-diffusion-xl-base-1.0",
+    "name": "stable-diffusion-xl-base-1.0",
+    "provider": "ExclusiveMoviesOfficial",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-06T11:10:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ExclusiveMoviesOfficial/stable-diffusion-xl-base-1.0",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "onnx",
+      "safetensors",
+      "text-to-image",
+      "stable-diffusion"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.565122+00:00",
+    "source_ids": [
+      "ExclusiveMoviesOfficial/stable-diffusion-xl-base-1.0"
+    ],
+    "family": "stable-diffusion-xl--1.0"
+  },
+  {
+    "id": "huggingface:wesjos/Anima-ZenlessZoneZero-Lora",
+    "name": "Anima-ZenlessZoneZero-Lora",
+    "provider": "wesjos",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-05T15:30:10.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/wesjos/Anima-ZenlessZoneZero-Lora",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "lora",
+      "anima",
+      "style",
+      "zenless-zone-zero"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.565364+00:00",
+    "source_ids": [
+      "wesjos/Anima-ZenlessZoneZero-Lora"
+    ],
+    "family": "Anima-ZenlessZoneZero-Lora"
+  },
+  {
+    "id": "huggingface:wesjos/Anima-SexyFeet-Lora",
+    "name": "Anima-SexyFeet-Lora",
+    "provider": "wesjos",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-01T11:14:19.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/wesjos/Anima-SexyFeet-Lora",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "lora",
+      "anima",
+      "style",
+      "diffusion"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.565509+00:00",
+    "source_ids": [
+      "wesjos/Anima-SexyFeet-Lora"
+    ],
+    "family": "Anima-SexyFeet-Lora"
+  },
+  {
+    "id": "huggingface:ZeyuJiang1/Qwen-Image-DaRo",
+    "name": "Qwen-Image-DaRo",
+    "provider": "ZeyuJiang1",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-07T11:18:31.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ZeyuJiang1/Qwen-Image-DaRo",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "safetensors",
+      "text-to-image",
+      "diffusion",
+      "distillation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.565641+00:00",
+    "source_ids": [
+      "ZeyuJiang1/Qwen-Image-DaRo"
+    ],
+    "family": "Qwen-Image-DaRo"
+  },
+  {
+    "id": "huggingface:kabcnd/Kenzan-MiniMax-H3-Image-20B-PinGrid-GGUF",
+    "name": "Kenzan-MiniMax-H3-Image-20B-PinGrid-GGUF",
+    "provider": "kabcnd",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-11-16T08:16:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kabcnd/Kenzan-MiniMax-H3-Image-20B-PinGrid-GGUF",
+    "tags": [
+      "text-to-image",
+      "minimax-h3",
+      "gguf",
+      "text-to-image",
+      "image-editing",
+      "kenzan"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.565716+00:00",
+    "source_ids": [
+      "kabcnd/Kenzan-MiniMax-H3-Image-20B-PinGrid-GGUF"
+    ],
+    "family": "Kenzan-MiniMax-H3-Image-PinGrid"
+  },
+  {
+    "id": "huggingface:cstr/firered-ocr-crispembed-GGUF",
+    "name": "firered-ocr-crispembed-GGUF",
+    "provider": "cstr",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-06-16T13:14:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/cstr/firered-ocr-crispembed-GGUF",
+    "tags": [
+      "image-to-text",
+      "crispembed",
+      "gguf",
+      "ocr",
+      "vlm",
+      "qwen3-vl"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.610878+00:00",
+    "source_ids": [
+      "cstr/firered-ocr-crispembed-GGUF"
+    ],
+    "family": "firered-ocr-crispembed"
+  },
+  {
+    "id": "huggingface:erkamk/yazgi-tts-1",
+    "name": "yazgi-tts-1",
+    "provider": "erkamk",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-10-14T09:15:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/erkamk/yazgi-tts-1",
+    "tags": [
+      "text-to-speech",
+      "yazgi-tts",
+      "tts",
+      "turkish",
+      "text-to-speech",
+      "tr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.745864+00:00",
+    "source_ids": [
+      "erkamk/yazgi-tts-1"
+    ],
+    "family": "yazgi-tts-1"
+  },
+  {
+    "id": "huggingface:prithivMLmods/ZONOS3-Mini-GGUF",
+    "name": "ZONOS3-Mini-GGUF",
+    "provider": "prithivMLmods",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-11-16T08:47:53.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/prithivMLmods/ZONOS3-Mini-GGUF",
+    "tags": [
+      "text-to-speech",
+      "transformers",
+      "gguf",
+      "llama-cpp",
+      "llama-tts",
+      "text-to-speech"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.745898+00:00",
+    "source_ids": [
+      "prithivMLmods/ZONOS3-Mini-GGUF"
+    ],
+    "family": "ZONOS3-Mini"
+  },
+  {
+    "id": "huggingface:istupakov/parakeet-ctc-0.6b-onnx",
+    "name": "parakeet-ctc-0.6b-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-05-06T04:31:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/parakeet-ctc-0.6b-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx-asr",
+      "onnx",
+      "nemo-conformer-ctc",
+      "automatic-speech-recognition",
+      "asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.801560+00:00",
+    "source_ids": [
+      "istupakov/parakeet-ctc-0.6b-onnx"
+    ],
+    "family": "parakeet-ctc-onnx"
+  },
+  {
+    "id": "huggingface:istupakov/gigaam-multilingual-v2-onnx",
+    "name": "gigaam-multilingual-v2-onnx",
+    "provider": "istupakov",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T00:52:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/istupakov/gigaam-multilingual-v2-onnx",
+    "tags": [
+      "automatic-speech-recognition",
+      "onnx-asr",
+      "onnx",
+      "gigaam-multilingual-v2-rnnt",
+      "automatic-speech-recognition",
+      "asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.801698+00:00",
+    "source_ids": [
+      "istupakov/gigaam-multilingual-v2-onnx"
+    ],
+    "family": "gigaam-multilingual-v2-onnx"
+  },
+  {
+    "id": "huggingface:mikwiseman/openramble-voice-v5-gguf",
+    "name": "openramble-voice-v5-gguf",
+    "provider": "mikwiseman",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T00:15:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mikwiseman/openramble-voice-v5-gguf",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "speech-recognition",
+      "fastconformer",
+      "target-speaker-asr",
+      "openramble"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.801982+00:00",
+    "source_ids": [
+      "mikwiseman/openramble-voice-v5-gguf"
+    ],
+    "family": "openramble-voice-v5"
+  },
+  {
+    "id": "huggingface:netprojects/Qwen4-35B-A3B-GGUF",
+    "name": "Qwen4-35B-A3B-GGUF",
+    "provider": "netprojects",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-05T08:48:38.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/netprojects/Qwen4-35B-A3B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "qwen4",
+      "moe",
+      "imatrix"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.858245+00:00",
+    "source_ids": [
+      "netprojects/Qwen4-35B-A3B-GGUF"
+    ],
+    "family": "Qwen4"
+  },
+  {
+    "id": "huggingface:netprojects/Muse-Glimmer-1.5-30B-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-GGUF",
+    "provider": "netprojects",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T08:14:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/netprojects/Muse-Glimmer-1.5-30B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "muse_glimmer",
+      "vision",
+      "tool-calling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.858277+00:00",
+    "source_ids": [
+      "netprojects/Muse-Glimmer-1.5-30B-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5"
+  },
+  {
+    "id": "huggingface:coder3101/Qwen3-VL-2B-Thinking-heretic",
+    "name": "Qwen3-VL-2B-Thinking-heretic",
+    "provider": "coder3101",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-11-23T11:38:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/coder3101/Qwen3-VL-2B-Thinking-heretic",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "qwen3_vl",
+      "image-text-to-text",
+      "heretic"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.858318+00:00",
+    "source_ids": [
+      "coder3101/Qwen3-VL-2B-Thinking-heretic"
+    ],
+    "family": "Qwen3-VL--heretic"
+  },
+  {
+    "id": "huggingface:mmp2055/Bughunter-v10",
+    "name": "Bughunter-v10",
+    "provider": "mmp2055",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-09T01:45:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mmp2055/Bughunter-v10",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen3_5",
+      "cybersecurity",
+      "bug-bounty",
+      "red-team"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.858421+00:00",
+    "source_ids": [
+      "mmp2055/Bughunter-v10"
+    ],
+    "family": "Bughunter-v10"
+  },
+  {
+    "id": "huggingface:netprojects/Inkling-2-Mini-pi-adapted-GGUF",
+    "name": "Inkling-2-Mini-pi-adapted-GGUF",
+    "provider": "netprojects",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-30T18:09:07.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/netprojects/Inkling-2-Mini-pi-adapted-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "inkling2_loop",
+      "moe",
+      "pi"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-23T11:12:23.858460+00:00",
+    "source_ids": [
+      "netprojects/Inkling-2-Mini-pi-adapted-GGUF"
+    ],
+    "family": "Inkling-2-Mini-pi-adapted"
   }
 ]
