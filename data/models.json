@@ -230013,5 +230013,518 @@
       "Xylolabs/Qwen4-35B-A3B-MLX-6bit"
     ],
     "family": "Qwen4-MLX-6bit"
+  },
+  {
+    "id": "openrouter:tencent/hy4.1-flash",
+    "name": "Tencent: Hy4.1 flash",
+    "provider": "Tencent",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-24T04:01:42+00:00",
+    "context_length": 1048576,
+    "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+    "url": "https://openrouter.ai/tencent/hy4.1-flash",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.035,
+      "completion_per_million": 0.1405
+    },
+    "first_seen": "2026-12-24T05:46:02.966613+00:00",
+    "source_ids": [
+      "tencent/hy4.1-flash"
+    ],
+    "family": "Hy4.1 flash"
+  },
+  {
+    "id": "huggingface:litert-community/Phi-4-mini-reasoning",
+    "name": "Phi-4-mini-reasoning",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-06-28T19:07:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/Phi-4-mini-reasoning",
+    "tags": [
+      "text-generation",
+      "litert-lm",
+      "litert",
+      "litertlm",
+      "on-device",
+      "edge"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.112472+00:00",
+    "source_ids": [
+      "litert-community/Phi-4-mini-reasoning"
+    ],
+    "family": "Phi-4-mini-reasoning"
+  },
+  {
+    "id": "huggingface:hletrd/Hy4-flash-Uncensored-GGUF",
+    "name": "Hy4-flash-Uncensored-GGUF",
+    "provider": "hletrd",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T06:00:21.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/hletrd/Hy4-flash-Uncensored-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "quantized",
+      "uncensored",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.112529+00:00",
+    "source_ids": [
+      "hletrd/Hy4-flash-Uncensored-GGUF"
+    ],
+    "family": "Hy4-flash-Uncensored"
+  },
+  {
+    "id": "huggingface:kefallrain/moss-sft-turbo-v1",
+    "name": "moss-sft-turbo-v1",
+    "provider": "kefallrain",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-12T10:59:09.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kefallrain/moss-sft-turbo-v1",
+    "tags": [
+      "text-to-image",
+      "comfyui",
+      "text-to-image",
+      "lora",
+      "distillation",
+      "flow-matching"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.218401+00:00",
+    "source_ids": [
+      "kefallrain/moss-sft-turbo-v1"
+    ],
+    "family": "moss-sft-turbo-v1"
+  },
+  {
+    "id": "huggingface:QuantFunc/Moss-Quantfunc-4bit",
+    "name": "Moss-Quantfunc-4bit",
+    "provider": "QuantFunc",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-12T18:13:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/QuantFunc/Moss-Quantfunc-4bit",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "custom_moss_image",
+      "image-generation",
+      "text-to-image",
+      "image-to-image"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.218443+00:00",
+    "source_ids": [
+      "QuantFunc/Moss-Quantfunc-4bit"
+    ],
+    "family": "Moss-Quantfunc-4bit"
+  },
+  {
+    "id": "huggingface:Edge0/audio8-TTS-0.1B-ONNX-INT8",
+    "name": "audio8-TTS-0.1B-ONNX-INT8",
+    "provider": "Edge0",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-08-25T12:14:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Edge0/audio8-TTS-0.1B-ONNX-INT8",
+    "tags": [
+      "text-to-speech",
+      "onnxruntime",
+      "onnx",
+      "arktts",
+      "int8",
+      "audio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.658165+00:00",
+    "source_ids": [
+      "Edge0/audio8-TTS-0.1B-ONNX-INT8"
+    ],
+    "family": "audio8-TTS-ONNX-INT8"
+  },
+  {
+    "id": "huggingface:Edge0/Audio8-ASR-0.1B",
+    "name": "Audio8-ASR-0.1B",
+    "provider": "Edge0",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-07-10T06:57:05.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Edge0/Audio8-ASR-0.1B",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers",
+      "safetensors",
+      "arkasr",
+      "text-generation",
+      "automatic-speech-recognition"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.762914+00:00",
+    "source_ids": [
+      "Edge0/Audio8-ASR-0.1B"
+    ],
+    "family": "Audio8-ASR"
+  },
+  {
+    "id": "huggingface:Doradus-AI/EvoQuality-IQA-GGUF",
+    "name": "EvoQuality-IQA-GGUF",
+    "provider": "Doradus-AI",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-06-13T21:41:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Doradus-AI/EvoQuality-IQA-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "image-quality-assessment",
+      "no-reference-iqa",
+      "perceptual-quality"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870541+00:00",
+    "source_ids": [
+      "Doradus-AI/EvoQuality-IQA-GGUF"
+    ],
+    "family": "EvoQuality-IQA"
+  },
+  {
+    "id": "huggingface:hletrd/Qwen3.5-9B-Uncensored-MLX-4bit",
+    "name": "Qwen3.5-9B-Uncensored-MLX-4bit",
+    "provider": "hletrd",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T03:06:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/hletrd/Qwen3.5-9B-Uncensored-MLX-4bit",
+    "tags": [
+      "image-text-to-text",
+      "mlx",
+      "safetensors",
+      "qwen3_5",
+      "quantized",
+      "qwen3.5"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870598+00:00",
+    "source_ids": [
+      "hletrd/Qwen3.5-9B-Uncensored-MLX-4bit"
+    ],
+    "family": "Qwen3.5-Uncensored-MLX-4bit"
+  },
+  {
+    "id": "huggingface:Aitherium/AitherGale-95B-MixedV3-Hadamard",
+    "name": "AitherGale-95B-MixedV3-Hadamard",
+    "provider": "Aitherium",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T11:46:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Aitherium/AitherGale-95B-MixedV3-Hadamard",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "aitherium",
+      "aithergale",
+      "awzeal",
+      "nemochonk"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870645+00:00",
+    "source_ids": [
+      "Aitherium/AitherGale-95B-MixedV3-Hadamard"
+    ],
+    "family": "AitherGale-MixedV3-Hadamard"
+  },
+  {
+    "id": "huggingface:Aitherium/AitherGale-95B-PTQ1_0",
+    "name": "AitherGale-95B-PTQ1_0",
+    "provider": "Aitherium",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T11:43:09.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Aitherium/AitherGale-95B-PTQ1_0",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "aitherium",
+      "aithergale",
+      "awzeal",
+      "nemochonk"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870690+00:00",
+    "source_ids": [
+      "Aitherium/AitherGale-95B-PTQ1_0"
+    ],
+    "family": "AitherGale-PTQ1_0"
+  },
+  {
+    "id": "huggingface:Aitherium/AitherZeal-35B-Orchestrator-v2-PTQ1_0-MoTE",
+    "name": "AitherZeal-35B-Orchestrator-v2-PTQ1_0-MoTE",
+    "provider": "Aitherium",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T19:41:28.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Aitherium/AitherZeal-35B-Orchestrator-v2-PTQ1_0-MoTE",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen4",
+      "moe",
+      "ternary",
+      "ptq1_0"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870710+00:00",
+    "source_ids": [
+      "Aitherium/AitherZeal-35B-Orchestrator-v2-PTQ1_0-MoTE"
+    ],
+    "family": "AitherZeal-Orchestrator-v2-PTQ1_0-MoTE"
+  },
+  {
+    "id": "huggingface:AXERA-TECH/Qwen3.5-9B-AX8860-llama.cpp",
+    "name": "Qwen3.5-9B-AX8860-llama.cpp",
+    "provider": "AXERA-TECH",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-04T02:59:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AXERA-TECH/Qwen3.5-9B-AX8860-llama.cpp",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "axera",
+      "ax8860",
+      "qwen3.5"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870737+00:00",
+    "source_ids": [
+      "AXERA-TECH/Qwen3.5-9B-AX8860-llama.cpp"
+    ],
+    "family": "Qwen3.5-AX8860-llama.cpp"
+  },
+  {
+    "id": "huggingface:MIRALABS/Ornith-1.5-35B-A3B-W4A16-SYM",
+    "name": "Ornith-1.5-35B-A3B-W4A16-SYM",
+    "provider": "MIRALABS",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-22T10:53:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/MIRALABS/Ornith-1.5-35B-A3B-W4A16-SYM",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "qwen3_5_moe",
+      "image-text-to-text",
+      "ornith"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870772+00:00",
+    "source_ids": [
+      "MIRALABS/Ornith-1.5-35B-A3B-W4A16-SYM"
+    ],
+    "family": "Ornith-1.5-W4A16-SYM"
+  },
+  {
+    "id": "huggingface:local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE",
+    "name": "DeepSeek-V4.1-Flash-1214-FLARE",
+    "provider": "local-inference-lab",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-14T18:42:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE",
+    "tags": [
+      "image-text-to-text",
+      "deepseek_v41",
+      "flare",
+      "mxfp4",
+      "csf",
+      "dcp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-24T05:46:03.870795+00:00",
+    "source_ids": [
+      "local-inference-lab/DeepSeek-V4.1-Flash-1214-FLARE"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1214-FLARE"
   }
 ]
