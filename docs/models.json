@@ -231824,5 +231824,615 @@
       "litert-community/MiniCPM-OCR-1.0"
     ],
     "family": "MiniCPM-OCR-1.0"
+  },
+  {
+    "id": "openrouter:moonshotai/kimi-k3.2-flash",
+    "name": "MoonshotAI: Kimi K3.2 Flash",
+    "provider": "Moonshot AI",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T13:57:46+00:00",
+    "context_length": 1048576,
+    "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.3,
+      "completion_per_million": 1.2
+    },
+    "first_seen": "2026-12-25T15:29:26.915440+00:00",
+    "source_ids": [
+      "moonshotai/kimi-k3.2-flash"
+    ],
+    "family": "Kimi K3.2 Flash"
+  },
+  {
+    "id": "huggingface:tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "name": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "provider": "Tencent",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T07:36:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "tags": [
+      "text-generation",
+      "safetensors",
+      "deepseek_v41",
+      "dspine",
+      "dspine2",
+      "speculative-decoding"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011320+00:00",
+    "source_ids": [
+      "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
+    ],
+    "family": "DeepSeek-V4.1-Flash-1214-DSpine2-b8"
+  },
+  {
+    "id": "huggingface:Nanthasit/sakthai-context-3b-merged-v4",
+    "name": "sakthai-context-3b-merged-v4",
+    "provider": "Nanthasit",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-20T12:27:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Nanthasit/sakthai-context-3b-merged-v4",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen2",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011359+00:00",
+    "source_ids": [
+      "Nanthasit/sakthai-context-3b-merged-v4"
+    ],
+    "family": "sakthai-context-merged-v4"
+  },
+  {
+    "id": "huggingface:Nanthasit/sakthai-context-3b-merged-v3",
+    "name": "sakthai-context-3b-merged-v3",
+    "provider": "Nanthasit",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T15:49:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Nanthasit/sakthai-context-3b-merged-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen2",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011381+00:00",
+    "source_ids": [
+      "Nanthasit/sakthai-context-3b-merged-v3"
+    ],
+    "family": "sakthai-context-merged-v3"
+  },
+  {
+    "id": "huggingface:Nanthasit/sakthai-context-3b-merged-v2",
+    "name": "sakthai-context-3b-merged-v2",
+    "provider": "Nanthasit",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T20:14:12.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Nanthasit/sakthai-context-3b-merged-v2",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "qwen2.5"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011401+00:00",
+    "source_ids": [
+      "Nanthasit/sakthai-context-3b-merged-v2"
+    ],
+    "family": "sakthai-context-merged-v2"
+  },
+  {
+    "id": "huggingface:Nanthasit/sakthai-context-3b-merged-v1",
+    "name": "sakthai-context-3b-merged-v1",
+    "provider": "Nanthasit",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-15T21:51:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Nanthasit/sakthai-context-3b-merged-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "sakthai"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011420+00:00",
+    "source_ids": [
+      "Nanthasit/sakthai-context-3b-merged-v1"
+    ],
+    "family": "sakthai-context-merged-v1"
+  },
+  {
+    "id": "huggingface:hotdogs/Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Abliterated-LowDrift-s1.5-Basalt",
+    "name": "Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Abliterated-LowDrift-s1.5-Basalt",
+    "provider": "hotdogs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-21T17:26:49.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/hotdogs/Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Abliterated-LowDrift-s1.5-Basalt",
+    "tags": [
+      "text-generation",
+      "basalt",
+      "qwen4",
+      "qwen4exp",
+      "gguf",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011489+00:00",
+    "source_ids": [
+      "hotdogs/Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Abliterated-LowDrift-s1.5-Basalt"
+    ],
+    "family": "Qwen4-GSQ-RCO-Multilingual-Fix-Abliterated-LowDrift-s1.5-Basalt"
+  },
+  {
+    "id": "huggingface:hotdogs/Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Basalt",
+    "name": "Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Basalt",
+    "provider": "hotdogs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-21T17:10:10.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/hotdogs/Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Basalt",
+    "tags": [
+      "text-generation",
+      "basalt",
+      "qwen4",
+      "qwen4exp",
+      "gguf",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.011519+00:00",
+    "source_ids": [
+      "hotdogs/Qwen4-35B-A3B-GSQ-RCO-Multilingual-Fix-Basalt"
+    ],
+    "family": "Qwen4-GSQ-RCO-Multilingual-Fix-Basalt"
+  },
+  {
+    "id": "huggingface:AIImageStudio/RadianceChromeVoluptuous_z_image_turbo_v1.0",
+    "name": "RadianceChromeVoluptuous_z_image_turbo_v1.0",
+    "provider": "AIImageStudio",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-01-20T11:57:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AIImageStudio/RadianceChromeVoluptuous_z_image_turbo_v1.0",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "text-to-image",
+      "lora",
+      "template:diffusion-lora",
+      "base_model:Tongyi-MAI/Z-Image-Turbo"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.071896+00:00",
+    "source_ids": [
+      "AIImageStudio/RadianceChromeVoluptuous_z_image_turbo_v1.0"
+    ],
+    "family": "RadianceChromeVoluptuous_z_image_turbo_v1.0"
+  },
+  {
+    "id": "huggingface:AIImageStudio/ReversalFilmGravure_z_Image_turbo",
+    "name": "ReversalFilmGravure_z_Image_turbo",
+    "provider": "AIImageStudio",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2025-12-01T11:20:10.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AIImageStudio/ReversalFilmGravure_z_Image_turbo",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "text-to-image",
+      "lora",
+      "template:diffusion-lora",
+      "base_model:Tongyi-MAI/Z-Image-Turbo"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.071924+00:00",
+    "source_ids": [
+      "AIImageStudio/ReversalFilmGravure_z_Image_turbo"
+    ],
+    "family": "ReversalFilmGravure_z_Image_turbo"
+  },
+  {
+    "id": "huggingface:me-tantan/petiteGenAI",
+    "name": "petiteGenAI",
+    "provider": "me-tantan",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-06-07T12:52:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/me-tantan/petiteGenAI",
+    "tags": [
+      "text-to-image",
+      "gguf",
+      "text-to-image",
+      "ja",
+      "base_model:circlestone-labs/Anima",
+      "base_model:quantized:circlestone-labs/Anima"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.072060+00:00",
+    "source_ids": [
+      "me-tantan/petiteGenAI"
+    ],
+    "family": "petiteGenAI"
+  },
+  {
+    "id": "huggingface:greasebird/myna-ocr",
+    "name": "myna-ocr",
+    "provider": "greasebird",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T08:27:24.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/greasebird/myna-ocr",
+    "tags": [
+      "image-to-text",
+      "onnx",
+      "myna-ocr",
+      "ocr",
+      "document-parsing",
+      "layout-analysis"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.119846+00:00",
+    "source_ids": [
+      "greasebird/myna-ocr"
+    ],
+    "family": "myna-ocr"
+  },
+  {
+    "id": "huggingface:jamesedit/qwen3.5-4b-opencode-agent-GGUF",
+    "name": "qwen3.5-4b-opencode-agent-GGUF",
+    "provider": "jamesedit",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T15:07:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/jamesedit/qwen3.5-4b-opencode-agent-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen3.5",
+      "coding-agent",
+      "opencode",
+      "tool-calling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.406208+00:00",
+    "source_ids": [
+      "jamesedit/qwen3.5-4b-opencode-agent-GGUF"
+    ],
+    "family": "qwen3.5-opencode-agent"
+  },
+  {
+    "id": "huggingface:Xylolabs/Hy4.1-flash-GGUF",
+    "name": "Hy4.1-flash-GGUF",
+    "provider": "Xylolabs",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-24T06:45:04.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "hunyuan",
+      "hy4.1-flash"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.406298+00:00",
+    "source_ids": [
+      "Xylolabs/Hy4.1-flash-GGUF"
+    ],
+    "family": "Hy4.1-flash"
+  },
+  {
+    "id": "huggingface:YTan2000/Muse-Glimmer-1.5-30B-TQ",
+    "name": "Muse-Glimmer-1.5-30B-TQ",
+    "provider": "YTan2000",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T12:58:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/YTan2000/Muse-Glimmer-1.5-30B-TQ",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "muse",
+      "muse-glimmer",
+      "multimodal",
+      "vision"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.406523+00:00",
+    "source_ids": [
+      "YTan2000/Muse-Glimmer-1.5-30B-TQ"
+    ],
+    "family": "Muse-Glimmer-1.5-TQ"
+  },
+  {
+    "id": "huggingface:TaichuAI/ZDTaichu5.1-4B",
+    "name": "ZDTaichu5.1-4B",
+    "provider": "TaichuAI",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T15:55:29.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B",
+    "tags": [
+      "image-text-to-text",
+      "safetensors",
+      "zdtaichu5_1",
+      "multimodal",
+      "vision-language-model",
+      "embodied-ai"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.406553+00:00",
+    "source_ids": [
+      "TaichuAI/ZDTaichu5.1-4B"
+    ],
+    "family": "ZDTaichu5.1"
+  },
+  {
+    "id": "huggingface:Me-Daniel/Hy4.1-flash-GGUF",
+    "name": "Hy4.1-flash-GGUF",
+    "provider": "Me-Daniel",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-24T09:46:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Me-Daniel/Hy4.1-flash-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "hy4.1-flash",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.406597+00:00",
+    "source_ids": [
+      "Me-Daniel/Hy4.1-flash-GGUF"
+    ],
+    "family": "Hy4.1-flash"
+  },
+  {
+    "id": "huggingface:webmp3/Sakura-Agent-Venus-125BA6B-TQ-GGUF",
+    "name": "Sakura-Agent-Venus-125BA6B-TQ-GGUF",
+    "provider": "webmp3",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-24T22:35:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/webmp3/Sakura-Agent-Venus-125BA6B-TQ-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantization",
+      "sakura",
+      "trellis-quantization",
+      "strix-halo"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T15:29:27.406619+00:00",
+    "source_ids": [
+      "webmp3/Sakura-Agent-Venus-125BA6B-TQ-GGUF"
+    ],
+    "family": "Sakura-Agent-Venus-TQ"
   }
 ]
