@@ -2772,6 +2772,41 @@
     "family": "NemoChonk-Nano-Basalt"
   },
   {
+    "id": "huggingface:ktquant/nemochonk-nano-95B-a7b-preview-ktq",
+    "name": "nemochonk-nano-95B-a7b-preview-ktq",
+    "provider": "ktquant",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T08:19:52.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ktquant/nemochonk-nano-95B-a7b-preview-ktq",
+    "tags": [
+      "image-text-to-text",
+      "radiance",
+      "ktq",
+      "ktq-v1",
+      "exl3",
+      "mxfp4"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:21.117754+00:00",
+    "source_ids": [
+      "ktquant/nemochonk-nano-95B-a7b-preview-ktq"
+    ],
+    "family": "nemochonk-nano--ktq"
+  },
+  {
     "id": "huggingface:peerax11/peera-drama3-thai-gguf",
     "name": "peera-drama3-thai-gguf",
     "provider": "peerax11",
@@ -6537,6 +6572,40 @@
       "kkcc-x/Alice-Live"
     ],
     "family": "Alice-Live"
+  },
+  {
+    "id": "huggingface:WonseokJayJung/ZERA-Vision-LoRA",
+    "name": "ZERA-Vision-LoRA",
+    "provider": "WonseokJayJung",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-12-13T08:40:42.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/WonseokJayJung/ZERA-Vision-LoRA",
+    "tags": [
+      "text-to-image",
+      "diffusers",
+      "lora",
+      "z-image",
+      "z-image-turbo",
+      "text-to-image"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.336462+00:00",
+    "source_ids": [
+      "WonseokJayJung/ZERA-Vision-LoRA"
+    ],
+    "family": "ZERA-Vision-LoRA"
   },
   {
     "id": "huggingface:oneiron-dev/MiniCPM5-2B-DSpark-GGUF",
@@ -13062,6 +13131,39 @@
       "FardoX/Qwen4-35B-A3B-Sasori-2bit-CPU-GGUF"
     ],
     "family": "Qwen4-Sasori-2bit-CPU"
+  },
+  {
+    "id": "huggingface:Maximilian228/Geode-Qwen4-35B-A3B",
+    "name": "Geode-Qwen4-35B-A3B",
+    "provider": "Maximilian228",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T17:13:05.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Maximilian228/Geode-Qwen4-35B-A3B",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "android",
+      "on-device",
+      "gptq",
+      "4-bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.188725+00:00",
+    "source_ids": [
+      "Maximilian228/Geode-Qwen4-35B-A3B"
+    ],
+    "family": "Geode-Qwen4"
   },
   {
     "id": "huggingface:CohereLabs/cohere-transcribe-2.0-nano",
@@ -19871,64 +19973,6 @@
     "family": "Ternary-Bonsai-2.5-PQ2_0-NInfer-all"
   },
   {
-    "id": "openrouter:upstage/solar-mini-4-5",
-    "name": "Upstage: Solar Mini 4.5 (Preview)",
-    "provider": "Upstage",
-    "source": "openrouter",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-24T23:18:24+00:00",
-    "context_length": 524288,
-    "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
-    "url": "https://openrouter.ai/upstage/solar-mini-4-5",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 0.01,
-      "completion_per_million": 0.04
-    },
-    "first_seen": "2026-11-25T03:22:55.919228+00:00",
-    "source_ids": [
-      "upstage/solar-mini-4-5"
-    ],
-    "family": "Solar Mini 4.5"
-  },
-  {
-    "id": "openrouter:upstage/solar-pro-4-contributor",
-    "name": "Upstage: Solar Pro 4 Contributor",
-    "provider": "Upstage",
-    "source": "openrouter",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-24T23:18:24+00:00",
-    "context_length": 524288,
-    "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
-    "url": "https://openrouter.ai/upstage/solar-pro-4-contributor",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 0.09,
-      "completion_per_million": 0.36
-    },
-    "first_seen": "2026-11-25T03:22:55.920200+00:00",
-    "source_ids": [
-      "upstage/solar-pro-4-contributor"
-    ],
-    "family": "Solar Pro 4 Contributor"
-  },
-  {
     "id": "huggingface:netprojects/Qwen3.8-27B-think-pi-adapted-GGUF",
     "name": "Qwen3.8-27B-think-pi-adapted-GGUF",
     "provider": "netprojects",
@@ -20538,41 +20582,6 @@
       "Xylolabs/Surogate3.7-35B-A3B-GGUF"
     ],
     "family": "Surogate3.7"
-  },
-  {
-    "id": "openrouter:xiaomi/mimo-v2.6-flash-mopd",
-    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-    "provider": "Xiaomi",
-    "source": "openrouter",
-    "modality": [
-      "audio",
-      "image",
-      "text",
-      "video"
-    ],
-    "input_modalities": [
-      "text",
-      "image",
-      "video",
-      "audio"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-23T17:57:14+00:00",
-    "context_length": 1048576,
-    "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
-    "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
-    "tags": [],
-    "pricing": {
-      "prompt_per_million": 0.15,
-      "completion_per_million": 0.42
-    },
-    "first_seen": "2026-11-25T03:22:55.920245+00:00",
-    "source_ids": [
-      "xiaomi/mimo-v2.6-flash-mopd"
-    ],
-    "family": "MiMo-V2.6-Flash-MOPD"
   },
   {
     "id": "huggingface:0ppxnhximxr/snapref-v2s",
@@ -23688,39 +23697,6 @@
     "family": "Qwen3"
   },
   {
-    "id": "huggingface:Xylolabs/Ministral-3-14B-Instruct-2512-GGUF",
-    "name": "Ministral-3-14B-Instruct-2512-GGUF",
-    "provider": "Xylolabs",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-15T02:09:39.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/Xylolabs/Ministral-3-14B-Instruct-2512-GGUF",
-    "tags": [
-      "text-generation",
-      "gguf",
-      "llama-cpp",
-      "quantized",
-      "ministral3",
-      "text-only"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-25T03:22:55.996479+00:00",
-    "source_ids": [
-      "Xylolabs/Ministral-3-14B-Instruct-2512-GGUF"
-    ],
-    "family": "Ministral-3--2512"
-  },
-  {
     "id": "huggingface:Xylolabs/phi-4-GGUF",
     "name": "phi-4-GGUF",
     "provider": "Xylolabs",
@@ -24521,6 +24497,74 @@
     "family": "Qwen3.8"
   },
   {
+    "id": "huggingface:koelony/Qwen3-ASR-0.6B-Cantonese-HK-GGUF",
+    "name": "Qwen3-ASR-0.6B-Cantonese-HK-GGUF",
+    "provider": "koelony",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-13T10:07:31.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK-GGUF",
+    "tags": [
+      "automatic-speech-recognition",
+      "gguf",
+      "qwen3-asr",
+      "cantonese",
+      "yue-HK",
+      "speech-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.978526+00:00",
+    "source_ids": [
+      "koelony/Qwen3-ASR-0.6B-Cantonese-HK-GGUF"
+    ],
+    "family": "Qwen3-ASR-Cantonese-HK"
+  },
+  {
+    "id": "huggingface:koelony/Qwen3-ASR-0.6B-Cantonese-HK",
+    "name": "Qwen3-ASR-0.6B-Cantonese-HK",
+    "provider": "koelony",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-13T10:07:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers",
+      "safetensors",
+      "qwen3_asr",
+      "automatic-speech-recognition",
+      "qwen3-asr"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.978576+00:00",
+    "source_ids": [
+      "koelony/Qwen3-ASR-0.6B-Cantonese-HK"
+    ],
+    "family": "Qwen3-ASR-Cantonese-HK"
+  },
+  {
     "id": "huggingface:infosave/Edge0-145B-cmf",
     "name": "Edge0-145B-cmf",
     "provider": "infosave",
@@ -25292,6 +25336,40 @@
     "family": "piper-jarvis-high"
   },
   {
+    "id": "huggingface:koelony/Qwen3-ASR-1.7B-Cantonese-HK",
+    "name": "Qwen3-ASR-1.7B-Cantonese-HK",
+    "provider": "koelony",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-07T10:01:21.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK",
+    "tags": [
+      "automatic-speech-recognition",
+      "safetensors",
+      "qwen3_asr",
+      "qwen3-asr",
+      "cantonese",
+      "yue-HK"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.978610+00:00",
+    "source_ids": [
+      "koelony/Qwen3-ASR-1.7B-Cantonese-HK"
+    ],
+    "family": "Qwen3-ASR-Cantonese-HK"
+  },
+  {
     "id": "huggingface:orcarouter/Ripple-65B-abliterated-GGUF",
     "name": "Ripple-65B-abliterated-GGUF",
     "provider": "orcarouter",
@@ -25627,41 +25705,6 @@
       "mradermacher/KrynexAI-1.5-250M-Instruct-Mobile-GGUF"
     ],
     "family": "KrynexAI-1.5-250M--Mobile"
-  },
-  {
-    "id": "huggingface:moonshotai/Kimi-K3.1-Pro",
-    "name": "Kimi-K3.1-Pro",
-    "provider": "Moonshot AI",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-02T04:13:51.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "tags": [
-      "image-text-to-text",
-      "transformers",
-      "safetensors",
-      "kimi_k31",
-      "text-generation",
-      "compressed-tensors"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-25T03:22:56.316870+00:00",
-    "source_ids": [
-      "moonshotai/Kimi-K3.1-Pro"
-    ],
-    "family": "Kimi-K3.1-Pro"
   },
   {
     "id": "huggingface:inferencerlabs/Mistral-Large-4-1T-A52B-MLX-Q3i",
@@ -26262,6 +26305,41 @@
       "anthropic/claude-mythos-5.1"
     ],
     "family": "Claude Mythos 5.1"
+  },
+  {
+    "id": "huggingface:litert-community/MiniCPM-OCR-1.0",
+    "name": "MiniCPM-OCR-1.0",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-29T11:34:31.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/MiniCPM-OCR-1.0",
+    "tags": [
+      "image-text-to-text",
+      "litert-lm",
+      "litert",
+      "litertlm",
+      "on-device",
+      "edge"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:21.117805+00:00",
+    "source_ids": [
+      "litert-community/MiniCPM-OCR-1.0"
+    ],
+    "family": "MiniCPM-OCR-1.0"
   },
   {
     "id": "huggingface:tencent/Hy4",
@@ -28324,40 +28402,6 @@
       "patrickbdevaney/MiMo-V2.6-Flash-REAP50-GGUF"
     ],
     "family": "MiMo-V2.6-Flash-REAP50"
-  },
-  {
-    "id": "huggingface:nvidia/Nemotron-Labs-Image-30B-A3B",
-    "name": "Nemotron-Labs-Image-30B-A3B",
-    "provider": "NVIDIA",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "image"
-    ],
-    "release_date": "2026-09-24T21:13:25.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "tags": [
-      "text-to-image",
-      "transformers",
-      "safetensors",
-      "nemotron_h",
-      "text-generation",
-      "nvidia"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-25T03:22:56.049945+00:00",
-    "source_ids": [
-      "nvidia/Nemotron-Labs-Image-30B-A3B"
-    ],
-    "family": "Nemotron-Labs-Image"
   },
   {
     "id": "huggingface:algerian-nlp/EL-HARRACHI",
@@ -30971,6 +31015,171 @@
       "qwen/qwen3.6-27b:tee"
     ],
     "family": "Qwen3.6 (TEE)"
+  },
+  {
+    "id": "huggingface:Outlier-Ai/Qwen3-Coder-30B-A3B-Instruct-MLX-4bit",
+    "name": "Qwen3-Coder-30B-A3B-Instruct-MLX-4bit",
+    "provider": "Outlier-Ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-20T12:46:55.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Outlier-Ai/Qwen3-Coder-30B-A3B-Instruct-MLX-4bit",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "safetensors",
+      "qwen3_moe",
+      "4-bit",
+      "4bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.188793+00:00",
+    "source_ids": [
+      "Outlier-Ai/Qwen3-Coder-30B-A3B-Instruct-MLX-4bit"
+    ],
+    "family": "Qwen3-Coder--MLX-4bit"
+  },
+  {
+    "id": "huggingface:Outlier-Ai/DeepSeek-R1-Distill-Qwen-7B-MLX-4bit",
+    "name": "DeepSeek-R1-Distill-Qwen-7B-MLX-4bit",
+    "provider": "Outlier-Ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-20T12:41:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Outlier-Ai/DeepSeek-R1-Distill-Qwen-7B-MLX-4bit",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "safetensors",
+      "qwen2",
+      "4-bit",
+      "4bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.188824+00:00",
+    "source_ids": [
+      "Outlier-Ai/DeepSeek-R1-Distill-Qwen-7B-MLX-4bit"
+    ],
+    "family": "DeepSeek-R1-Distill-Qwen-MLX-4bit"
+  },
+  {
+    "id": "huggingface:Outlier-Ai/DeepSeek-R1-Distill-Qwen-14B-MLX-4bit",
+    "name": "DeepSeek-R1-Distill-Qwen-14B-MLX-4bit",
+    "provider": "Outlier-Ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-20T12:37:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Outlier-Ai/DeepSeek-R1-Distill-Qwen-14B-MLX-4bit",
+    "tags": [
+      "text-generation",
+      "mlx",
+      "safetensors",
+      "qwen2",
+      "4-bit",
+      "4bit"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.188854+00:00",
+    "source_ids": [
+      "Outlier-Ai/DeepSeek-R1-Distill-Qwen-14B-MLX-4bit"
+    ],
+    "family": "DeepSeek-R1-Distill-Qwen-MLX-4bit"
+  },
+  {
+    "id": "huggingface:Outlier-Ai/Outlier-Max-32B-GGUF",
+    "name": "Outlier-Max-32B-GGUF",
+    "provider": "Outlier-Ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-18T01:06:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Outlier-Ai/Outlier-Max-32B-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.188885+00:00",
+    "source_ids": [
+      "Outlier-Ai/Outlier-Max-32B-GGUF"
+    ],
+    "family": "Outlier-Max"
+  },
+  {
+    "id": "huggingface:Outlier-Ai/Outlier-Compact-14B-GGUF",
+    "name": "Outlier-Compact-14B-GGUF",
+    "provider": "Outlier-Ai",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-04-18T00:59:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Outlier-Ai/Outlier-Compact-14B-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-25T04:52:20.188908+00:00",
+    "source_ids": [
+      "Outlier-Ai/Outlier-Compact-14B-GGUF"
+    ],
+    "family": "Outlier-Compact"
   },
   {
     "id": "huggingface:TRACCERR/gemma-4-E4B-it-FT-GGUF",
