@@ -235154,5 +235154,342 @@
       "Youssofal/Inkling-2-Mini-MTPLX-Bare-Speed"
     ],
     "family": "Inkling-2-Mini-MTPLX-Bare-Speed"
+  },
+  {
+    "id": "openrouter:openai/gpt-oss-120b:tee",
+    "name": "OpenAI: gpt-oss-120b (TEE)",
+    "provider": "OpenAI",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-08-05T17:17:11+00:00",
+    "context_length": 131072,
+    "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+    "url": "https://openrouter.ai/openai/gpt-oss-120b:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.09,
+      "completion_per_million": 0.36
+    },
+    "first_seen": "2026-12-26T23:27:48.675830+00:00",
+    "source_ids": [
+      "openai/gpt-oss-120b:tee"
+    ],
+    "family": "gpt-oss (TEE)"
+  },
+  {
+    "id": "huggingface:netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "name": "Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "provider": "netprojects",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T12:15:04.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "nemotron_h_moe",
+      "nemotron-labs-cascade-3",
+      "mixture-of-experts"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:48.764358+00:00",
+    "source_ids": [
+      "netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF"
+    ],
+    "family": "Nemotron-Labs-Cascade-3"
+  },
+  {
+    "id": "huggingface:hletrd/Ling-3.2-air-Uncensored-GGUF",
+    "name": "Ling-3.2-air-Uncensored-GGUF",
+    "provider": "hletrd",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-11T13:37:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/hletrd/Ling-3.2-air-Uncensored-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama-cpp",
+      "quantized",
+      "moe",
+      "abliterated"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:48.764435+00:00",
+    "source_ids": [
+      "hletrd/Ling-3.2-air-Uncensored-GGUF"
+    ],
+    "family": "Ling-3.2-air-Uncensored"
+  },
+  {
+    "id": "huggingface:Nanthasit/sakthai-context-0.5b-merged-v8",
+    "name": "sakthai-context-0.5b-merged-v8",
+    "provider": "Nanthasit",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T11:17:35.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Nanthasit/sakthai-context-0.5b-merged-v8",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "qwen2.5"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:48.764492+00:00",
+    "source_ids": [
+      "Nanthasit/sakthai-context-0.5b-merged-v8"
+    ],
+    "family": "sakthai-context-merged-v8"
+  },
+  {
+    "id": "huggingface:audio-cpp/LongCat-AudioDiT2-GGUF",
+    "name": "LongCat-AudioDiT2-GGUF",
+    "provider": "audio-cpp",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-11T00:30:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/audio-cpp/LongCat-AudioDiT2-GGUF",
+    "tags": [
+      "text-to-speech",
+      "audio.cpp",
+      "gguf",
+      "text-to-speech",
+      "en",
+      "zh"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:48.990627+00:00",
+    "source_ids": [
+      "audio-cpp/LongCat-AudioDiT2-GGUF"
+    ],
+    "family": "LongCat-AudioDiT2"
+  },
+  {
+    "id": "huggingface:dbstraffin/Swift-Qwen4-35B-A3B-Radiance",
+    "name": "Swift-Qwen4-35B-A3B-Radiance",
+    "provider": "dbstraffin",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-12T20:31:09.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/dbstraffin/Swift-Qwen4-35B-A3B-Radiance",
+    "tags": [
+      "image-text-to-text",
+      "radiance",
+      "qwen4",
+      "moe",
+      "iqr",
+      "iq2r-v4"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:49.102540+00:00",
+    "source_ids": [
+      "dbstraffin/Swift-Qwen4-35B-A3B-Radiance"
+    ],
+    "family": "Swift-Qwen4-Radiance"
+  },
+  {
+    "id": "huggingface:jamesedit/qwen35-4b-remotion-GGUF",
+    "name": "qwen35-4b-remotion-GGUF",
+    "provider": "jamesedit",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-28T08:04:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/jamesedit/qwen35-4b-remotion-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen3.5",
+      "remotion",
+      "typescript",
+      "tsx"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:49.102682+00:00",
+    "source_ids": [
+      "jamesedit/qwen35-4b-remotion-GGUF"
+    ],
+    "family": "qwen35-remotion"
+  },
+  {
+    "id": "huggingface:RDWLabz/Nitro-35B-A3B-R11",
+    "name": "Nitro-35B-A3B-R11",
+    "provider": "RDWLabz",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T23:13:47.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/RDWLabz/Nitro-35B-A3B-R11",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen4_moe",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:49.102754+00:00",
+    "source_ids": [
+      "RDWLabz/Nitro-35B-A3B-R11"
+    ],
+    "family": "Nitro-R11"
+  },
+  {
+    "id": "huggingface:benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX",
+    "name": "Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX",
+    "provider": "benANONYMOUS",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T21:31:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX",
+    "tags": [
+      "image-text-to-text",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "abliterated",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:49.102781+00:00",
+    "source_ids": [
+      "benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX"
+    ],
+    "family": "Qwen3.8-Flash-Next-Uncensored-.MLX"
+  },
+  {
+    "id": "huggingface:turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
+    "name": "NemoChonk-Nano-95B-A7B-Preview-exl3",
+    "provider": "turboderp",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-18T23:05:07.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
+    "tags": [
+      "image-text-to-text",
+      "exl3",
+      "multimodal",
+      "text-generation",
+      "image-text-to-text",
+      "en"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T23:27:49.102828+00:00",
+    "source_ids": [
+      "turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3"
+    ],
+    "family": "NemoChonk-Nano--exl3"
   }
 ]
