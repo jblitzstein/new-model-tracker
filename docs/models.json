@@ -234525,5 +234525,634 @@
       "master-is-six/Gemma-4-12B-RP-Uncensored-Abliterated-GGUF"
     ],
     "family": "Gemma-4-RP-Uncensored-Abliterated"
+  },
+  {
+    "id": "openrouter:qwen/qwen3-coder-next:tee",
+    "name": "Qwen: Qwen3 Coder Next (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-02-04T00:15:01+00:00",
+    "context_length": 262144,
+    "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+    "url": "https://openrouter.ai/qwen/qwen3-coder-next:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.11,
+      "completion_per_million": 0.8
+    },
+    "first_seen": "2026-12-26T19:56:38.488945+00:00",
+    "source_ids": [
+      "qwen/qwen3-coder-next:tee"
+    ],
+    "family": "Qwen3 Coder Next (TEE)"
+  },
+  {
+    "id": "openrouter:qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-10-06T23:47:56+00:00",
+    "context_length": 262144,
+    "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+    "url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.17,
+      "completion_per_million": 0.65
+    },
+    "first_seen": "2026-12-26T19:56:38.489660+00:00",
+    "source_ids": [
+      "qwen/qwen3-vl-30b-a3b-instruct:tee"
+    ],
+    "family": "Qwen3 VL (TEE)"
+  },
+  {
+    "id": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+    "provider": "Qwen",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-07-29T16:36:05+00:00",
+    "context_length": 262144,
+    "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+    "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.1,
+      "completion_per_million": 0.32
+    },
+    "first_seen": "2026-12-26T19:56:38.490090+00:00",
+    "source_ids": [
+      "qwen/qwen3-30b-a3b-instruct-2507:tee"
+    ],
+    "family": "Qwen3 2507 (TEE)"
+  },
+  {
+    "id": "openrouter:mistralai/mistral-nemo:tee",
+    "name": "Mistral: Mistral Nemo (TEE)",
+    "provider": "Mistral",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2024-07-19T00:00:00+00:00",
+    "context_length": 131072,
+    "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+    "url": "https://openrouter.ai/mistralai/mistral-nemo:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.03,
+      "completion_per_million": 0.03
+    },
+    "first_seen": "2026-12-26T19:56:38.491014+00:00",
+    "source_ids": [
+      "mistralai/mistral-nemo:tee"
+    ],
+    "family": "Mistral Nemo (TEE)"
+  },
+  {
+    "id": "huggingface:smoothovalrock/Inkling-2-Mini-Plato-GGUF",
+    "name": "Inkling-2-Mini-Plato-GGUF",
+    "provider": "smoothovalrock",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-01T11:45:57.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smoothovalrock/Inkling-2-Mini-Plato-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "safetensors",
+      "lmstudio",
+      "ollama",
+      "quantized - gguf - inkling2 - moe - lora - platos-key - tool-use - coding - bfcl"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:38.655863+00:00",
+    "source_ids": [
+      "smoothovalrock/Inkling-2-Mini-Plato-GGUF"
+    ],
+    "family": "Inkling-2-Mini-Plato"
+  },
+  {
+    "id": "huggingface:smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Coding-GGUF",
+    "name": "Nemotron-Cascade-3-30B-A3B-Plato-v1-Coding-GGUF",
+    "provider": "smoothovalrock",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T14:19:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Coding-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "lmstudio",
+      "ollama",
+      "llama.cpp",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:38.655887+00:00",
+    "source_ids": [
+      "smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Coding-GGUF"
+    ],
+    "family": "Nemotron-Cascade-3-Plato-v1-Coding"
+  },
+  {
+    "id": "huggingface:smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Heretic-Uncensored-GGUF",
+    "name": "Nemotron-Cascade-3-30B-A3B-Plato-v1-Heretic-Uncensored-GGUF",
+    "provider": "smoothovalrock",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T14:21:50.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Heretic-Uncensored-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "lmstudio",
+      "ollama",
+      "llama.cpp",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:38.655912+00:00",
+    "source_ids": [
+      "smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Heretic-Uncensored-GGUF"
+    ],
+    "family": "Nemotron-Cascade-3-Plato-v1-Heretic-Uncensored"
+  },
+  {
+    "id": "huggingface:smoothovalrock/Qwen4-35B-A3B-Plato-v5-Coding-GGUF",
+    "name": "Qwen4-35B-A3B-Plato-v5-Coding-GGUF",
+    "provider": "smoothovalrock",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T10:43:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smoothovalrock/Qwen4-35B-A3B-Plato-v5-Coding-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "lmstudio",
+      "ollama",
+      "llama.cpp",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:38.655940+00:00",
+    "source_ids": [
+      "smoothovalrock/Qwen4-35B-A3B-Plato-v5-Coding-GGUF"
+    ],
+    "family": "Qwen4-Plato-v5-Coding"
+  },
+  {
+    "id": "huggingface:smoothovalrock/Qwen4-35B-A3B-Plato-v5-Heretic-Uncensored-GGUF",
+    "name": "Qwen4-35B-A3B-Plato-v5-Heretic-Uncensored-GGUF",
+    "provider": "smoothovalrock",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-17T10:43:28.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smoothovalrock/Qwen4-35B-A3B-Plato-v5-Heretic-Uncensored-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "lmstudio",
+      "ollama",
+      "llama.cpp",
+      "quantized"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:38.655961+00:00",
+    "source_ids": [
+      "smoothovalrock/Qwen4-35B-A3B-Plato-v5-Heretic-Uncensored-GGUF"
+    ],
+    "family": "Qwen4-Plato-v5-Heretic-Uncensored"
+  },
+  {
+    "id": "huggingface:alea-institute/alea-dory-688m-semantic-v1",
+    "name": "alea-dory-688m-semantic-v1",
+    "provider": "alea-institute",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T04:59:52.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/alea-institute/alea-dory-688m-semantic-v1",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "dory",
+      "text-generation",
+      "research"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:38.656095+00:00",
+    "source_ids": [
+      "alea-institute/alea-dory-688m-semantic-v1"
+    ],
+    "family": "alea-dory-688m-semantic-v1"
+  },
+  {
+    "id": "huggingface:FunAudioLLM/Fun-ASR-MLT-Nano-2512",
+    "name": "Fun-ASR-MLT-Nano-2512",
+    "provider": "FunAudioLLM",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-12-15T03:48:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/FunAudioLLM/Fun-ASR-MLT-Nano-2512",
+    "tags": [
+      "automatic-speech-recognition",
+      "funasr",
+      "speech-recognition",
+      "asr",
+      "multilingual",
+      "31-languages"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.244965+00:00",
+    "source_ids": [
+      "FunAudioLLM/Fun-ASR-MLT-Nano-2512"
+    ],
+    "family": "Fun-ASR-MLT-Nano-2512"
+  },
+  {
+    "id": "huggingface:algerian-nlp/EL-ANKA",
+    "name": "EL-ANKA",
+    "provider": "algerian-nlp",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-09-17T13:16:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/algerian-nlp/EL-ANKA",
+    "tags": [
+      "automatic-speech-recognition",
+      "peft",
+      "safetensors",
+      "algerian-nlp",
+      "algerian-darija",
+      "darja"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.245008+00:00",
+    "source_ids": [
+      "algerian-nlp/EL-ANKA"
+    ],
+    "family": "EL-ANKA"
+  },
+  {
+    "id": "huggingface:RagingGirlAI/HexaDragon-32GB-Qwen4-35B-A3B-Chiseled-Snapdragon",
+    "name": "HexaDragon-32GB-Qwen4-35B-A3B-Chiseled-Snapdragon",
+    "provider": "RagingGirlAI",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-20T11:22:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/RagingGirlAI/HexaDragon-32GB-Qwen4-35B-A3B-Chiseled-Snapdragon",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "qwen4",
+      "qwen4_moe",
+      "moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.337690+00:00",
+    "source_ids": [
+      "RagingGirlAI/HexaDragon-32GB-Qwen4-35B-A3B-Chiseled-Snapdragon"
+    ],
+    "family": "HexaDragon-32GB-Qwen4-Chiseled-Snapdragon"
+  },
+  {
+    "id": "huggingface:smoothovalrock/Muse-Glimmer-1.5-30B-Plato-v2-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-Plato-v2-GGUF",
+    "provider": "smoothovalrock",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-20T01:16:40.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/smoothovalrock/Muse-Glimmer-1.5-30B-Plato-v2-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "lmstudio",
+      "ollama",
+      "quantized",
+      "llama.cpp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.337763+00:00",
+    "source_ids": [
+      "smoothovalrock/Muse-Glimmer-1.5-30B-Plato-v2-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5-Plato-v2"
+  },
+  {
+    "id": "huggingface:Youssofal/Qwen3.5-4B-MTPLX-Optimized-Speed",
+    "name": "Qwen3.5-4B-MTPLX-Optimized-Speed",
+    "provider": "Youssofal",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-05-04T04:57:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Youssofal/Qwen3.5-4B-MTPLX-Optimized-Speed",
+    "tags": [
+      "image-text-to-text",
+      "mtplx",
+      "safetensors",
+      "qwen3_5",
+      "mlx",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.337848+00:00",
+    "source_ids": [
+      "Youssofal/Qwen3.5-4B-MTPLX-Optimized-Speed"
+    ],
+    "family": "Qwen3.5-MTPLX-Optimized-Speed"
+  },
+  {
+    "id": "huggingface:Youssofal/Inkling-2-Mini-MTPLX-Optimized-Speed-FP16",
+    "name": "Inkling-2-Mini-MTPLX-Optimized-Speed-FP16",
+    "provider": "Youssofal",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-22T01:12:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Youssofal/Inkling-2-Mini-MTPLX-Optimized-Speed-FP16",
+    "tags": [
+      "image-text-to-text",
+      "mtplx",
+      "safetensors",
+      "inkling2_loop",
+      "mlx",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.337960+00:00",
+    "source_ids": [
+      "Youssofal/Inkling-2-Mini-MTPLX-Optimized-Speed-FP16"
+    ],
+    "family": "Inkling-2-Mini-MTPLX-Optimized-Speed-FP16"
+  },
+  {
+    "id": "huggingface:Youssofal/Inkling-2-Mini-MTPLX-Optimized-Speed",
+    "name": "Inkling-2-Mini-MTPLX-Optimized-Speed",
+    "provider": "Youssofal",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-22T01:08:04.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Youssofal/Inkling-2-Mini-MTPLX-Optimized-Speed",
+    "tags": [
+      "image-text-to-text",
+      "mtplx",
+      "safetensors",
+      "inkling2_loop",
+      "mlx",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.337986+00:00",
+    "source_ids": [
+      "Youssofal/Inkling-2-Mini-MTPLX-Optimized-Speed"
+    ],
+    "family": "Inkling-2-Mini-MTPLX-Optimized-Speed"
+  },
+  {
+    "id": "huggingface:Youssofal/Inkling-2-Mini-MTPLX-Optimized-Quality",
+    "name": "Inkling-2-Mini-MTPLX-Optimized-Quality",
+    "provider": "Youssofal",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-22T01:10:16.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Youssofal/Inkling-2-Mini-MTPLX-Optimized-Quality",
+    "tags": [
+      "image-text-to-text",
+      "mtplx",
+      "safetensors",
+      "inkling2_loop",
+      "mlx",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.338007+00:00",
+    "source_ids": [
+      "Youssofal/Inkling-2-Mini-MTPLX-Optimized-Quality"
+    ],
+    "family": "Inkling-2-Mini-MTPLX-Optimized-Quality"
+  },
+  {
+    "id": "huggingface:Youssofal/Inkling-2-Mini-MTPLX-Bare-Speed",
+    "name": "Inkling-2-Mini-MTPLX-Bare-Speed",
+    "provider": "Youssofal",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-22T01:02:24.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Youssofal/Inkling-2-Mini-MTPLX-Bare-Speed",
+    "tags": [
+      "image-text-to-text",
+      "mtplx",
+      "safetensors",
+      "inkling2_loop",
+      "mlx",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-26T19:56:39.338030+00:00",
+    "source_ids": [
+      "Youssofal/Inkling-2-Mini-MTPLX-Bare-Speed"
+    ],
+    "family": "Inkling-2-Mini-MTPLX-Bare-Speed"
   }
 ]
