@@ -235491,5 +235491,410 @@
       "turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3"
     ],
     "family": "NemoChonk-Nano--exl3"
+  },
+  {
+    "id": "openrouter:deepseek/deepseek-v3.2:tee",
+    "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+    "provider": "DeepSeek",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-12-01T13:10:42+00:00",
+    "context_length": 163840,
+    "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
+    "url": "https://openrouter.ai/deepseek/deepseek-v3.2:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.26,
+      "completion_per_million": 0.42
+    },
+    "first_seen": "2026-12-27T04:37:59.631523+00:00",
+    "source_ids": [
+      "deepseek/deepseek-v3.2:tee"
+    ],
+    "family": "DeepSeek V3.2 (TEE)"
+  },
+  {
+    "id": "huggingface:aryai-Labs/aryai-cyber-flux",
+    "name": "aryai-cyber-flux",
+    "provider": "aryai-Labs",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-09T14:12:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/aryai-Labs/aryai-cyber-flux",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "qwen3_5",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.695248+00:00",
+    "source_ids": [
+      "aryai-Labs/aryai-cyber-flux"
+    ],
+    "family": "aryai-cyber-flux"
+  },
+  {
+    "id": "huggingface:litert-community/Shieldstral-1.0-3B",
+    "name": "Shieldstral-1.0-3B",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-08-10T08:44:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/Shieldstral-1.0-3B",
+    "tags": [
+      "text-generation",
+      "litert-lm",
+      "litert",
+      "safety",
+      "moderation",
+      "guard"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.695297+00:00",
+    "source_ids": [
+      "litert-community/Shieldstral-1.0-3B"
+    ],
+    "family": "Shieldstral-1.0"
+  },
+  {
+    "id": "huggingface:litert-community/Qwen3-4B-Thinking-2507",
+    "name": "Qwen3-4B-Thinking-2507",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-06-27T20:17:33.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/Qwen3-4B-Thinking-2507",
+    "tags": [
+      "text-generation",
+      "litert-lm",
+      "litert",
+      "litertlm",
+      "on-device",
+      "edge"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.695327+00:00",
+    "source_ids": [
+      "litert-community/Qwen3-4B-Thinking-2507"
+    ],
+    "family": "Qwen3--2507"
+  },
+  {
+    "id": "huggingface:litert-community/NVIDIA-Nemotron-3.5-Bolt-E4B",
+    "name": "NVIDIA-Nemotron-3.5-Bolt-E4B",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-26T14:04:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/NVIDIA-Nemotron-3.5-Bolt-E4B",
+    "tags": [
+      "text-generation",
+      "litert-lm",
+      "litert",
+      "litertlm",
+      "on-device",
+      "edge"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.695346+00:00",
+    "source_ids": [
+      "litert-community/NVIDIA-Nemotron-3.5-Bolt-E4B"
+    ],
+    "family": "NVIDIA-Nemotron-3.5-Bolt-E"
+  },
+  {
+    "id": "huggingface:ggml-org/drama-3-GGUF",
+    "name": "drama-3-GGUF",
+    "provider": "ggml-org",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-11-16T00:35:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ggml-org/drama-3-GGUF",
+    "tags": [
+      "text-to-speech",
+      "gguf",
+      "quantized",
+      "text-to-speech",
+      "base_model:fishaudio/drama-3",
+      "base_model:quantized:fishaudio/drama-3"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.881377+00:00",
+    "source_ids": [
+      "ggml-org/drama-3-GGUF"
+    ],
+    "family": "drama-3"
+  },
+  {
+    "id": "huggingface:ktquant/muse-glimmer-1.5-30b-ktq",
+    "name": "muse-glimmer-1.5-30b-ktq",
+    "provider": "ktquant",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T19:38:08.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ktquant/muse-glimmer-1.5-30b-ktq",
+    "tags": [
+      "image-text-to-text",
+      "radiance",
+      "ktq",
+      "ktq-v1",
+      "quantization",
+      "museglimmer"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.977421+00:00",
+    "source_ids": [
+      "ktquant/muse-glimmer-1.5-30b-ktq"
+    ],
+    "family": "muse-glimmer-1.5-ktq"
+  },
+  {
+    "id": "huggingface:Me-Daniel/Muse-Glimmer-1.5-30B-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-GGUF",
+    "provider": "Me-Daniel",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T07:01:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Me-Daniel/Muse-Glimmer-1.5-30B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "quantized",
+      "muse-glimmer",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.977474+00:00",
+    "source_ids": [
+      "Me-Daniel/Muse-Glimmer-1.5-30B-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5"
+  },
+  {
+    "id": "huggingface:STEL-LIUM/Triton-V1.1-GGUF",
+    "name": "Triton-V1.1-GGUF",
+    "provider": "STEL-LIUM",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T23:30:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/STEL-LIUM/Triton-V1.1-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "moe",
+      "agent",
+      "tool-use"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.977542+00:00",
+    "source_ids": [
+      "STEL-LIUM/Triton-V1.1-GGUF"
+    ],
+    "family": "Triton-V1.1"
+  },
+  {
+    "id": "huggingface:litert-community/WeVisOne-VL-2B",
+    "name": "WeVisOne-VL-2B",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-10-25T04:43:42.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/WeVisOne-VL-2B",
+    "tags": [
+      "image-text-to-text",
+      "litert-lm",
+      "tflite",
+      "litert",
+      "litertlm",
+      "on-device"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.977583+00:00",
+    "source_ids": [
+      "litert-community/WeVisOne-VL-2B"
+    ],
+    "family": "WeVisOne-VL"
+  },
+  {
+    "id": "huggingface:litert-community/decider-2b-vision-LiteRT",
+    "name": "decider-2b-vision-LiteRT",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-09-28T22:36:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/decider-2b-vision-LiteRT",
+    "tags": [
+      "image-text-to-text",
+      "litert-lm",
+      "litert",
+      "decision-model",
+      "vision",
+      "structured-output"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.977661+00:00",
+    "source_ids": [
+      "litert-community/decider-2b-vision-LiteRT"
+    ],
+    "family": "decider-vision-LiteRT"
+  },
+  {
+    "id": "huggingface:yangyang686/Qwen4-35B-A3B-abliterated-GSQ-RCO-IQ3_XXS-GGUF",
+    "name": "Qwen4-35B-A3B-abliterated-GSQ-RCO-IQ3_XXS-GGUF",
+    "provider": "yangyang686",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T07:45:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/yangyang686/Qwen4-35B-A3B-abliterated-GSQ-RCO-IQ3_XXS-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen4",
+      "moe",
+      "gsq",
+      "rco"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-27T04:37:59.977693+00:00",
+    "source_ids": [
+      "yangyang686/Qwen4-35B-A3B-abliterated-GSQ-RCO-IQ3_XXS-GGUF"
+    ],
+    "family": "Qwen4-abliterated-GSQ-RCO-IQ3_XXS"
   }
 ]
