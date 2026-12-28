@@ -138,6 +138,39 @@
     "family": "Muse-Glimmer-1.5-NumaroQ"
   },
   {
+    "id": "huggingface:kataguru/Cascade-3-30B-A3B-QuantWise-v3-GGUF",
+    "name": "Cascade-3-30B-A3B-QuantWise-v3-GGUF",
+    "provider": "kataguru",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-26T01:57:17.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kataguru/Cascade-3-30B-A3B-QuantWise-v3-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "quantwise",
+      "quantwise-v3",
+      "gptq",
+      "mixture-of-experts"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:42.625670+00:00",
+    "source_ids": [
+      "kataguru/Cascade-3-30B-A3B-QuantWise-v3-GGUF"
+    ],
+    "family": "Cascade-3-QuantWise-v3"
+  },
+  {
     "id": "huggingface:master-is-six/Gemma-4-12B-RP-Uncensored-Abliterated-GGUF",
     "name": "Gemma-4-12B-RP-Uncensored-Abliterated-GGUF",
     "provider": "master-is-six",
@@ -338,6 +371,41 @@
       "leinops/LTX-2.5-uncensored-v1.1-FP8"
     ],
     "family": "LTX-2.5-uncensored-v1.1-FP8"
+  },
+  {
+    "id": "huggingface:kataguru/Mistral-5-Nano-95B-QuantWise-GGUF",
+    "name": "Mistral-5-Nano-95B-QuantWise-GGUF",
+    "provider": "kataguru",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T11:28:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kataguru/Mistral-5-Nano-95B-QuantWise-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "moe",
+      "quantwise",
+      "zsign",
+      "squared-relu"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:43.282071+00:00",
+    "source_ids": [
+      "kataguru/Mistral-5-Nano-95B-QuantWise-GGUF"
+    ],
+    "family": "Mistral-5-Nano-QuantWise"
   },
   {
     "id": "huggingface:maternion/Muse-Glimmer-1.5-30B-IQ4R-QAT-Radiance",
@@ -916,6 +984,41 @@
     "family": "finerich"
   },
   {
+    "id": "huggingface:ProtonKicker/glm-ocr-gguf-quantizations",
+    "name": "glm-ocr-gguf-quantizations",
+    "provider": "ProtonKicker",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-23T07:10:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ProtonKicker/glm-ocr-gguf-quantizations",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "image-text-to-text",
+      "base_model:zai-org/GLM-OCR",
+      "base_model:quantized:zai-org/GLM-OCR"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:43.282001+00:00",
+    "source_ids": [
+      "ProtonKicker/glm-ocr-gguf-quantizations"
+    ],
+    "family": "glm-ocr--quantizations"
+  },
+  {
     "id": "huggingface:meetara-lab/meetara-rhythm-gguf",
     "name": "meetara-rhythm-gguf",
     "provider": "meetara-lab",
@@ -1363,6 +1466,39 @@
       "L3Digital/Qwen4-35B-A3B-Unbound-v2-Q8_0-Basalt"
     ],
     "family": "Qwen4-Unbound-v2-Q8_0-Basalt"
+  },
+  {
+    "id": "huggingface:entity2260/AetherLoop-4B-Think-GGUF",
+    "name": "AetherLoop-4B-Think-GGUF",
+    "provider": "entity2260",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T14:40:30.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/entity2260/AetherLoop-4B-Think-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "aetherloop",
+      "gemma4",
+      "reasoning"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:42.625794+00:00",
+    "source_ids": [
+      "entity2260/AetherLoop-4B-Think-GGUF"
+    ],
+    "family": "AetherLoop"
   },
   {
     "id": "huggingface:Xylolabs/Qwen-Image-2.1-Turbo-GGUF",
@@ -15181,6 +15317,39 @@
     "family": "Unlimited-Vector"
   },
   {
+    "id": "huggingface:AmSach/Qwen4-35B-A3B-MAPLE-GGUF",
+    "name": "Qwen4-35B-A3B-MAPLE-GGUF",
+    "provider": "AmSach",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-06T05:53:23.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/AmSach/Qwen4-35B-A3B-MAPLE-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "maple",
+      "moe",
+      "mixture-of-experts",
+      "pruning"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:42.625715+00:00",
+    "source_ids": [
+      "AmSach/Qwen4-35B-A3B-MAPLE-GGUF"
+    ],
+    "family": "Qwen4-MAPLE"
+  },
+  {
     "id": "huggingface:karwin7664/VX-P6-Uncensored-FITQ-5.1bpw",
     "name": "VX-P6-Uncensored-FITQ-5.1bpw",
     "provider": "karwin7664",
@@ -23694,41 +23863,6 @@
     "family": "Ternary-Bonsai-2.5-PQ2_0-NInfer-all"
   },
   {
-    "id": "huggingface:netprojects/Qwen3.8-27B-think-pi-adapted-GGUF",
-    "name": "Qwen3.8-27B-think-pi-adapted-GGUF",
-    "provider": "netprojects",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-24T23:14:34.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/netprojects/Qwen3.8-27B-think-pi-adapted-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "llama.cpp",
-      "agents",
-      "coding-agent",
-      "pi"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-28T02:29:55.298912+00:00",
-    "source_ids": [
-      "netprojects/Qwen3.8-27B-think-pi-adapted-GGUF"
-    ],
-    "family": "Qwen3.8--pi-adapted"
-  },
-  {
     "id": "huggingface:TRACCERR/Qwen3-VL-8B-Instruct-Cuneiform-v4",
     "name": "Qwen3-VL-8B-Instruct-Cuneiform-v4",
     "provider": "TRACCERR",
@@ -25094,41 +25228,6 @@
       "mr-andrey-isachenko/Tenet-32B-Qwen3-Unslop-v2"
     ],
     "family": "Tenet-Qwen3-Unslop-v2"
-  },
-  {
-    "id": "huggingface:netprojects/Qwen3.8-27B-super-adapter-GGUF",
-    "name": "Qwen3.8-27B-super-adapter-GGUF",
-    "provider": "netprojects",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T07:44:01.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/netprojects/Qwen3.8-27B-super-adapter-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "llama.cpp",
-      "agents",
-      "coding-agent",
-      "pi"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-28T02:29:55.299070+00:00",
-    "source_ids": [
-      "netprojects/Qwen3.8-27B-super-adapter-GGUF"
-    ],
-    "family": "Qwen3.8-super-adapter"
   },
   {
     "id": "huggingface:WarlaxZ/Inkling-2-Mini-NInfer-V100",
@@ -28775,6 +28874,39 @@
     "family": "OCRia-nano"
   },
   {
+    "id": "huggingface:gassser/ago-gpt-oss-20b-stem-v2",
+    "name": "ago-gpt-oss-20b-stem-v2",
+    "provider": "gassser",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-03T15:40:52.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/gassser/ago-gpt-oss-20b-stem-v2",
+    "tags": [
+      "text-generation",
+      "peft",
+      "safetensors",
+      "gguf",
+      "base_model:adapter:unsloth/gpt-oss-20b-unsloth-bnb-4bit",
+      "lora"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:42.625616+00:00",
+    "source_ids": [
+      "gassser/ago-gpt-oss-20b-stem-v2"
+    ],
+    "family": "ago-gpt-oss-stem-v2"
+  },
+  {
     "id": "huggingface:mradermacher/KrynexAI-1.5-250M-Instruct-Mobile-GGUF",
     "name": "KrynexAI-1.5-250M-Instruct-Mobile-GGUF",
     "provider": "mradermacher",
@@ -28976,39 +29108,6 @@
       "orcarouter/Mistral-Large-4-1T-A52B-GGUF"
     ],
     "family": "Mistral-Large-4-1T-A"
-  },
-  {
-    "id": "huggingface:nkthebass/tinybrainbot-360m-a75m-v5.1-base",
-    "name": "tinybrainbot-360m-a75m-v5.1-base",
-    "provider": "nkthebass",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-10-31T17:27:17.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/nkthebass/tinybrainbot-360m-a75m-v5.1-base",
-    "tags": [
-      "text-generation",
-      "transformers",
-      "safetensors",
-      "gguf",
-      "mixtral",
-      "text-generation"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-28T02:29:54.992208+00:00",
-    "source_ids": [
-      "nkthebass/tinybrainbot-360m-a75m-v5.1-base"
-    ],
-    "family": "tinybrainbot-360m-a75m-v5.1"
   },
   {
     "id": "huggingface:srmortal/SilentVision-4B",
@@ -30420,6 +30519,40 @@
     "family": "manga-ocr-charspot-small"
   },
   {
+    "id": "huggingface:off-grid-ai/Video-Companions-GGUF",
+    "name": "Video-Companions-GGUF",
+    "provider": "off-grid-ai",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-10-21T04:08:59.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/off-grid-ai/Video-Companions-GGUF",
+    "tags": [
+      "text-to-video",
+      "gguf",
+      "stable-diffusion.cpp",
+      "text-encoder",
+      "vae",
+      "video-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:42.910548+00:00",
+    "source_ids": [
+      "off-grid-ai/Video-Companions-GGUF"
+    ],
+    "family": "Video-Companions"
+  },
+  {
     "id": "huggingface:Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8",
     "name": "Irodori-TTS-v4.1-Small-MF-ONNX-int8",
     "provider": "Ryoppi",
@@ -30452,40 +30585,6 @@
       "Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8"
     ],
     "family": "Irodori-TTS-v4.1-Small-MF-ONNX-int8"
-  },
-  {
-    "id": "huggingface:Harsha001/Drama-3-ROCmFPX-GGUF",
-    "name": "Drama-3-ROCmFPX-GGUF",
-    "provider": "Harsha001",
-    "source": "huggingface",
-    "modality": [
-      "audio",
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "audio"
-    ],
-    "release_date": "2026-10-19T23:58:34.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/Harsha001/Drama-3-ROCmFPX-GGUF",
-    "tags": [
-      "text-to-speech",
-      "gguf",
-      "rocmfpx",
-      "rocmfp4",
-      "amd",
-      "rocm"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-28T02:29:55.201377+00:00",
-    "source_ids": [
-      "Harsha001/Drama-3-ROCmFPX-GGUF"
-    ],
-    "family": "Drama-3-ROCmFPX"
   },
   {
     "id": "huggingface:raj7676/ivy-dictation",
@@ -35809,6 +35908,40 @@
       "trl-internal-testing/tiny-Idefics2ForConditionalGeneration"
     ],
     "family": "tiny-Idefics2ForConditionalGeneration"
+  },
+  {
+    "id": "huggingface:onnx-community/whisper-large-v3-turbo",
+    "name": "whisper-large-v3-turbo",
+    "provider": "onnx-community",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2024-10-01T09:33:07.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/onnx-community/whisper-large-v3-turbo",
+    "tags": [
+      "automatic-speech-recognition",
+      "transformers.js",
+      "onnx",
+      "whisper",
+      "automatic-speech-recognition",
+      "base_model:openai/whisper-large-v3-turbo"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-28T04:59:43.177380+00:00",
+    "source_ids": [
+      "onnx-community/whisper-large-v3-turbo"
+    ],
+    "family": "whisper-large-v3-turbo"
   },
   {
     "id": "huggingface:sarahai/uzbek-stt-3",
