@@ -170,6 +170,39 @@
     "family": "Qwen4-IQ2_S-EXL3-magma"
   },
   {
+    "id": "huggingface:FP8Enjoyer/Agent-Venus-35B-A3B-Basalt",
+    "name": "Agent-Venus-35B-A3B-Basalt",
+    "provider": "FP8Enjoyer",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-27T07:03:14.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/FP8Enjoyer/Agent-Venus-35B-A3B-Basalt",
+    "tags": [
+      "text-generation",
+      "basalt",
+      "qwen4",
+      "agent-venus",
+      "quantized",
+      "nvfp4"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-30T05:12:38.076101+00:00",
+    "source_ids": [
+      "FP8Enjoyer/Agent-Venus-35B-A3B-Basalt"
+    ],
+    "family": "Agent-Venus-Basalt"
+  },
+  {
     "id": "huggingface:strangelab/Cohere-Transcribe-2.0-Voxtype-GGUF",
     "name": "Cohere-Transcribe-2.0-Voxtype-GGUF",
     "provider": "strangelab",
@@ -2524,6 +2557,40 @@
       "oblitai/Oblit-35B-A3B-v1.1"
     ],
     "family": "Oblit-v1.1"
+  },
+  {
+    "id": "huggingface:getwavery/cohere-transcribe-gguf",
+    "name": "cohere-transcribe-gguf",
+    "provider": "getwavery",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T01:05:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/getwavery/cohere-transcribe-gguf",
+    "tags": [
+      "automatic-speech-recognition",
+      "transcribe.cpp",
+      "gguf",
+      "cohere",
+      "automatic-speech-recognition",
+      "base_model:CohereLabs/cohere-transcribe-2.0"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-30T05:12:38.686381+00:00",
+    "source_ids": [
+      "getwavery/cohere-transcribe-gguf"
+    ],
+    "family": "cohere-transcribe"
   },
   {
     "id": "huggingface:oblitai/Oblit-35B-A3B",
@@ -10552,6 +10619,41 @@
     "family": "Datanito-OSS-1"
   },
   {
+    "id": "huggingface:Martin1255/Swift-Qwen4-35B-A3B-IQR-Radiance",
+    "name": "Swift-Qwen4-35B-A3B-IQR-Radiance",
+    "provider": "Martin1255",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-13T17:22:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Martin1255/Swift-Qwen4-35B-A3B-IQR-Radiance",
+    "tags": [
+      "image-text-to-text",
+      "radiance",
+      "rocm",
+      "amd",
+      "rdna4",
+      "gfx1200"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-30T05:12:38.845790+00:00",
+    "source_ids": [
+      "Martin1255/Swift-Qwen4-35B-A3B-IQR-Radiance"
+    ],
+    "family": "Swift-Qwen4-IQR-Radiance"
+  },
+  {
     "id": "huggingface:meetpatel008/TinyLily-9B",
     "name": "TinyLily-9B",
     "provider": "meetpatel008",
@@ -14893,6 +14995,41 @@
       "SweetSmile/MiniMax-H3-Hybrid-sweetsmile-LoRA"
     ],
     "family": "MiniMax-H3-Hybrid-sweetsmile-LoRA"
+  },
+  {
+    "id": "huggingface:ambitionmagician/qwen3vl-235b-primer",
+    "name": "qwen3vl-235b-primer",
+    "provider": "ambitionmagician",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T15:36:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ambitionmagician/qwen3vl-235b-primer",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "quantized",
+      "shrinking-giants",
+      "qwen3-vl",
+      "llama.cpp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-30T05:12:38.845700+00:00",
+    "source_ids": [
+      "ambitionmagician/qwen3vl-235b-primer"
+    ],
+    "family": "qwen3vl-primer"
   },
   {
     "id": "huggingface:crlgilibn/Qwen4-35B-A3B-SD4_256-GGUF",
@@ -19862,6 +19999,41 @@
       "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF"
     ],
     "family": "Qwen4-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO"
+  },
+  {
+    "id": "huggingface:DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+    "name": "Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+    "provider": "DavidAU",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T05:56:03.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "Mixture of Experts",
+      "MOE",
+      "Qwen4",
+      "qwen4_moe"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-30T05:12:38.845744+00:00",
+    "source_ids": [
+      "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF"
+    ],
+    "family": "Qwen4-Turbo-Brilliance-V2.0-200x-NEO"
   },
   {
     "id": "huggingface:RoundRobin237/Gemma4-26B-A4B-Heretic-ARA-GSQ-RCO",
@@ -25166,39 +25338,6 @@
     "family": "Chotu-TTS-v0.3"
   },
   {
-    "id": "huggingface:SZLHOLDINGS/A11OY-MINI",
-    "name": "A11OY-MINI",
-    "provider": "SZLHOLDINGS",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-26T03:41:38.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/SZLHOLDINGS/A11OY-MINI",
-    "tags": [
-      "text-generation",
-      "peft",
-      "safetensors",
-      "text-generation",
-      "license:apache-2.0",
-      "region:us"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-30T01:48:39.160288+00:00",
-    "source_ids": [
-      "SZLHOLDINGS/A11OY-MINI"
-    ],
-    "family": "A11OY-MINI"
-  },
-  {
     "id": "huggingface:mradermacher/RadarMind-3B-GGUF",
     "name": "RadarMind-3B-GGUF",
     "provider": "mradermacher",
@@ -26728,39 +26867,6 @@
     "family": "Inkling-2-Mini"
   },
   {
-    "id": "huggingface:ai-sage/GigaChat4-708B-A41B-GGUF",
-    "name": "GigaChat4-708B-A41B-GGUF",
-    "provider": "ai-sage",
-    "source": "huggingface",
-    "modality": [
-      "text"
-    ],
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T21:32:45.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B-GGUF",
-    "tags": [
-      "text-generation",
-      "gguf",
-      "gigachat4",
-      "instruct",
-      "moe",
-      "multilingual"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-30T01:48:39.160262+00:00",
-    "source_ids": [
-      "ai-sage/GigaChat4-708B-A41B-GGUF"
-    ],
-    "family": "GigaChat4"
-  },
-  {
     "id": "huggingface:Mikhailo/mova-tts",
     "name": "mova-tts",
     "provider": "Mikhailo",
@@ -26863,76 +26969,6 @@
     "family": "Tenet-Qwen3-Unslop-v2"
   },
   {
-    "id": "huggingface:IsValorum/Inkling-2-Mini-Abliterated-APEX-I-NanoPlus-V2.1-GGUF",
-    "name": "Inkling-2-Mini-Abliterated-APEX-I-NanoPlus-V2.1-GGUF",
-    "provider": "IsValorum",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T05:16:03.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/IsValorum/Inkling-2-Mini-Abliterated-APEX-I-NanoPlus-V2.1-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "llama.cpp",
-      "quantized",
-      "apex",
-      "val-apex"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-30T01:48:39.444990+00:00",
-    "source_ids": [
-      "IsValorum/Inkling-2-Mini-Abliterated-APEX-I-NanoPlus-V2.1-GGUF"
-    ],
-    "family": "Inkling-2-Mini-Abliterated-APEX-I-NanoPlus-V2.1"
-  },
-  {
-    "id": "huggingface:IsValorum/Inkling-2-Mini-Abliterated-APEX-I-MiniPlus-V2.1-GGUF",
-    "name": "Inkling-2-Mini-Abliterated-APEX-I-MiniPlus-V2.1-GGUF",
-    "provider": "IsValorum",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T05:08:53.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/IsValorum/Inkling-2-Mini-Abliterated-APEX-I-MiniPlus-V2.1-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "llama.cpp",
-      "quantized",
-      "apex",
-      "val-apex"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-30T01:48:39.444966+00:00",
-    "source_ids": [
-      "IsValorum/Inkling-2-Mini-Abliterated-APEX-I-MiniPlus-V2.1-GGUF"
-    ],
-    "family": "Inkling-2-Mini-Abliterated-APEX-I-MiniPlus-V2.1"
-  },
-  {
     "id": "huggingface:vanshnawander/sapc2-streaming-asr-models",
     "name": "sapc2-streaming-asr-models",
     "provider": "vanshnawander",
@@ -27029,76 +27065,6 @@
       "thinkingmachines/inkling-2-mini:tee"
     ],
     "family": "Inkling 2 Mini (TEE)"
-  },
-  {
-    "id": "huggingface:IsValorum/Inkling-2-Mini-APEX-I-NanoPlus-V2.1-GGUF",
-    "name": "Inkling-2-Mini-APEX-I-NanoPlus-V2.1-GGUF",
-    "provider": "IsValorum",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T01:37:30.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/IsValorum/Inkling-2-Mini-APEX-I-NanoPlus-V2.1-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "llama.cpp",
-      "quantized",
-      "apex",
-      "val-apex"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-30T01:48:39.444918+00:00",
-    "source_ids": [
-      "IsValorum/Inkling-2-Mini-APEX-I-NanoPlus-V2.1-GGUF"
-    ],
-    "family": "Inkling-2-Mini-APEX-I-NanoPlus-V2.1"
-  },
-  {
-    "id": "huggingface:IsValorum/Inkling-2-Mini-APEX-I-MiniPlus-V2.1-GGUF",
-    "name": "Inkling-2-Mini-APEX-I-MiniPlus-V2.1-GGUF",
-    "provider": "IsValorum",
-    "source": "huggingface",
-    "modality": [
-      "image",
-      "text"
-    ],
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "release_date": "2026-11-21T01:30:52.000Z",
-    "context_length": null,
-    "description": "",
-    "url": "https://huggingface.co/IsValorum/Inkling-2-Mini-APEX-I-MiniPlus-V2.1-GGUF",
-    "tags": [
-      "image-text-to-text",
-      "gguf",
-      "llama.cpp",
-      "quantized",
-      "apex",
-      "val-apex"
-    ],
-    "pricing": null,
-    "first_seen": "2026-11-30T01:48:39.444943+00:00",
-    "source_ids": [
-      "IsValorum/Inkling-2-Mini-APEX-I-MiniPlus-V2.1-GGUF"
-    ],
-    "family": "Inkling-2-Mini-APEX-I-MiniPlus-V2.1"
   },
   {
     "id": "huggingface:mr-andrey-isachenko/Tenet-14B-Qwen3-Unslop-v2",
@@ -34212,6 +34178,40 @@
       "Youssofal/Qwen3.6-27B-MTPLX-Optimized-Speed-V2"
     ],
     "family": "Qwen3.6-MTPLX-Optimized-Speed-V2"
+  },
+  {
+    "id": "huggingface:beycanai/qwen-image-2512-realism",
+    "name": "qwen-image-2512-realism",
+    "provider": "beycanai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "release_date": "2026-07-31T05:56:25.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/beycanai/qwen-image-2512-realism",
+    "tags": [
+      "text-to-image",
+      "diffusion-single-file",
+      "comfyui",
+      "text-to-image",
+      "realism",
+      "lora-merge"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-30T05:12:38.184764+00:00",
+    "source_ids": [
+      "beycanai/qwen-image-2512-realism"
+    ],
+    "family": "qwen-image-2512-realism"
   },
   {
     "id": "huggingface:FunAudioLLM/Fun-ASR-Nano-2512-GGUF",
