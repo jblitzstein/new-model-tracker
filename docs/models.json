@@ -241542,5 +241542,612 @@
       "raymerjacque/Electra-Micro-Q4_K_M-GGUF"
     ],
     "family": "Electra-Micro-Q4_K_M"
+  },
+  {
+    "id": "openrouter:z-ai/glm-5.4:tee",
+    "name": "Z.ai: GLM 5.4 (TEE)",
+    "provider": "Zhipu AI",
+    "source": "openrouter",
+    "modality": [
+      "image",
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-02T04:47:16+00:00",
+    "context_length": 262144,
+    "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+    "url": "https://openrouter.ai/z-ai/glm-5.4:tee",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 1.4,
+      "completion_per_million": 4.4
+    },
+    "first_seen": "2026-12-31T16:00:20.486566+00:00",
+    "source_ids": [
+      "z-ai/glm-5.4:tee"
+    ],
+    "family": "GLM 5.4 (TEE)"
+  },
+  {
+    "id": "huggingface:litert-community/Nemotron-Labs-Cascade-3-30B-A3B",
+    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "provider": "litert-community",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-21T10:13:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/litert-community/Nemotron-Labs-Cascade-3-30B-A3B",
+    "tags": [
+      "text-generation",
+      "litert-lm",
+      "litertlm",
+      "nemotron",
+      "mamba2",
+      "hybrid"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622040+00:00",
+    "source_ids": [
+      "litert-community/Nemotron-Labs-Cascade-3-30B-A3B"
+    ],
+    "family": "Nemotron-Labs-Cascade-3"
+  },
+  {
+    "id": "huggingface:rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix",
+    "name": "Qwen4-35B-A3B-GGUF-noimatrix",
+    "provider": "rafikiaos",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-12T05:39:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "no-imatrix",
+      "text-only"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622064+00:00",
+    "source_ids": [
+      "rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix"
+    ],
+    "family": "Qwen4--noimatrix"
+  },
+  {
+    "id": "huggingface:rafikiaos/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "name": "Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "provider": "rafikiaos",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T14:06:58.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/rafikiaos/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "no-imatrix",
+      "text-only"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622083+00:00",
+    "source_ids": [
+      "rafikiaos/Nemotron-Labs-Cascade-3-30B-A3B-GGUF"
+    ],
+    "family": "Nemotron-Labs-Cascade-3"
+  },
+  {
+    "id": "huggingface:rafikiaos/Muse-Glimmer-1.5-30B-Q8_0-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-Q8_0-GGUF",
+    "provider": "rafikiaos",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T17:39:38.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/rafikiaos/Muse-Glimmer-1.5-30B-Q8_0-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "no-imatrix",
+      "text-only"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622103+00:00",
+    "source_ids": [
+      "rafikiaos/Muse-Glimmer-1.5-30B-Q8_0-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5-Q8_0"
+  },
+  {
+    "id": "huggingface:rafikiaos/Ling-3.2-air-Q4_K_M-GGUF",
+    "name": "Ling-3.2-air-Q4_K_M-GGUF",
+    "provider": "rafikiaos",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-25T17:49:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/rafikiaos/Ling-3.2-air-Q4_K_M-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "no-imatrix",
+      "text-only"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622122+00:00",
+    "source_ids": [
+      "rafikiaos/Ling-3.2-air-Q4_K_M-GGUF"
+    ],
+    "family": "Ling-3.2-air-Q4_K_M"
+  },
+  {
+    "id": "huggingface:san-digital/Qwen3.8-Flash-Next-DFlash2",
+    "name": "Qwen3.8-Flash-Next-DFlash2",
+    "provider": "san-digital",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-15T15:05:39.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/san-digital/Qwen3.8-Flash-Next-DFlash2",
+    "tags": [
+      "text-generation",
+      "safetensors",
+      "qwen3",
+      "speculative-decoding",
+      "dflash2",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622159+00:00",
+    "source_ids": [
+      "san-digital/Qwen3.8-Flash-Next-DFlash2"
+    ],
+    "family": "Qwen3.8-Flash-Next-DFlash2"
+  },
+  {
+    "id": "huggingface:san-digital/Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF",
+    "name": "Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF",
+    "provider": "san-digital",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-13T12:26:32.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/san-digital/Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "apple-silicon",
+      "metal",
+      "tokspur",
+      "qwen3.8-flash-next"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622176+00:00",
+    "source_ids": [
+      "san-digital/Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF"
+    ],
+    "family": "Qwen3.8-Flash-Next-Q4_K-Tokspur"
+  },
+  {
+    "id": "huggingface:zephyr-m/saltic-coder",
+    "name": "saltic-coder",
+    "provider": "zephyr-m",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-21T17:11:20.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/zephyr-m/saltic-coder",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "safetensors",
+      "saltic",
+      "code",
+      "code-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622223+00:00",
+    "source_ids": [
+      "zephyr-m/saltic-coder"
+    ],
+    "family": "saltic-coder"
+  },
+  {
+    "id": "huggingface:tablinum/Moon-Beam-8B-A1B-NPU",
+    "name": "Moon-Beam-8B-A1B-NPU",
+    "provider": "tablinum",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-25T03:37:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/tablinum/Moon-Beam-8B-A1B-NPU",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "tablinum",
+      "engram",
+      "moon-beam",
+      "ling"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.622252+00:00",
+    "source_ids": [
+      "tablinum/Moon-Beam-8B-A1B-NPU"
+    ],
+    "family": "Moon-Beam-NPU"
+  },
+  {
+    "id": "huggingface:mradermacher/Nanonets-OCR2-3B-GGUF",
+    "name": "Nanonets-OCR2-3B-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-10-14T00:13:48.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/Nanonets-OCR2-3B-GGUF",
+    "tags": [
+      "image-to-text",
+      "transformers",
+      "gguf",
+      "OCR",
+      "image-to-text",
+      "pdf2markdown"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.854823+00:00",
+    "source_ids": [
+      "mradermacher/Nanonets-OCR2-3B-GGUF"
+    ],
+    "family": "Nanonets-OCR2"
+  },
+  {
+    "id": "huggingface:Gautam6/Video",
+    "name": "Video",
+    "provider": "Gautam6",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-12-17T08:36:37.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Gautam6/Video",
+    "tags": [
+      "text-to-video",
+      "diffusers",
+      "safetensors",
+      "gguf",
+      "text-to-video",
+      "en"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:20.967368+00:00",
+    "source_ids": [
+      "Gautam6/Video"
+    ],
+    "family": "Video"
+  },
+  {
+    "id": "huggingface:kevinzhow/mili-tts",
+    "name": "mili-tts",
+    "provider": "kevinzhow",
+    "source": "huggingface",
+    "modality": [
+      "audio",
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "audio"
+    ],
+    "release_date": "2026-12-28T11:55:02.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/kevinzhow/mili-tts",
+    "tags": [
+      "text-to-speech",
+      "safetensors",
+      "gguf",
+      "text-to-speech",
+      "tts",
+      "mandarin"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:21.202567+00:00",
+    "source_ids": [
+      "kevinzhow/mili-tts"
+    ],
+    "family": "mili-tts"
+  },
+  {
+    "id": "huggingface:florian862-art/Qwen4-35B-A3B-STQ-Basalt",
+    "name": "Qwen4-35B-A3B-STQ-Basalt",
+    "provider": "florian862-art",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-08T01:33:00.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt",
+    "tags": [
+      "image-text-to-text",
+      "basalt",
+      "qwen4",
+      "qwen4exp",
+      "stq",
+      "trellis"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:21.447633+00:00",
+    "source_ids": [
+      "florian862-art/Qwen4-35B-A3B-STQ-Basalt"
+    ],
+    "family": "Qwen4-STQ-Basalt"
+  },
+  {
+    "id": "huggingface:Me-Daniel/Qwen4-35B-A3B-GGUF",
+    "name": "Qwen4-35B-A3B-GGUF",
+    "provider": "Me-Daniel",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-04T08:05:34.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Me-Daniel/Qwen4-35B-A3B-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "llama.cpp",
+      "gguf",
+      "quantized",
+      "qwen4",
+      "apple-silicon"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:21.447702+00:00",
+    "source_ids": [
+      "Me-Daniel/Qwen4-35B-A3B-GGUF"
+    ],
+    "family": "Qwen4"
+  },
+  {
+    "id": "huggingface:akumaburn/Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF",
+    "provider": "akumaburn",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-27T17:35:26.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/akumaburn/Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "muse-glimmer",
+      "libershift",
+      "abliterated",
+      "uncensored"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:21.447761+00:00",
+    "source_ids": [
+      "akumaburn/Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5-LiberShift-MACaQ"
+  },
+  {
+    "id": "huggingface:Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+    "name": "Inkling-2-Mini-Metal-GGUF",
+    "provider": "Me-Daniel",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-21T21:07:51.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "inkling2_loop",
+      "apple-silicon",
+      "cuda"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:21.447809+00:00",
+    "source_ids": [
+      "Me-Daniel/Inkling-2-Mini-Metal-GGUF"
+    ],
+    "family": "Inkling-2-Mini-Metal"
+  },
+  {
+    "id": "huggingface:Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
+    "provider": "Ash-Eriga",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-29T18:38:18.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "muse-glimmer",
+      "reasoning",
+      "thinkingless",
+      "llama.cpp"
+    ],
+    "pricing": null,
+    "first_seen": "2026-12-31T16:00:21.447828+00:00",
+    "source_ids": [
+      "Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5-Thinkingless"
   }
 ]
