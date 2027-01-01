@@ -1,5 +1,69 @@
 [
   {
+    "id": "openrouter:river/river-1-base",
+    "name": "River: River-1 Base",
+    "provider": "river",
+    "source": "openrouter",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2027-01-01T13:53:18+00:00",
+    "context_length": 1048576,
+    "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+    "url": "https://openrouter.ai/river/river-1-base",
+    "tags": [],
+    "pricing": {
+      "prompt_per_million": 0.5,
+      "completion_per_million": 2.5
+    },
+    "first_seen": "2027-01-01T21:58:33.406418+00:00",
+    "source_ids": [
+      "river/river-1-base"
+    ],
+    "family": "River-1"
+  },
+  {
+    "id": "huggingface:nexus-syntegra/Qwen4-35B-A3B-DoomQuant-GGUF",
+    "name": "Qwen4-35B-A3B-DoomQuant-GGUF",
+    "provider": "nexus-syntegra",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-30T22:42:31.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/nexus-syntegra/Qwen4-35B-A3B-DoomQuant-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "quantized",
+      "doomquant",
+      "qwen4_moe"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:34.251957+00:00",
+    "source_ids": [
+      "nexus-syntegra/Qwen4-35B-A3B-DoomQuant-GGUF"
+    ],
+    "family": "Qwen4-DoomQuant"
+  },
+  {
     "id": "huggingface:ByteDance/DreamLite2",
     "name": "DreamLite2",
     "provider": "ByteDance",
@@ -102,6 +166,74 @@
     "family": "MiniMax-H3-Video-Uncensored-.MLX"
   },
   {
+    "id": "huggingface:ao1607/Muse-Glimmer-1.5-30B-DFlash2-JA-Wani",
+    "name": "Muse-Glimmer-1.5-30B-DFlash2-JA-Wani",
+    "provider": "ao1607",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-29T18:47:21.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/ao1607/Muse-Glimmer-1.5-30B-DFlash2-JA-Wani",
+    "tags": [
+      "text-generation",
+      "gguf",
+      "safetensors",
+      "llama.cpp",
+      "muse-glimmer",
+      "muse-glimmer-1.5"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:33.557038+00:00",
+    "source_ids": [
+      "ao1607/Muse-Glimmer-1.5-30B-DFlash2-JA-Wani"
+    ],
+    "family": "Muse-Glimmer-1.5-DFlash2-JA-Wani"
+  },
+  {
+    "id": "huggingface:abacusai/Smaug-gemma-4-31B-it-faithful-GGUF",
+    "name": "Smaug-gemma-4-31B-it-faithful-GGUF",
+    "provider": "abacusai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-29T18:46:41.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "dial",
+      "abacusai",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:34.251719+00:00",
+    "source_ids": [
+      "abacusai/Smaug-gemma-4-31B-it-faithful-GGUF"
+    ],
+    "family": "Smaug-gemma-4-it-faithful"
+  },
+  {
     "id": "huggingface:Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
     "name": "Muse-Glimmer-1.5-30B-Thinkingless-GGUF",
     "provider": "Ash-Eriga",
@@ -135,6 +267,41 @@
       "Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless-GGUF"
     ],
     "family": "Muse-Glimmer-1.5-Thinkingless"
+  },
+  {
+    "id": "huggingface:abacusai/Smaug-Qwen4-35B-A3B-Faithful-GGUF",
+    "name": "Smaug-Qwen4-35B-A3B-Faithful-GGUF",
+    "provider": "abacusai",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-29T17:46:56.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/abacusai/Smaug-Qwen4-35B-A3B-Faithful-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "dial",
+      "abacusai",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:34.251853+00:00",
+    "source_ids": [
+      "abacusai/Smaug-Qwen4-35B-A3B-Faithful-GGUF"
+    ],
+    "family": "Smaug-Qwen4-Faithful"
   },
   {
     "id": "huggingface:huaxel/TinyASR-GGUF",
@@ -1704,6 +1871,41 @@
     "family": "Sakura-Agent-Venus-TQ"
   },
   {
+    "id": "huggingface:yuuns/Qwen4-35B-A3B-GSQ-RCO-Basalt",
+    "name": "Qwen4-35B-A3B-GSQ-RCO-Basalt",
+    "provider": "yuuns",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-24T19:10:27.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/yuuns/Qwen4-35B-A3B-GSQ-RCO-Basalt",
+    "tags": [
+      "image-text-to-text",
+      "basalt",
+      "gsq",
+      "rco",
+      "dflash",
+      "image-text-to-text"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:34.251817+00:00",
+    "source_ids": [
+      "yuuns/Qwen4-35B-A3B-GSQ-RCO-Basalt"
+    ],
+    "family": "Qwen4-GSQ-RCO-Basalt"
+  },
+  {
     "id": "huggingface:huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
     "name": "Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
     "provider": "huihui-ai",
@@ -2868,6 +3070,41 @@
       "nokkela-ai/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
     ],
     "family": "Muse-Glimmer-1.5-GSQ-RCO"
+  },
+  {
+    "id": "huggingface:laravi/Muse-Glimmer-1.5-30B-Abliterated-IQ2_M-GGUF",
+    "name": "Muse-Glimmer-1.5-30B-Abliterated-IQ2_M-GGUF",
+    "provider": "laravi",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-22T16:35:46.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/laravi/Muse-Glimmer-1.5-30B-Abliterated-IQ2_M-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "llama.cpp",
+      "muse-glimmer",
+      "muse-glimmer-1.5",
+      "dflash"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:34.251921+00:00",
+    "source_ids": [
+      "laravi/Muse-Glimmer-1.5-30B-Abliterated-IQ2_M-GGUF"
+    ],
+    "family": "Muse-Glimmer-1.5-Abliterated-IQ2_M"
   },
   {
     "id": "huggingface:L3Digital/Qwen4-35B-A3B-Unbound-v2-Q8_0-Basalt",
@@ -4637,6 +4874,40 @@
     "family": "nemochonk-nano--uncensored-ktq"
   },
   {
+    "id": "huggingface:sand-ai/MAGI-2",
+    "name": "MAGI-2",
+    "provider": "sand-ai",
+    "source": "huggingface",
+    "modality": [
+      "text",
+      "video"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "video"
+    ],
+    "release_date": "2026-12-20T10:55:29.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/sand-ai/MAGI-2",
+    "tags": [
+      "text-to-video",
+      "magi-2",
+      "safetensors",
+      "video-generation",
+      "audio-generation",
+      "text-to-video"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:33.857074+00:00",
+    "source_ids": [
+      "sand-ai/MAGI-2"
+    ],
+    "family": "MAGI-2"
+  },
+  {
     "id": "huggingface:L3Digital/Muse-Glimmer-1.5-30B-Heretic-NVFP4-Basalt",
     "name": "Muse-Glimmer-1.5-30B-Heretic-NVFP4-Basalt",
     "provider": "L3Digital",
@@ -5564,6 +5835,39 @@
       "0xref/NemoChonk-Nano-95B-A7B-Preview-FiskQ-GGUF"
     ],
     "family": "NemoChonk-Nano--FiskQ"
+  },
+  {
+    "id": "huggingface:NeuralNexim/tamil-mathirai-small",
+    "name": "tamil-mathirai-small",
+    "provider": "NeuralNexim",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-19T10:23:29.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/NeuralNexim/tamil-mathirai-small",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "gguf",
+      "llama",
+      "text-generation"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:33.557007+00:00",
+    "source_ids": [
+      "NeuralNexim/tamil-mathirai-small"
+    ],
+    "family": "tamil-mathirai-small"
   },
   {
     "id": "huggingface:jamescaden/DudZ-DreamShaper-8",
@@ -14744,6 +15048,41 @@
       "Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF"
     ],
     "family": "Qwen4-Pi-Agent-v4-Mixed"
+  },
+  {
+    "id": "huggingface:Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF",
+    "name": "Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF",
+    "provider": "Yanyun233",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-12-11T04:59:54.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF",
+    "tags": [
+      "image-text-to-text",
+      "gguf",
+      "qwen4",
+      "qwen4exp",
+      "moe",
+      "strata"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:34.251992+00:00",
+    "source_ids": [
+      "Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF"
+    ],
+    "family": "Qwen4-Pi-Agent-v5-Mixed"
   },
   {
     "id": "huggingface:ACE-Music/ACE-Music-V1-Flash",
@@ -25949,6 +26288,39 @@
       "Helives/MOSS-Image-heal-8-Step-Turbo-LoRA"
     ],
     "family": "MOSS-Image-heal-8-Step-Turbo-LoRA"
+  },
+  {
+    "id": "huggingface:Nanthasit/sakthai-context-0.5b-merged-v3",
+    "name": "sakthai-context-0.5b-merged-v3",
+    "provider": "Nanthasit",
+    "source": "huggingface",
+    "modality": [
+      "text"
+    ],
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2026-11-29T05:33:43.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/Nanthasit/sakthai-context-0.5b-merged-v3",
+    "tags": [
+      "text-generation",
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "sakthai"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:33.556966+00:00",
+    "source_ids": [
+      "Nanthasit/sakthai-context-0.5b-merged-v3"
+    ],
+    "family": "sakthai-context-merged-v3"
   },
   {
     "id": "huggingface:beycanai/tts-models",
@@ -39321,6 +39693,40 @@
       "qwen/qwen3-30b-a3b-instruct-2507:tee"
     ],
     "family": "Qwen3 2507 (TEE)"
+  },
+  {
+    "id": "huggingface:mradermacher/Perseus-Doc-vl-071225-GGUF",
+    "name": "Perseus-Doc-vl-071225-GGUF",
+    "provider": "mradermacher",
+    "source": "huggingface",
+    "modality": [
+      "image",
+      "text"
+    ],
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "release_date": "2025-07-13T01:37:13.000Z",
+    "context_length": null,
+    "description": "",
+    "url": "https://huggingface.co/mradermacher/Perseus-Doc-vl-071225-GGUF",
+    "tags": [
+      "image-to-text",
+      "transformers",
+      "gguf",
+      "trl",
+      "text-generation-inference",
+      "image-captioning"
+    ],
+    "pricing": null,
+    "first_seen": "2027-01-01T21:58:33.762084+00:00",
+    "source_ids": [
+      "mradermacher/Perseus-Doc-vl-071225-GGUF"
+    ],
+    "family": "Perseus-Doc-vl-071225"
   },
   {
     "id": "huggingface:mradermacher/Lh41-1042-Magellanic-7B-0711-GGUF",
